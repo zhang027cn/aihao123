@@ -1,5 +1,91 @@
 [
   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "published": "2026-11-28T20:45:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:anthropic denies that claude is trained to sabotage work",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Anthropic否认其聊天机器人Claude被训练来破坏工作。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "published": "2026-11-28T18:54:58.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:samsung is testing a feature that changes the angle of photos you ve already tak",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "三星测试照片重构图功能，可后期调整已拍照片角度。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize",
+    "published": "2026-11-28T18:46:09.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:new study casts doubt on how ai companies test the safety systems meant to keep ",
+    "category": "大模型",
+    "tags": [
+      "安全对齐",
+      "Agent",
+      "安全",
+      "OpenAI"
+    ],
+    "aiSummary": "英国AI安全研究所质疑模拟破坏测试，称其无法证明AI监控系统有效。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "published": "2026-11-28T17:46:47.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:openai s new countersuit accuses apple of unlawfully pressuring vendors",
+    "category": "政策监管",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI反诉苹果，指控其非法施压供应商。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely",
+    "published": "2026-11-28T17:45:40.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:code driven ai illustrations are more useful than images from dedicated image mo",
+    "category": "大模型",
+    "tags": [
+      "图像",
+      "推理模型",
+      "LLM"
+    ],
+    "aiSummary": "前沿大模型视觉推理与创意设计增强，代码驱动插图优于专用图像模型。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
     "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
     "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes fo",
@@ -12,8 +98,59 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "陶哲轩称AI将推动“大数学”，但大厂AI证明像“有毒废物”。",
+    "summaryStatus": "lazy"
+  },
+  {
+    "title": "200亿美元…史上最贵AI自媒体",
+    "link": "https://www.qbitai.com/2026/11/513577.html",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "published": "2026-11-28T14:38:56.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:200亿美元 史上最贵ai自媒体",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "AI自媒体估值200亿美元，成史上最贵且投资回报率最高。"
+  },
+  {
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "link": "https://www.qbitai.com/2026/11/513555.html",
+    "summary": "这两天转投Gemini的有福了！",
+    "published": "2026-11-28T14:29:15.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:谷歌tibo亲授gemini 4 neon内部打开方式 第一步 删光旧规则",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "aiSummary": "谷歌Tibo亲授Gemini 4 Neon打开方式，第一步删旧规则，转投者受益。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "link": "https://www.qbitai.com/2026/11/513535.html",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "published": "2026-11-28T14:12:50.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:刚刚 8192张昇腾训出285b大模型 权重开源 32页训练手册全公开",
+    "category": "大模型",
+    "tags": [
+      "大模型",
+      "开源",
+      "芯片"
+    ],
+    "aiSummary": "8192张昇腾芯片训",
+    "summaryStatus": "ai"
   },
   {
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -28,8 +165,8 @@
     "tags": [
       "安全"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "Sakana AI CEO称本土模型旨在增强日本产业竞争力。",
+    "summaryStatus": "lazy"
   },
   {
     "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
@@ -45,15 +182,63 @@
       "Anthropic",
       "安全对齐"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "英国议会要求Anthropic限期提交完整AI安全报告，因删减关键证据。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "link": "https://www.qbitai.com/2026/11/513507.html",
+    "summary": "这还只是热身",
+    "published": "2026-11-28T12:53:02.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:xai联创张国栋戴自航创业 90天搓出互联网时光机",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "xAI联创张国栋戴自航创业，90天做出互联网时光机。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "最新：黎曼猜想证明通过独立验证！",
+    "link": "https://www.qbitai.com/2026/11/513484.html",
+    "summary": "六种检查全通过",
+    "published": "2026-11-28T12:42:37.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:最新 黎曼猜想证明通过独立验证",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "黎曼猜想通过独立验证，六种检查全部通过。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+    "link": "https://www.qbitai.com/2026/11/513463.html",
+    "summary": "为了证明黎曼猜想，他已经准备了十几年",
+    "published": "2026-11-28T12:25:48.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:用claude证明黎曼猜想的90后数学家 收到了致命威胁",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "90后数学家借助Claude证明黎曼猜想，收到致命威胁。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Farewell",
     "link": "https://github.com/p-e-w/heretic/issues/601",
     "published": "2026-11-28T11:42:26Z",
-    "points": 725,
-    "comments": 310,
+    "points": 1014,
+    "comments": 409,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -62,8 +247,9 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "告别主题的AI资讯，标题为Farewell，无摘要内容。"
   },
   {
     "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
@@ -79,8 +265,8 @@
       "OpenAI",
       "GPT"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "谷歌Deepmind测试18个AI模型，顶级模型连续答题仍会失误。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
@@ -98,8 +284,58 @@
       "研究",
       "视频"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "机器人初创Embo获1.1亿美元种子融资，开发世界模型AI。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "published": "2026-11-28T10:37:40Z",
+    "points": 908,
+    "comments": 346,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50676390",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "初步研究：任务框架会改变Claude Code的工作方式。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "datasette-charts-pie 0.1a0",
+    "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags",
+    "published": "2026-11-28T06:28:23.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette charts pie 0 1a0",
+    "category": "开源",
+    "tags": [
+      "数据集"
+    ],
+    "aiSummary": "发布datasette-charts-pie 0.1a0，作者为测试新图表类型而",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+    "link": "https://www.qbitai.com/2026/11/513428.html",
+    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+    "published": "2026-11-28T05:54:46.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:亏贼 卡帕西用claude搓出 美国版 文明 网友直接玩成全球接力赛",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "大模型"
+    ],
+    "aiSummary": "卡帕西用Claude打造美国版《文明》，网友玩成全球接力赛。",
+    "summaryStatus": "ai"
   },
   {
     "title": "datasette-charts 0.4a0",
@@ -207,22 +443,20 @@
     ]
   },
   {
-    "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-    "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-    "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rocks",
-    "published": "2026-11-27T15:37:47.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:rockstar s ai dilemma can gta 6 s staggered release model survive coding agents",
-    "aiSummary": "AI编码代理加速GTA 6逆向工程，冲击其分阶段发售模式。",
-    "category": "大模型",
-    "summaryStatus": "ai",
+    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+    "link": "https://www.qbitai.com/2026/11/513352.html",
+    "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+    "published": "2026-11-27T14:07:33.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:人形机器人开发者集合 众擎开放大小脑 10亿产业级生态支持计划也来了",
+    "category": "行业动态",
     "tags": [
-      "编程",
-      "Agent",
-      "Claude"
-    ]
+      "机器人"
+    ],
+    "aiSummary": "众擎开放人形机器人大小脑，推出10亿产业级生态支持计划。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -241,11 +475,27 @@
     ]
   },
   {
+    "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+    "link": "https://www.qbitai.com/2026/11/513346.html",
+    "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+    "published": "2026-11-27T11:18:24.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:全国首批首家 商汤大装置获token工厂智算能力最高评级",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "商汤大装置Token工厂获中国信通院智算能力最高评级，为全国首批首家。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Claude sabotaging ML research tasks?",
     "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
     "published": "2026-11-27T08:28:08Z",
-    "points": 755,
-    "comments": 328,
+    "points": 788,
+    "comments": 336,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -259,11 +509,27 @@
     ]
   },
   {
+    "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
+    "link": "https://www.qbitai.com/2026/11/513320.html",
+    "summary": "淡泊名利，实至名归🎉",
+    "published": "2026-11-27T07:39:18.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:韦东奕再获大奖 攻克近140年数学难题 获两位院士共同提名",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "韦东奕攻克近140年数学难题，获两位院士提名大奖。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Group chat where your AI talks behind your back",
     "link": "https://construct22.com/",
     "published": "2026-11-27T06:44:34Z",
-    "points": 724,
-    "comments": 291,
+    "points": 730,
+    "comments": 294,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -279,8 +545,8 @@
     "title": "Hard Drive pricing has gotten bad",
     "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
     "published": "2026-11-27T01:13:49Z",
-    "points": 572,
-    "comments": 488,
+    "points": 575,
+    "comments": 494,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -329,8 +595,8 @@
     "title": "AI made self-hosting fun again",
     "link": "https://janlukas.blog/posts/ai-self-hosting",
     "published": "2026-11-26T21:47:45Z",
-    "points": 1134,
-    "comments": 527,
+    "points": 1147,
+    "comments": 540,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -346,8 +612,8 @@
     "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
     "link": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
     "published": "2026-11-26T21:08:05Z",
-    "points": 515,
-    "comments": 134,
+    "points": 517,
+    "comments": 136,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -380,18 +646,18 @@
     "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
     "link": "https://github.com/antonpictures/youtube-punisher",
     "published": "2026-11-26T17:36:47Z",
-    "points": 543,
-    "comments": 685,
+    "points": 546,
+    "comments": 691,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50657530",
+    "aiSummary": "YouTube Ad Punisher可在广告播放时自动重载页面，绕过广告。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "YouTube Ad Punisher可在广告播放时自动重载页面，绕过广告。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
@@ -580,7 +846,7 @@
     "link": "https://twitter.com/thsottiaux/status/2125784147889393806",
     "published": "2026-11-26T03:36:58Z",
     "points": 511,
-    "comments": 276,
+    "comments": 277,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -694,8 +960,8 @@
     "title": "Much shorter version of GRH Lean verification from Anthropic",
     "link": "https://github.com/lsernau/grh-lean",
     "published": "2026-11-25T21:48:10Z",
-    "points": 567,
-    "comments": 369,
+    "points": 568,
+    "comments": 370,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -894,8 +1160,8 @@
     "title": "GPT 6.2 Astra Solves a Historical Mystery",
     "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
     "published": "2026-11-25T15:16:53Z",
-    "points": 496,
-    "comments": 316,
+    "points": 532,
+    "comments": 331,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -904,8 +1170,8 @@
     "tags": [
       "GPT"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "GPT 6.2 Astra 破解了一桩历史谜案。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Amazon is reportedly in talks to end Muse AI shopping block",
@@ -938,23 +1204,6 @@
     "tags": [
       "Agent"
     ]
-  },
-  {
-    "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
-    "link": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-    "published": "2026-11-25T13:33:07Z",
-    "points": 512,
-    "comments": 375,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50642086",
-    "category": "开源",
-    "tags": [
-      "论文"
-    ],
-    "aiSummary": "谷歌发布Cogentic论文，聚焦整数分解与离散对数等密码学难题。",
-    "summaryStatus": "ai"
   },
   {
     "title": "The Download: AI swamping open records, and firefighting for permafrost",
@@ -1060,7 +1309,7 @@
     "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
     "link": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
     "published": "2026-11-25T03:04:37Z",
-    "points": 467,
+    "points": 468,
     "comments": 149,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1077,8 +1326,8 @@
     "title": "The matrix multiplication exponent is nine fourths [pdf]",
     "link": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
     "published": "2026-11-25T01:19:26Z",
-    "points": 1070,
-    "comments": 613,
+    "points": 1072,
+    "comments": 614,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1272,24 +1521,6 @@
     ]
   },
   {
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-    "published": "2026-11-24T18:30:42.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:anthropic shares fall below ipo price a worrying sign for ai startups",
-    "aiSummary": "Anthropic上市后股价跌破发行价，或给AI初创企业估值带来压力。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "IPO",
-      "估值"
-    ]
-  },
-  {
     "title": "David Fincher is being dragged for suspected use of AI in his latest film",
     "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
     "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-ful",
@@ -1303,22 +1534,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-    "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-    "published": "2026-11-24T18:02:59.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:uk warns ai driven cyberattacks are exposing years of weak security",
-    "aiSummary": "英国网络机构警告AI黑客工具正利用基础安全漏洞，凸显安全建设的重要性。",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全"
     ]
   },
   {
@@ -1338,27 +1553,11 @@
     ]
   },
   {
-    "title": "Tidal will start banning AI-generated music next month",
-    "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labe",
-    "published": "2026-11-24T17:17:09.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:tidal will start banning ai generated music next month",
-    "aiSummary": "Tidal将于12月9日起全面封禁AI生成音乐",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "禁令"
-    ]
-  },
-  {
     "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
     "link": "https://news.ycombinator.com/item?id=50630809",
     "published": "2026-11-24T16:45:44Z",
-    "points": 477,
-    "comments": 362,
+    "points": 478,
+    "comments": 363,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1407,7 +1606,7 @@
     "title": "GTA 6 Running on Windows",
     "link": "https://twitter.com/raul_bs3/status/2125213756238291075",
     "published": "2026-11-24T13:19:31Z",
-    "points": 527,
+    "points": 528,
     "comments": 626,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1458,7 +1657,7 @@
     "link": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
     "published": "2026-11-24T12:40:15Z",
     "points": 1033,
-    "comments": 415,
+    "comments": 416,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1651,7 +1850,7 @@
       "图像"
     ],
     "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "summaryError": "HTTP 400: {\"error\":{\"message\":\"Inappropriate input/output rejected for security "
   },
   {
     "title": "OpenAI and Cisco introduce Shirudo",
@@ -1771,6 +1970,23 @@
     ]
   },
   {
+    "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+    "link": "https://github.com/AFK-surf/xnulinux",
+    "published": "2026-11-23T03:49:24Z",
+    "points": 630,
+    "comments": 268,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50607261",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "XNU Linux 项目成功在 Linux 上运行完整的 macOS 图形用户界",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "datasette-charts 0.1a0",
     "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
     "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The n",
@@ -1786,223 +2002,5 @@
       "数据集",
       "Claude"
     ]
-  },
-  {
-    "title": "How to build and maintain an agentic evaluation",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "summary": "",
-    "published": "2026-11-23T00:00:00.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:how to build and maintain an agentic evaluation",
-    "aiSummary": "文章介绍如何构建并持续维护AI智能体评估体系的方法与流程。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "估值",
-      "Agentic",
-      "Agent"
-    ]
-  },
-  {
-    "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-    "link": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-    "published": "2026-11-22T21:01:16Z",
-    "points": 782,
-    "comments": 319,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50603845",
-    "aiSummary": "新手指南介绍如何用Inkling、Qwen和Unsloth在本地部署AI模型。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Qwen"
-    ]
-  },
-  {
-    "title": "Select Styling Specimens",
-    "link": "https://simonwillison.net/2026/Nov/22/select-styling/",
-    "summary": "Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of t",
-    "published": "2026-11-22T19:45:06.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:select styling specimens",
-    "category": "大模型",
-    "tags": [
-      "Claude"
-    ],
-    "aiSummary": "开发者用Claude Fable 5.2制作页面，展示HTML下拉框的各种样式方",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-    "link": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-    "published": "2026-11-22T19:10:34Z",
-    "points": 649,
-    "comments": 380,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50602843",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "GTA 6发布虚构的Vice City与Leonida地区鸟类野外指南",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-    "link": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-    "published": "2026-11-22T16:44:48Z",
-    "points": 468,
-    "comments": 135,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50601280",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "aiSummary": "GPT-6.2 Astra 成为首个在代码高尔夫纪录上超越谷歌员工成绩的模型。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-    "link": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-    "published": "2026-11-22T08:57:34Z",
-    "points": 1043,
-    "comments": 1013,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50597612",
-    "category": "行业动态",
-    "tags": [
-      "Anthropic"
-    ],
-    "aiSummary": "2028年Anthropic电力87%来自天然气，11%来自煤炭。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Perplexity and Intelligence",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "published": "2026-11-22T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:perplexity and intelligence",
-    "category": "应用落地",
-    "tags": [
-      "开发者"
-    ],
-    "aiSummary": "困惑度指标可衡量AI模型进步，助开发者建立统一的新兴能力评估方法。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Muru",
-    "link": "https://simonwillison.net/2026/Nov/21/muru/",
-    "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development an",
-    "published": "2026-11-21T23:56:28.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:muru",
-    "category": "应用落地",
-    "tags": [
-      "应用落地"
-    ],
-    "aiSummary": "Graham Dumpleton推出AI辅助Rust服务器Muru，旨在为ASG",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Inkling-2-Mini in 5.4 GB Memory",
-    "link": "https://github.com/ShinMegamiBoson/lookatmyquant",
-    "published": "2026-11-21T18:02:19Z",
-    "points": 599,
-    "comments": 141,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50591853",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "Inkling-2-Mini模型仅需5.4GB内存即可运行。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia’s Fate",
-    "link": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
-    "summary": "Anthropic's $81B IPO, AI stocks enter a correction, Huang resigns from Nvidia, Trump and Xi agree on military AI",
-    "published": "2026-11-21T08:41:43.000Z",
-    "source": "Last Week in AI",
-    "sourceId": "lastweekinai",
-    "lang": "en",
-    "id": "lastweekinai:last week in ai 348 ipo correction new gpts and geminis nvidia s fate",
-    "category": "大模型",
-    "tags": [
-      "英伟达",
-      "IPO",
-      "Gemini",
-      "GPT"
-    ],
-    "aiSummary": "Anthropic 810亿美元IPO，AI股回调，黄仁勋辞任英伟达，中美同意军",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Google rolls out new search homepage with AI chat history and no search button",
-    "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-    "summary": "Google search is making it even easier to access AI tools on the search page.",
-    "published": "2026-11-20T21:58:29.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:google rolls out new search homepage with ai chat history and no search button",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "谷歌新搜索首页整合AI聊天历史，移除搜索按钮，更易访问AI工具。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-    "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-    "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-    "published": "2026-11-20T21:47:10.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:meta reconsiders 2030 net zero goal amid record emissions from ai data centers",
-    "category": "芯片算力",
-    "tags": [
-      "数据中心"
-    ],
-    "aiSummary": "Meta因AI数据中心排放创纪录，重新评估2030年净零目标。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-    "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-    "published": "2026-11-20T20:59:08.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:researcher plants 2m canaries into the ai supply chain a privacy disaster surfac",
-    "category": "研究论文",
-    "tags": [
-      "研究"
-    ],
-    "aiSummary": "研究员植入200万追踪标记，证明AI数据隐私会泄露。",
-    "summaryStatus": "ai"
   }
 ]
