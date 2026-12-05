@@ -1,5 +1,88 @@
 [
   {
+    "title": "Quoting Lawrence Lessig",
+    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the ",
+    "published": "2026-12-05T06:14:18.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting lawrence lessig",
+    "category": "政策监管",
+    "tags": [
+      "政策监管"
+    ],
+    "aiSummary": "劳伦斯·莱西格指出，社会普遍存在重要人物依赖他人代笔的现象，而大众已习惯性忽略此",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "published": "2026-12-05T01:29:08.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:in new sec filing nvidia faults its own bosses as huang probe continues",
+    "category": "芯片算力",
+    "tags": [
+      "英伟达"
+    ],
+    "aiSummary": "英伟达在SEC文件中归咎领导层，因黄仁勋调查致季报延迟。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "published": "2026-12-05T00:14:47.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:openai s annualized revenue reportedly hovers at 50b",
+    "category": "大模型",
+    "tags": [
+      "营收",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI年化收入约500亿美元，季度停滞，新模型计费有误，广告收入或改善。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty o",
+    "published": "2026-12-04T23:54:46.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:talk python hello python 3 15 now we can use 3 11",
+    "category": "智能体",
+    "tags": [
+      "数据集",
+      "Agent"
+    ],
+    "aiSummary": "Talk Python播客讨论Python 3.15及Datasette工具。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features",
+    "published": "2026-12-04T23:34:10.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette in webassembly using datasette lite datasette advent day 4",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Datasette Lite借助WebAssembly和Pyodide在浏览器中",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
@@ -8,12 +91,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:tsmc adds 100b to arizona factory because everyone is thirsty for chips",
+    "aiSummary": "台积电向亚利桑那工厂追加千亿美元投资，以满足全球对芯片的旺盛需求。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ],
-    "aiSummary": "台积电向亚利桑那工厂追加千亿美元投资，以满足全球对芯片的旺盛需求。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -24,14 +107,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:openai is restricting its independent evaluators apollo research exec says",
+    "aiSummary": "OpenAI限制独立评估者，Apollo Research高管称其试点项目已引发",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "研究"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "内容过短",
-    "aiSummary": "OpenAI限制独立评估者，Apollo Research高管称其试点项目已引发"
+    ]
   },
   {
     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -42,12 +124,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:robo soldier startup imploding after co founder firing missed payrolls",
+    "aiSummary": "机器人公司Foundation因联创被解雇、拖欠薪资濒临崩溃，联创起诉CEO为惯",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "诉讼"
-    ],
-    "aiSummary": "机器人公司Foundation因联创被解雇、拖欠薪资濒临崩溃，联创起诉CEO为惯",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Ars Live: How to make sure AI benefits society",
@@ -58,13 +140,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:ars live how to make sure ai benefits society",
+    "aiSummary": "Alondra Nelson 将分享如何确保 AI 造福社会，她曾参与制定 AI",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Alondra Nelson 将分享如何确保 AI 造福社会，她曾参与制定 AI"
+    ]
   },
   {
     "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
@@ -75,12 +156,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:world s wealthiest investors are putting ai at the center of their riskiest futu",
+    "aiSummary": "瑞银报告称全球亿万富翁财富增25%至19.7万亿美元，440位登月富豪将近四成资",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "瑞银报告称全球亿万富翁财富增25%至19.7万亿美元，440位登月富豪将近四成资",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -91,13 +172,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:jensen huang s testimony has made nvidia s mess a lot bigger",
+    "aiSummary": "黄仁勋国会证词本想平息芯片走私传闻，却适得其反，令英伟达困境扩大。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "英伟达",
       "芯片"
-    ],
-    "aiSummary": "黄仁勋国会证词本想平息芯片走私传闻，却适得其反，令英伟达困境扩大。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "November sponsors-only newsletter",
@@ -108,12 +189,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:november sponsors only newsletter",
+    "aiSummary": "作者发布11月赞助者专属通讯，涵盖LLM拐点及AI对播客工程的影响。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "LLM"
-    ],
-    "aiSummary": "作者发布11月赞助者专属通讯，涵盖LLM拐点及AI对播客工程的影响。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -124,13 +205,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:trump is flip flopping on jensen huang or is he",
+    "aiSummary": "特朗普在黄仁勋接受参议院两天质询后表态支持英伟达CEO，称听证会未发现重大问题。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "英伟达",
       "禁令"
-    ],
-    "aiSummary": "特朗普在黄仁勋接受参议院两天质询后表态支持英伟达CEO，称听证会未发现重大问题。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
@@ -145,8 +226,8 @@
     "tags": [
       "图像"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "Black Forest Labs发布FLUX 3.1，3秒编辑百万像素图，起价",
+    "summaryStatus": "ai"
   },
   {
     "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
@@ -164,8 +245,8 @@
       "编程",
       "Agent"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "阿里Qwen3.8-27B登顶Hugging Face最受欢迎模型，中国模型占前",
+    "summaryStatus": "ai"
   },
   {
     "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
@@ -176,31 +257,31 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:eu and eight major corporations launch chip and industrial ai push to catch up w",
+    "aiSummary": "欧盟联合ASML、西门子等八家企业启动芯片及工业AI项目，追赶中美。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "芯片",
       "Mistral",
       "融资"
-    ],
-    "aiSummary": "欧盟联合ASML、西门子等八家企业启动芯片及工业AI项目，追赶中美。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "link": "https://an.dywa.ng/ecc.html",
     "published": "2026-12-04T16:00:11Z",
-    "points": 674,
-    "comments": 483,
+    "points": 859,
+    "comments": 598,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50762585",
+    "aiSummary": "AI或已重新发现NSA自2015年即知的密码学攻击方法，引发对AI自主科研能力的",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI或已重新发现NSA自2015年即知的密码学攻击方法，引发对AI自主科研能力的",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Expanding AI access for California’s public servants",
@@ -211,13 +292,13 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:expanding ai access for california s public servants",
+    "aiSummary": "符合条件的加州州及地方政府可",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "企业",
       "GPT"
-    ],
-    "aiSummary": "符合条件的加州州及地方政府可",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Ash: a leading Physical AI model built for the edge",
@@ -228,12 +309,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:ash a leading physical ai model built for the edge",
+    "aiSummary": "Ash 是一款面向边缘端构建的领先物理 AI 模型。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "端侧"
-    ],
-    "aiSummary": "Ash 是一款面向边缘端构建的领先物理 AI 模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
@@ -244,14 +325,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:bill gates warns an unprecedented wave of ai cyberattacks will hit banks and hos",
+    "aiSummary": "盖茨警告AI网络攻击将先于AI安全代码威胁银行与医院，五年内AI代码将修复漏洞。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "禁令",
       "安全"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "盖茨警告AI网络攻击将先于AI安全代码威胁银行与医院，五年内AI代码将修复漏洞。"
+    ]
   },
   {
     "title": "DoorDash systems were hacked using ‘automated AI tools’",
@@ -262,29 +342,29 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:doordash systems were hacked using automated ai tools",
+    "aiSummary": "DoorDash遭自动化AI工具攻击，用户地址和联系方式泄露。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "DoorDash遭自动化AI工具攻击，用户地址和联系方式泄露。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
     "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
     "published": "2026-12-04T13:35:38Z",
-    "points": 548,
-    "comments": 313,
+    "points": 589,
+    "comments": 328,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50760520",
+    "aiSummary": "谷歌GCP的AI告警延迟10小时触发，致7.6万美元账单被追讨。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌GCP的AI告警延迟10小时触发，致7.6万美元账单被追讨。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -343,12 +423,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:ai video can now reframe reality making it harder than ever to tell what s real",
+    "aiSummary": "2026年AI视频能以真实素材伪造镜头角度，",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "视频"
-    ],
-    "aiSummary": "2026年AI视频能以真实素材伪造镜头角度，",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
@@ -383,8 +463,8 @@
       "OpenAI",
       "量子"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "OpenAI与Anthropic未公开研究促使美国机构警告：AI或提前威胁现有加",
+    "summaryStatus": "ai"
   },
   {
     "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
@@ -395,16 +475,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai falls nearly 20 percent short of its own revenue forecast ahead of potent",
+    "aiSummary": "OpenAI 年化营收停滞在 500 亿美元，较自身预测低近",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "营收",
       "OpenAI",
       "IPO",
       "Anthropic"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "OpenAI 年化营收停滞在 500 亿美元，较自身预测低近"
+    ]
   },
   {
     "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
@@ -420,8 +499,8 @@
       "Qwen",
       "图像"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "阿里开源Qwen4-35B-A3B，运行成本0.55美元，较前代便宜6倍。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -456,6 +535,40 @@
     ]
   },
   {
+    "title": "Avoiding embarrassment is getting expensive",
+    "link": "https://tornikeo.com/avoiding-embarrassment/",
+    "published": "2026-12-04T07:29:18Z",
+    "points": 474,
+    "comments": 267,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50757548",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "避免尴尬的代价日益高昂。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "published": "2026-12-04T07:24:44Z",
+    "points": 553,
+    "comments": 380,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50757517",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "生成式AI引发知识债务问题，需关注其长期影响。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
     "link": "https://www.qbitai.com/2026/12/515018.html",
     "summary": "",
@@ -481,12 +594,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:豆包工作ai同事来了 进通讯录 走审批 团队共用的领先形态长这样",
+    "aiSummary": "豆包推出团队共用AI同事，可进通讯录走审批，实现全组协同办公。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "豆包推出团队共用AI同事，可进通讯录走审批，实现全组协同办公。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
@@ -545,13 +658,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:aicon 北京 2026 开幕在即 当 ai 开始承担工作 13 大专题 58 场演讲回答 agent 落地生产的真问题",
+    "aiSummary": "AICon北京2026即将开幕，13大专题",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "落地"
-    ],
-    "aiSummary": "AICon北京2026即将开幕，13大专题",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
@@ -573,8 +686,8 @@
     "title": "Qwen4-35B-A3B",
     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "published": "2026-12-04T02:12:12Z",
-    "points": 964,
-    "comments": 237,
+    "points": 982,
+    "comments": 240,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -599,15 +712,15 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "腾讯发布具身智能Apexio-1.0，认知成本降74%，长程任务成功率95%。",
+    "summaryStatus": "ai"
   },
   {
     "title": "I quit big tech to build with AI",
     "link": "https://drawsolve.com/blog/building-with-ai",
     "published": "2026-12-04T00:55:48Z",
-    "points": 829,
-    "comments": 436,
+    "points": 849,
+    "comments": 466,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -661,13 +774,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:sierra completes 3 months of work in 2 days with codex",
+    "aiSummary": "Sierra 用 Codex 两天完成三个月工作量，",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Sierra 用 Codex 两天完成三个月工作量，"
+    ]
   },
   {
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -968,23 +1080,6 @@
     ]
   },
   {
-    "title": "Laravel for COBOL",
-    "link": "https://github.com/pihedy/laravel-cobol",
-    "published": "2026-12-03T16:37:44Z",
-    "points": 469,
-    "comments": 169,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50748433",
-    "aiSummary": "Laravel框架理念移植至COBOL，为遗留系统开发引入现代化框架支持。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
     "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
     "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
@@ -1039,8 +1134,8 @@
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
     "link": "https://github.com/MiniMax-AI/MiniMax-M4",
     "published": "2026-12-03T15:52:34Z",
-    "points": 562,
-    "comments": 198,
+    "points": 564,
+    "comments": 203,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1220,7 +1315,7 @@
     "link": "https://ai-killchain.airwars.org",
     "published": "2026-12-03T08:18:38Z",
     "points": 546,
-    "comments": 448,
+    "comments": 456,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1318,8 +1413,8 @@
     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
     "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "published": "2026-12-02T21:26:00Z",
-    "points": 993,
-    "comments": 232,
+    "points": 998,
+    "comments": 235,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1452,8 +1547,8 @@
     "title": "The end of freelance web development",
     "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
     "published": "2026-12-02T18:00:41Z",
-    "points": 625,
-    "comments": 518,
+    "points": 628,
+    "comments": 519,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1463,40 +1558,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "published": "2026-12-02T17:02:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:ai software factories still need human help says sonar ceo tariq shaukat",
-    "aiSummary": "Sonar CEO称AI编程工厂仍需人类提供正确信息与上下文",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "编程",
-      "Agent"
-    ]
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-    "published": "2026-12-02T16:55:23.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:nvidia ceo jensen huang s hearing in a word yikes",
-    "aiSummary": "黄仁勋听证会承认芯片流入中国，并称万斯曾施压董事会恢复其职位。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达",
-      "芯片"
     ]
   },
   {
@@ -1548,23 +1609,6 @@
       "量子",
       "Anthropic",
       "OpenAI"
-    ]
-  },
-  {
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "published": "2026-12-02T01:56:11Z",
-    "points": 470,
-    "comments": 201,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50724017",
-    "aiSummary": "代码驱动AI插图比图像模型生成的图像更实用。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像"
     ]
   },
   {
@@ -1949,56 +1993,6 @@
     "tags": [
       "Anthropic",
       "安全对齐"
-    ]
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "published": "2026-11-30T17:00:00.000Z",
-    "source": "Google AI Blog",
-    "sourceId": "google-ai",
-    "lang": "en",
-    "id": "google-ai:how agents are reshaping software engineering",
-    "aiSummary": "谷歌Antigravity负责人称自主代理与Gemini 4正重塑日常软件工程。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent",
-      "自主",
-      "Gemini"
-    ]
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "summary": "",
-    "published": "2026-11-30T15:10:01.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:granite docling v2 compact vision language models for end to end document conver",
-    "aiSummary": "Granite Docling V2推出紧凑视觉语言模型，实现端到端文档转换。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "published": "2026-11-30T15:00:00.000Z",
-    "source": "Google AI Blog",
-    "sourceId": "google-ai",
-    "lang": "en",
-    "id": "google-ai:we re rolling out a new model training control for search services history",
-    "aiSummary": "谷歌推出新设置，用户可退出AI训练但保留搜索等历史。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   }
 ]
