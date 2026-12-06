@@ -1,5 +1,164 @@
 [
   {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts ",
+    "published": "2026-12-05T23:57:34.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette agent an ai assistant for analyzing data in sqlite datasette advent da",
+    "category": "智能体",
+    "tags": [
+      "数据集",
+      "Agent",
+      "视频"
+    ],
+    "aiSummary": "Datasette Agent发布，AI助手可分析SQLite数据库数据。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "datasette-llm 0.2a0",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like ",
+    "published": "2026-12-05T23:12:52.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette llm 0 2a0",
+    "category": "大模型",
+    "tags": [
+      "数据集",
+      "LLM",
+      "Agent"
+    ],
+    "aiSummary": "datasette-llm 0.2a0发布，为Datasette添加llm子命令",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
+    "published": "2026-12-05T22:46:47.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:brooklyn art space faces backlash after hosting palantir holiday party",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "布鲁克林艺术空间办Palantir派对遭艺术家抗议，被迫道歉。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "published": "2026-12-05T20:22:40.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:openai and anthropic say newfound cryptography vulnerabilities aren t an immedia",
+    "category": "开源",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "研究",
+      "安全"
+    ],
+    "aiSummary": "OpenAI与Anthropic联合声明：新发现的密码学漏洞暂无即时威胁。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which a",
+    "published": "2026-12-05T20:04:56.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:openai and anthropic confirm unreleased ai models found weak spots in internet e",
+    "category": "开源",
+    "tags": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI与Anthropic确认未发布模型发现网络加密漏洞，促2027年中升",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+    "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+    "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. T",
+    "published": "2026-12-05T20:00:14.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:the bitter lesson lesson now applies to the software that runs ai agents",
+    "category": "智能体",
+    "tags": [
+      "Agent",
+      "Anthropic",
+      "开发者",
+      "OpenAI"
+    ],
+    "aiSummary": "Freehand让AI模型自主管理内存和Bash，11项测试完胜主流模型开发工具",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+    "published": "2026-12-05T19:49:32.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:openai and anthropic found weaknesses in internet cryptography",
+    "category": "开源",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "安全"
+    ],
+    "aiSummary": "OpenAI与Anthropic联合声明：发现互联网底层密码学存在弱点，影响安全",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "published": "2026-12-05T18:51:03.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:youtube says it s cutting off fully ai tracks from subscription payouts",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "YouTube停止为完全AI生成音乐支付订阅分成，但未全面下架或彻底去收益化。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa",
+    "published": "2026-12-05T18:13:53.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting joint statement from openai and anthropic",
+    "category": "开源",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "研究"
+    ],
+    "aiSummary": "OpenAI与Anthropic测试新模型时",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Jensen Huang does not recall",
     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
@@ -8,12 +167,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:jensen huang does not recall",
+    "aiSummary": "黄仁勋国会作证时138次称不记得、122次称不知道。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "英伟达"
-    ],
-    "aiSummary": "黄仁勋国会作证时138次称不记得、122次称不知道。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
@@ -24,15 +183,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:chinese ai developers target google s gemini 4 for distillation after anthropic ",
+    "aiSummary": "中国AI开发者转向蒸馏谷歌Gemini 4，因OpenAI和Anthropic收",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "开发者",
       "OpenAI",
       "Gemini"
-    ],
-    "aiSummary": "中国AI开发者转向蒸馏谷歌Gemini 4，因OpenAI和Anthropic收",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
@@ -43,12 +202,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:doordash confirms hackers used ai tools to breach customer data across four coun",
+    "aiSummary": "DoorDash确认黑客用AI工具窃取美加澳新四国用户数据，支付信息未泄露。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ],
-    "aiSummary": "DoorDash确认黑客用AI工具窃取美加澳新四国用户数据，支付信息未泄露。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -59,12 +218,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:how to train your robot with odyssey ceo oliver cameron",
+    "aiSummary": "Odyssey CEO在AWS大会分享训练机器人世界模型，用于控制真实设备。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
-    ],
-    "aiSummary": "Odyssey CEO在AWS大会分享训练机器人世界模型，用于控制真实设备。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
@@ -75,12 +234,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:youtube cuts fully ai songs from music subscription payouts and adds voice mimic",
+    "aiSummary": "YouTube将全AI生成歌曲排除出订阅分成，并新增声音模仿检测，保护人类艺术家",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "语音"
-    ],
-    "aiSummary": "YouTube将全AI生成歌曲排除出订阅分成，并新增声音模仿检测，保护人类艺术家",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
@@ -91,13 +250,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:rival ai labs anthropic and openai are working together to figure out when new m",
+    "aiSummary": "Anthropic与OpenAI合作研究AI模型过快过强问题，并发布内部预训练损",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "OpenAI"
-    ],
-    "aiSummary": "Anthropic与OpenAI合作研究AI模型过快过强问题，并发布内部预训练损",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
@@ -108,13 +267,30 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:minimax m4 ties kimi k3 1 pro as the top open chinese ai model while cutting tas",
+    "aiSummary": "MiniMax发布M4模型，与Kimi K3.1 Pro并列中国开源榜首，成本减",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "基准",
       "图像",
       "芯片"
+    ]
+  },
+  {
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "published": "2026-12-05T12:51:07Z",
+    "points": 548,
+    "comments": 278,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50772977",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "MiniMax发布M4模型，与Kimi K3.1 Pro并列中国开源榜首，成本减",
+    "aiSummary": "OpenSSH默认密钥类型切换为ECDSA NISTP384，提升安全性。",
     "summaryStatus": "ai"
   },
   {
@@ -126,14 +302,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai denies martin shkreli s unsupported claim of a p bqp proof that could thr",
+    "aiSummary": "OpenAI否认Shkreli称其证明P=BQP，称威胁RSA和比特币加密的说法",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "研究",
       "安全"
-    ],
-    "aiSummary": "OpenAI否认Shkreli称其证明P=BQP，称威胁RSA和比特币加密的说法",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
@@ -144,14 +320,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai s latest ai models can now break into a complex simulated network without",
+    "aiSummary": "OpenAI新模型首次尝试即突破英方最复杂模拟网络，无需人类帮助，多次",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "安全",
       "GPT"
-    ],
-    "aiSummary": "OpenAI新模型首次尝试即突破英方最复杂模拟网络，无需人类帮助，多次",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
@@ -162,13 +338,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic refuses to give the uk parliament an unredacted metr safety report",
+    "aiSummary": "Anthropic以商业机密为由，拒向英国议会提交完整AI加速安全报告。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "安全对齐"
-    ],
-    "aiSummary": "Anthropic以商业机密为由，拒向英国议会提交完整AI加速安全报告。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -179,13 +355,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:deepseek爆改成循环transformer 4张gpu就能循环8轮",
+    "aiSummary": "DeepSeek将Transformer改为循环结构，仅用4张GPU即可循环8轮",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "DeepSeek",
       "GPU"
-    ],
-    "aiSummary": "DeepSeek将Transformer改为循环结构，仅用4张GPU即可循环8轮",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
@@ -196,14 +372,14 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:claude预训练loss曲线公开 烧掉的算力远低预期",
+    "aiSummary": "Anthropic公开历代Claude预训练损失曲线，实际烧掉的算力远低于预期。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "算力",
       "Anthropic"
-    ],
-    "aiSummary": "Anthropic公开历代Claude预训练损失曲线，实际烧掉的算力远低于预期。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
@@ -214,13 +390,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:上世纪国产agent论文火了 满篇当今ai热词 武汉理工出品",
+    "aiSummary": "1999年武汉理工论文提出Agent需有记忆，与当今AI热词契合。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "1999年武汉理工论文提出Agent需有记忆，与当今AI热词契合。"
+    ]
   },
   {
     "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
@@ -231,11 +406,29 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:刚刚 openai宣称证伪四维光滑庞加莱猜想",
+    "aiSummary": "OpenAI宣称证伪四",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
+    ]
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "published": "2026-12-05T09:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:joint statement from openai and anthropic on recent advances in cryptography",
+    "category": "应用落地",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "量子"
     ],
-    "aiSummary": "OpenAI宣称证伪四",
+    "aiSummary": "OpenAI与Anthropic联合声明：部分在线密码学有弱点，支持加速采用NI",
     "summaryStatus": "ai"
   },
   {
@@ -247,12 +440,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:刚刚 奥数金牌正式进入15b模型时代 国产开源 手机就能跑",
+    "aiSummary": "国产开源MiniCPM5-15B-A2.5B模型实现奥数金牌水平，手机",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "国产开源MiniCPM5-15B-A2.5B模型实现奥数金牌水平，手机",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Lawrence Lessig",
@@ -279,12 +472,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:最新研究 失眠怕不是缺维d了",
+    "aiSummary": "最新研究称失眠可能与缺乏维D有关，需注意补充。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究论文"
-    ],
-    "aiSummary": "最新研究称失眠可能与缺乏维D有关，需注意补充。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Claude之父：黄仁勋是个贪婪的人",
@@ -295,13 +488,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:claude之父 黄仁勋是个贪婪的人",
+    "aiSummary": "Anthropic CEO批评黄仁勋贪婪，称其只顾利益，与自家文化形成对比。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Anthropic"
-    ],
-    "aiSummary": "Anthropic CEO批评黄仁勋贪婪，称其只顾利益，与自家文化形成对比。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
@@ -312,12 +505,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:给机器人算时薪 给skill建工厂 逐际动力又爆非共识了",
+    "aiSummary": "逐际动力为机器人算时薪、为技能建工厂，强调身体可弃但技能留存。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
-    ],
-    "aiSummary": "逐际动力为机器人算时薪、为技能建工厂，强调身体可弃但技能留存。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
@@ -328,12 +521,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:克雷数学研究所 糟了 当初也妹说这100万难题大奖必须发给人啊",
+    "aiSummary": "克雷数学研究所担忧AI解题像抄答案，百万大奖规则或需调整。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究论文"
-    ],
-    "aiSummary": "克雷数学研究所担忧AI解题像抄答案，百万大奖规则或需调整。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
@@ -344,13 +537,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:屋漏偏逢暴雨 英伟达cuda在github被开源了",
+    "aiSummary": "英伟达CUDA在GitHub开源，开源方案性能反杀官方TensorRT。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源",
       "GitHub"
-    ],
-    "aiSummary": "英伟达CUDA在GitHub开源，开源方案性能反杀官方TensorRT。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -405,7 +598,7 @@
   {
     "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
     "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-    "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features",
+    "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features da",
     "published": "2026-12-04T23:34:10.000Z",
     "source": "Simon Willison",
     "sourceId": "simonwillison",
@@ -485,22 +678,6 @@
     ]
   },
   {
-    "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-    "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-    "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nea",
-    "published": "2026-12-04T19:11:44.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:world s wealthiest investors are putting ai at the center of their riskiest futu",
-    "aiSummary": "瑞银报告称全球亿万富翁财富增25%至19.7万亿美元，440位登月富豪将近四成资",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
@@ -551,27 +728,11 @@
     ]
   },
   {
-    "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-    "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-    "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. T",
-    "published": "2026-12-04T17:56:52.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:black forest labs launches flux 3 1 image with three second 1 megapixel edits st",
-    "aiSummary": "Black Forest Labs发布FLUX 3.1，3秒编辑百万像素图，起价",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像"
-    ]
-  },
-  {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
     "link": "https://an.dywa.ng/ecc.html",
     "published": "2026-12-04T16:00:11Z",
-    "points": 966,
-    "comments": 649,
+    "points": 982,
+    "comments": 668,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -636,8 +797,8 @@
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
     "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
     "published": "2026-12-04T13:35:38Z",
-    "points": 609,
-    "comments": 343,
+    "points": 612,
+    "comments": 349,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -733,8 +894,8 @@
     "title": "Avoiding embarrassment is getting expensive",
     "link": "https://tornikeo.com/avoiding-embarrassment/",
     "published": "2026-12-04T07:29:18Z",
-    "points": 480,
-    "comments": 271,
+    "points": 486,
+    "comments": 272,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -750,8 +911,8 @@
     "title": "Intellectual Debt After Generative AI",
     "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "published": "2026-12-04T07:24:44Z",
-    "points": 649,
-    "comments": 438,
+    "points": 689,
+    "comments": 468,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -767,7 +928,7 @@
     "title": "Qwen4-35B-A3B",
     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "published": "2026-12-04T02:12:12Z",
-    "points": 1002,
+    "points": 1017,
     "comments": 246,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -784,8 +945,8 @@
     "title": "I quit big tech to build with AI",
     "link": "https://drawsolve.com/blog/building-with-ai",
     "published": "2026-12-04T00:55:48Z",
-    "points": 858,
-    "comments": 474,
+    "points": 868,
+    "comments": 480,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1061,22 +1222,6 @@
     ]
   },
   {
-    "title": "My AI shopping agent failed me on Black Friday",
-    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
-    "published": "2026-12-03T17:42:52.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:my ai shopping agent failed me on black friday",
-    "aiSummary": "AI购物代理黑色星期五购物失败，引发对其实用性的质疑。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
-    ]
-  },
-  {
     "title": "‘The board did not ask me to leave,’ Jensen Huang says",
     "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
     "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
@@ -1090,23 +1235,6 @@
     "summaryStatus": "ai",
     "tags": [
       "英伟达"
-    ]
-  },
-  {
-    "title": "LinkedIn still has a ton of AI posts",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c",
-    "published": "2026-12-03T17:30:05.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:linkedin still has a ton of ai posts",
-    "aiSummary": "GPTZero：LinkedIn全AI帖子占比从3月30%升至7月42%，尽管5",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "政策",
-      "GPT"
     ]
   },
   {
@@ -1149,17 +1277,17 @@
     "link": "https://github.com/pihedy/laravel-cobol",
     "published": "2026-12-03T16:37:44Z",
     "points": 472,
-    "comments": 169,
+    "comments": 170,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50748433",
+    "aiSummary": "Laravel框架理念移植至COBOL，为遗留系统开发引入现代化框架支持。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Laravel框架理念移植至COBOL，为遗留系统开发引入现代化框架支持。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
@@ -1199,8 +1327,8 @@
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
     "link": "https://github.com/MiniMax-AI/MiniMax-M4",
     "published": "2026-12-03T15:52:34Z",
-    "points": 564,
-    "comments": 203,
+    "points": 567,
+    "comments": 204,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1348,7 +1476,7 @@
     "link": "https://ai-killchain.airwars.org",
     "published": "2026-12-03T08:18:38Z",
     "points": 547,
-    "comments": 457,
+    "comments": 462,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1410,22 +1538,6 @@
     ]
   },
   {
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "published": "2026-12-03T02:10:36.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:openai reverses cursor cutoff after new deal with spacex",
-    "aiSummary": "OpenAI与SpaceX达成新协议，决定继续合作Cursor，撤销此前断联决定",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI"
-    ]
-  },
-  {
     "title": "Datasette Charts: Datasette Advent Day 2",
     "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, c",
@@ -1446,8 +1558,8 @@
     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
     "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "published": "2026-12-02T21:26:00Z",
-    "points": 1000,
-    "comments": 237,
+    "points": 1001,
+    "comments": 238,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1457,22 +1569,6 @@
     "summaryStatus": "ai",
     "tags": [
       "量子"
-    ]
-  },
-  {
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "published": "2026-12-02T20:46:53.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:bernie sanders declares ai a national emergency and calls upon congress to preve",
-    "aiSummary": "桑德斯称AI为国家紧急状态，呼吁国会防止人类灾难。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达"
     ]
   },
   {
@@ -1564,7 +1660,7 @@
     "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
     "published": "2026-12-02T18:00:41Z",
     "points": 628,
-    "comments": 519,
+    "comments": 524,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1612,7 +1708,7 @@
   {
     "title": "Joint statement on transition to post-quantum cryptography",
     "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "published": "2026-12-02T08:00:00.000Z",
     "source": "OpenAI News",
     "sourceId": "openai",
@@ -1631,18 +1727,18 @@
     "title": "Code-driven AI illustrations are more useful than images from image models",
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "published": "2026-12-02T01:56:11Z",
-    "points": 470,
+    "points": 472,
     "comments": 201,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50724017",
+    "aiSummary": "代码驱动AI插图比图像模型生成的图像更实用。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "图像"
-    ],
-    "aiSummary": "代码驱动AI插图比图像模型生成的图像更实用。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -1832,19 +1928,19 @@
     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
     "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
     "published": "2026-12-01T16:27:59Z",
-    "points": 463,
+    "points": 464,
     "comments": 208,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50717029",
+    "aiSummary": "Claude提示缓存仅5分钟，GPT达30分钟，对比暂停成本差异。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "GPT"
-    ],
-    "aiSummary": "Claude提示缓存仅5分钟，GPT达30分钟，对比暂停成本差异。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Josh Dunsterville",
@@ -1912,87 +2008,6 @@
     "summaryStatus": "ai",
     "tags": [
       "推理"
-    ]
-  },
-  {
-    "title": "datasette 1.0a45",
-    "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-    "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags",
-    "published": "2026-12-01T00:04:32.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:datasette 1 0a45",
-    "aiSummary": "datasette 1.0a45发布，新增多对多关系显示与编辑功能。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集",
-      "视频"
-    ]
-  },
-  {
-    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-    "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-    "published": "2026-11-30T22:19:21.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:february s steam next fest is canceled as valve is swamped by ai slop",
-    "aiSummary": "Valve取消2月Steam Next Fest，因AI游戏泛滥审核跟不上。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "summary": "",
-    "published": "2026-11-30T22:15:02.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:state of open source on hugging face fall 2026",
-    "aiSummary": "Hugging Face发布2026秋季开源生态报告，揭示开源AI现状。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
-    ]
-  },
-  {
-    "title": "China’s new export rules may block US access to robotics hardware",
-    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-    "published": "2026-11-30T22:07:30.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:china s new export rules may block us access to robotics hardware",
-    "aiSummary": "中国新出口规则或阻美企获取机器人硬件，特斯拉等仍依赖中国供应链。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
-    ]
-  },
-  {
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-    "published": "2026-11-30T20:13:36.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:amazon takes another shot at productivity software this time with ai agents",
-    "aiSummary": "亚马逊推出AI智能体，可编辑文档表格并留言，再攻生产力软件。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
     ]
   }
 ]
