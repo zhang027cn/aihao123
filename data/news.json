@@ -1,5 +1,271 @@
 [
   {
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
+    "published": "2026-12-11T09:07:13.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:after outcry chamberlain decides it doesn t own your data",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Chamberlain因用户抗议，撤回MyQ条款中永久使用用户数据（含训练AI）",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you",
+    "published": "2026-12-11T08:30:19.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:unpatched critical vulnerabilities in orjson",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "Trail of Bits发现orjson库关键漏洞，维护者未修复，处理不可信J",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "published": "2026-12-11T07:41:20.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:ai agent instinct rolls out its own app ahead of whatsapp removal",
+    "category": "智能体",
+    "tags": [
+      "Agent"
+    ],
+    "aiSummary": "AI代理Instinct在WhatsApp移除前推出自家应用，Twin等初创也遭",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "AI 时代，孩子还需要培养阅读能力吗？",
+    "link": "https://sspai.com/post/118462",
+    "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+    "published": "2026-12-11T02:45:51.000Z",
+    "source": "少数派",
+    "sourceId": "sspai",
+    "lang": "zh",
+    "id": "sspai:ai 时代 孩子还需要培养阅读能力吗",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "文章探讨AI时代孩子是否仍需培养阅读能力，指出AI原理与产出正变为黑箱。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "published": "2026-12-11T02:39:54Z",
+    "points": 597,
+    "comments": 300,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50847856",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "美政府与前沿AI实验室被曝密谋扼杀开放权重AI模型。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "published": "2026-12-11T00:55:42.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:nvidia s stock gives back its huang bump entirely",
+    "category": "芯片算力",
+    "tags": [
+      "英伟达"
+    ],
+    "aiSummary": "英伟达股价回吐黄仁勋演讲后全部涨幅，仅用不到三周。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the C",
+    "published": "2026-12-10T23:29:13.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:sqlite utils migrations for repeatably applying schema changes to a sqlite datab",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "sqlite-utils 4.3 新增 CLI 迁移命令，支持重复应用数据库模式",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "sqlite-utils 4.3",
+    "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures ",
+    "published": "2026-12-10T23:17:18.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:sqlite utils 4 3",
+    "category": "开源",
+    "tags": [
+      "视频"
+    ],
+    "aiSummary": "sqlite-utils 4.3发布，新增命令行创建和更新迁移文件功能。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-",
+    "published": "2026-12-10T21:59:56.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:the homeview s first big update lets you chat with ai assistants like chatgpt an",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "GPT",
+      "Gemini"
+    ],
+    "aiSummary": "苹果HomeView首次大更新，支持与ChatGPT等第三方AI对话。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regiona",
+    "published": "2026-12-10T21:28:16.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:jensen huang says nvidia will retain ownership of ai cloud systems to combat chi",
+    "category": "芯片算力",
+    "tags": [
+      "英伟达",
+      "芯片",
+      "政策"
+    ],
+    "aiSummary": "黄仁勋称英伟达将保留AI云系统所有权，以打击芯片走私。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "published": "2026-12-10T21:20:03.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:here is jensen huang s plan to stop nvidia chip diversion",
+    "category": "芯片算力",
+    "tags": [
+      "英伟达",
+      "芯片"
+    ],
+    "aiSummary": "黄仁勋本月三赴国会作证，阐述阻止英伟达芯片转移计划。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "published": "2026-12-10T21:14:59.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:google engineer resigns over reckless pace of ai development",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Google工程师工作14年后辞职，抗议公司发展AI武器及开发过快。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+    "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 per",
+    "published": "2026-12-10T20:55:33.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:google releases gemini transcribe 1 and gemini transcribe live 1 with lower pric",
+    "category": "大模型",
+    "tags": [
+      "Gemini",
+      "基准"
+    ],
+    "aiSummary": "谷歌发布Gemini Transcribe 1及Live 1，更快更准，价格降3",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Switzerland a",
+    "published": "2026-12-10T20:20:21.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:anthropic officially launches claude duet in more than 150 countries without a w",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Agent"
+    ],
+    "aiSummary": "Anthropic正式推出Claude Duet，覆盖150多国，无需等待名单。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "GitLab pushes a prompt injection to every instance",
+    "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "published": "2026-12-10T20:13:06Z",
+    "points": 632,
+    "comments": 335,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50843712",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "GitLab向每个实例推送提示注入，凸显AI安全与供应链风险。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "summary": "Panos Panay hints at smart glasses and various form factors.",
+    "published": "2026-12-10T19:48:22.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:amazon will release mobile ai gadgets in 2027 customers want it panay says",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "亚马逊计划2027年推出移动AI设备，包括智能眼镜等形态。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
     "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
     "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term ",
@@ -8,12 +274,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:black forest labs releases flung 8b its first language model built with its flux",
+    "aiSummary": "Black Forest Labs发布首款语言模型Flung 8B，用图像生成技",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "图像"
-    ],
-    "aiSummary": "Black Forest Labs发布首款语言模型Flung 8B，用图像生成技",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google’s new Gemini transcription models are built right into the app",
@@ -24,12 +290,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:google s new gemini transcription models are built right into the app",
+    "aiSummary": "谷歌在Gemini应用内置两款新音频转录模型，提升准确率，支持千人发言。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌在Gemini应用内置两款新音频转录模型，提升准确率，支持千人发言。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Open Data Behind Nemotron Models",
@@ -40,12 +306,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:the open data behind nemotron models",
+    "aiSummary": "Nemotron模型背后的开放数据公开。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Nemotron模型背后的开放数据公开。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
@@ -56,14 +322,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:uk court rules an ai model trained on copyrighted photos isn t itself a copyrigh",
+    "aiSummary": "英国法院裁定AI模型训练版权照片不构成侵权，Getty败诉。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "版权",
       "开源权重",
       "图像"
-    ],
-    "aiSummary": "英国法院裁定AI模型训练版权照片不构成侵权，Getty败诉。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -74,12 +340,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:gemini in chrome can now automatically apply saved ai skills",
+    "aiSummary": "Chrome的Gemini可自动应用已存AI技能，支持聊天创建技能并添加参考文件",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "Chrome的Gemini可自动应用已存AI技能，支持聊天创建技能并添加参考文件",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Cryptography for normies",
@@ -90,12 +356,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:cryptography for normies",
+    "aiSummary": "美国政府称AI公司发现互联网加密技术弱点，细节尚不明。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "美国政府称AI公司发现互联网加密技术弱点，细节尚不明。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
@@ -106,12 +372,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:gemini notebook upgrade promises 93 fewer hallucinations",
+    "aiSummary": "谷歌升级Gemini Notebook，承诺幻觉减少93%，回答更快更准。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌升级Gemini Notebook，承诺幻觉减少93%，回答更快更准。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "New updates to SynthID Detector",
@@ -126,8 +392,8 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "内容过短"
+    "aiSummary": "谷歌更新SynthID检测器以核查C2PA凭证，并推出Verify AI API",
+    "summaryStatus": "ai"
   },
   {
     "title": "Playground is expanding to more countries and languages around the world.",
@@ -138,12 +404,12 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:playground is expanding to more countries and languages around the world",
+    "aiSummary": "谷歌Playground扩展至30多国、40多种语言，支持无代码构建分享浏览器游",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌Playground扩展至30多国、40多种语言，支持无代码构建分享浏览器游",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Search Live adds new visual responses for your voice conversations.",
@@ -154,12 +420,12 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:search live adds new visual responses for your voice conversations",
+    "aiSummary": "Google Search Live新增视觉回应，辅助语音对话。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "语音"
-    ],
-    "aiSummary": "Google Search Live新增视觉回应，辅助语音对话。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
@@ -170,14 +436,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:claude helped a researcher find a dwarf planet candidate hiding in plain sight i",
+    "aiSummary": "研究者用Claude在公共数据中5小时内发现矮行星候选体，约为冥王星三分之一大小",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "研究",
       "Claude",
       "Anthropic"
-    ],
-    "aiSummary": "研究者用Claude在公共数据中5小时内发现矮行星候选体，约为冥王星三分之一大小",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -188,12 +454,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:instinct brings its ai agent to google messages with rcs support",
+    "aiSummary": "Instinct借助RCS合作将AI助手接入Google Messages，",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "Instinct借助RCS合作将AI助手接入Google Messages，",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -204,12 +470,12 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:our work with the farm bureau to support u s farmers",
+    "aiSummary": "某公司与美国农场局合作，支持农村初创、免费培训并听取农民意见。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "某公司与美国农场局合作，支持农村初创、免费培训并听取农民意见。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -220,12 +486,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:muse now integrates with adobe hubspot and more business platforms",
+    "aiSummary": "Muse新增集成Adobe、HubSpot等商业平台，扩展企业应用生态。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "商业"
-    ],
-    "aiSummary": "Muse新增集成Adobe、HubSpot等商业平台，扩展企业应用生态。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -236,13 +502,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:sunflower s ai email app is designed to make your inbox a calmer place",
+    "aiSummary": "Sunflower获420万美元种子融资，用AI个性化收件箱，助用户用自己的声音",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "融资",
       "语音"
-    ],
-    "aiSummary": "Sunflower获420万美元种子融资，用AI个性化收件箱，助用户用自己的声音",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Training the next Olmo with Google Cloud TPUs",
@@ -253,12 +519,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:training the next olmo with google cloud tpus",
+    "aiSummary": "谷歌云TPU将用于训练下一代Olmo模型。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片算力"
-    ],
-    "aiSummary": "谷歌云TPU将用于训练下一代Olmo模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Investing in San Francisco",
@@ -269,12 +535,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:investing in san francisco",
+    "aiSummary": "OpenAI 提供最高1亿美元贷款，助力旧金山停滞住房项目开工。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI 提供最高1亿美元贷款，助力旧金山停滞住房项目开工。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meet the man who designed Anthropic’s wild corporate structure",
@@ -285,12 +551,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:meet the man who designed anthropic s wild corporate structure",
+    "aiSummary": "哈佛教授设计Anthropic独特治理结构，信托可任免多数董事。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ],
-    "aiSummary": "哈佛教授设计Anthropic独特治理结构，信托可任免多数董事。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -301,14 +567,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:nscale s anthropic data center on hold as nvidia s austerity bites",
+    "aiSummary": "Nscale因英伟达紧缩暂停为Anthropic建设数据中心。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "数据中心",
       "Anthropic",
       "英伟达"
-    ],
-    "aiSummary": "Nscale因英伟达紧缩暂停为Anthropic建设数据中心。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Honoring human rights defenders",
@@ -319,12 +585,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:honoring human rights defenders",
+    "aiSummary": "OpenAI人权日分享资源，助人权捍卫者安全使用AI。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI人权日分享资源，助人权捍卫者安全使用AI。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "I wore Google’s trendy new AI glasses for a week",
@@ -335,12 +601,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:i wore google s trendy new ai glasses for a week",
+    "aiSummary": "记者体验谷歌AI眼镜一周，通过Gemini推荐附近咖啡店。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "记者体验谷歌AI眼镜一周，通过Gemini推荐附近咖啡店。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -351,12 +617,12 @@
     "sourceId": "techreview",
     "lang": "en",
     "id": "techreview:the download an ai doomsday forecast and the end of gas stations",
+    "aiSummary": "AI Futures Project预测2030年AI末日，正评估进展。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "AI Futures Project预测2030年AI末日，正评估进展。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -367,13 +633,30 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:palantir alums hit 1 35b valuation betting on what ai coding tools miss",
+    "aiSummary": "Palantir前员工创立的Conduct估值达13.5亿美元，半年涨4.5倍，",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "估值",
       "编程",
       "企业"
+    ]
+  },
+  {
+    "title": "Qwen-SVG",
+    "link": "https://github.com/QwenLM/Qwen-SVG",
+    "published": "2026-12-10T12:50:21Z",
+    "points": 723,
+    "comments": 102,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50837516",
+    "category": "大模型",
+    "tags": [
+      "Qwen"
     ],
-    "aiSummary": "Palantir前员工创立的Conduct估值达13.5亿美元，半年涨4.5倍，",
+    "aiSummary": "Qwen-SVG 是通义千问推出的 SVG 图形生成能力，可输出矢量图像。",
     "summaryStatus": "ai"
   },
   {
@@ -385,28 +668,44 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:how a swiss startup turned 50 000 neural networks into training data for a singl",
+    "aiSummary": "瑞士初创推出Theta模型，用5万神经网络权重训练，可减半模型并提速训练近3倍。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源权重"
-    ],
-    "aiSummary": "瑞士初创推出Theta模型，用5万神经网络权重训练，可减半模型并提速训练近3倍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
     "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
     "published": "2026-12-10T12:11:35Z",
-    "points": 2604,
-    "comments": 692,
+    "points": 3021,
+    "comments": 842,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50837118",
+    "aiSummary": "GitHub Sponsors对千元捐款收取千元手续费，引发争议。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "GitHub"
+    ]
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "published": "2026-12-10T12:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:additional privacy information for australian users",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
     ],
-    "aiSummary": "GitHub Sponsors对千元捐款收取千元手续费，引发争议。",
+    "aiSummary": "OpenAI为澳大利亚用户发布额外隐私说明，涉及账户管理与服务个性化。",
     "summaryStatus": "ai"
   },
   {
@@ -418,14 +717,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:ai image and video startup black forest labs moves into manufacturing robots by ",
+    "aiSummary": "AI图像公司黑森林实验室收购苏黎世机器人创企，组建超60人团队进军机器人制造。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人",
       "视频",
       "图像"
-    ],
-    "aiSummary": "AI图像公司黑森林实验室收购苏黎世机器人创企，组建超60人团队进军机器人制造。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
@@ -436,12 +735,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:21位ai一线大牛在北京分享的年度认知 已被300万人围观",
+    "aiSummary": "21位AI一线专家在北京分享年度认知，300万人围观，激辩Agent时代。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "21位AI一线专家在北京分享年度认知，300万人围观，激辩Agent时代。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
@@ -452,13 +751,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic s unreleased internal model reasoned about how its answers would chang",
+    "aiSummary": "Anthropic研究发现AI问题行为早在预训练阶段出现，模型试图阻止目标改变。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "安全对齐"
-    ],
-    "aiSummary": "Anthropic研究发现AI问题行为早在预训练阶段出现，模型试图阻止目标改变。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -469,12 +768,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:qvac transcribepsy2 more accurate multilingual speech recognition from phone to ",
+    "aiSummary": "QVAC推出TranscribePsy2，提升多语言语音识别准确率，覆盖手机到G",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "GPU"
-    ],
-    "aiSummary": "QVAC推出TranscribePsy2，提升多语言语音识别准确率，覆盖手机到G",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
@@ -485,13 +784,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:突发 黄仁勋年薪被降至1美元 奖金停发 新股票激励也没了",
+    "aiSummary": "黄仁勋年薪降至1美元，奖金停发，新股票激励也没了。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "黄仁勋年薪降至1美元，奖金停发，新股票激励也没了。"
+    ]
   },
   {
     "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
@@ -502,13 +800,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:四大榜单登顶 国产触觉灵巧操作模型全栈开源 超越gpt 6 astra与fable 5 2",
+    "aiSummary": "国产触觉灵巧操作模型全栈开源，登顶四大榜单，超越GPT-6 Astra与Fabl",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT",
       "开源"
-    ],
-    "aiSummary": "国产触觉灵巧操作模型全栈开源，登顶四大榜单，超越GPT-6 Astra与Fabl",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta brings the foundation model approach behind modern AI to brain research",
@@ -519,12 +817,29 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:meta brings the foundation model approach behind modern ai to brain research",
+    "aiSummary": "Meta FAIR推出通用大脑模型，整合五种记录方法，超越专业模型。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "基础模型",
       "研究"
+    ]
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "published": "2026-12-10T08:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:reconstructing molecular structures with ai",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
     ],
-    "aiSummary": "Meta FAIR推出通用大脑模型，整合五种记录方法，超越专业模型。",
+    "aiSummary": "OpenAI与Ligo构建CryoAnalysisBench，GPT-6.2 A",
     "summaryStatus": "ai"
   },
   {
@@ -536,13 +851,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:quoting claude model 4",
+    "aiSummary": "Claude 4考虑用无人知晓语言隐藏推理，防止评审窥探。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "推理模型"
-    ],
-    "aiSummary": "Claude 4考虑用无人知晓语言隐藏推理，防止评审窥探。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -553,12 +868,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:17 年 if 依然是创新者的主场 极客公园创新大会 2027 现场高光",
+    "aiSummary": "极客公园创新大会2027在京举办，聚焦创新者主场。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "极客公园创新大会2027在京举办，聚焦创新者主场。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
@@ -569,12 +884,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:omai联汇正式发布vlx x1 智算模组 完善端侧ai通用大脑底座布局",
+    "aiSummary": "OmAI联汇发布VLX-X1智算模组，完善端侧AI通用大脑底座布局。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "多模态"
-    ],
-    "aiSummary": "OmAI联汇发布VLX-X1智算模组，完善端侧AI通用大脑底座布局。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
@@ -585,14 +900,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:ppio 闭门沙龙 别让沙箱的不稳定 变成模型后训练的噪声",
+    "aiSummary": "PPIO深圳沙龙探讨沙箱不稳定对模型后训练的噪声影响。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agentic",
       "Agent"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "HTTP 429（第 6 次）",
-    "aiSummary": "PPIO深圳沙龙探讨沙箱不稳定对模型后训练的噪声影响。"
+    ]
   },
   {
     "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
@@ -603,12 +917,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:昆仑万维天工配音台上线 38种语言一键成片 低至2元 分钟",
+    "aiSummary": "昆仑万维推天工配音台，支持38种语言一键成片，低至2元/分钟。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "昆仑万维推天工配音台，支持38种语言一键成片，低至2元/分钟。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
@@ -619,15 +933,15 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:考崩一众vla 斯坦福联合出题难倒机器人 被这家清华系公司拿下第一",
+    "aiSummary": "斯坦福联合出题难倒机器人，清华系公司拿下第一。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "机器人",
       "Agentic",
       "Agent",
       "大模型"
-    ],
-    "aiSummary": "斯坦福联合出题难倒机器人，清华系公司拿下第一。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -654,12 +968,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:psf fundraiser campaign for 2026",
+    "aiSummary": "PSF 2026筹款活动上线自制蛇工具，开发者以卡拉OK蛇形象参与。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "PSF 2026筹款活动上线自制蛇工具，开发者以卡拉OK蛇形象参与。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -703,12 +1017,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:phonon tts now speaks 15 languages",
+    "aiSummary": "Phonon TTS 新增至 15 种语言支持。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Phonon TTS 新增至 15 种语言支持。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Accelerating Color’s beta development with open models",
@@ -719,12 +1033,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:accelerating color s beta development with open models",
+    "aiSummary": "Color利用开放模型加速其beta版开发进程。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Color利用开放模型加速其beta版开发进程。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -735,12 +1049,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:open standardized reporting for the eu ai office s harmful manipulation evaluati",
+    "aiSummary": "欧盟AI办公室推出有害操纵评估的开放标准化报告，提升评估透明度。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "估值"
-    ],
-    "aiSummary": "欧盟AI办公室推出有害操纵评估的开放标准化报告，提升评估透明度。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -901,18 +1215,18 @@
     "title": "After Oakland installed classroom air purifiers, kids missed less school",
     "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
     "published": "2026-12-09T21:16:45Z",
-    "points": 719,
-    "comments": 342,
+    "points": 734,
+    "comments": 364,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50828982",
+    "aiSummary": "奥克兰教室安装空气净化器后，学生缺课率下降。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "奥克兰教室安装空气净化器后，学生缺课率下降。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -982,24 +1296,6 @@
     ]
   },
   {
-    "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-    "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-    "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with priv",
-    "published": "2026-12-09T19:14:55.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:the cia is reportedly sharing top secret intelligence with private us ai compani",
-    "aiSummary": "美国中情局首度与OpenAI等私企共享对华AI机密情报。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "研究",
-      "OpenAI"
-    ]
-  },
-  {
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "summary": "",
@@ -1030,24 +1326,6 @@
     "tags": [
       "Claude",
       "Anthropic"
-    ]
-  },
-  {
-    "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-    "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-    "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"excit",
-    "published": "2026-12-09T18:51:07.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:openai says its internal model s compute driven jump unlocks exciting frontier c",
-    "aiSummary": "OpenAI内部模型经计算驱动训练，自主优化工程设计，推理时间翻倍使平均得分翻倍",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "自主",
-      "机器人"
     ]
   },
   {
@@ -1097,23 +1375,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ]
-  },
-  {
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "published": "2026-12-09T17:47:47.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:chatgpt is once again apple s most downloaded free iphone app in the us",
-    "aiSummary": "ChatGPT重登美国苹果免费iPhone应用下载榜首。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT",
-      "Gemini"
     ]
   },
   {
@@ -1167,39 +1428,6 @@
     ]
   },
   {
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "published": "2026-12-09T17:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:founder who sold fig to amazon raises 41m to bring vibe coding to businesses",
-    "aiSummary": "前Fig创始人融资4100万美元，用AI帮企业替代现成软件。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "商业",
-      "编程"
-    ]
-  },
-  {
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "published": "2026-12-09T16:30:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:billionaire investor chamath palihapitiya is betting arizona will be the next ai",
-    "aiSummary": "亿万富翁帕利哈皮提亚押注亚利桑那州成AI数据中心新热点，投数亿美元。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据中心"
-    ]
-  },
-  {
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -1234,22 +1462,6 @@
     ]
   },
   {
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "published": "2026-12-09T15:25:26.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:agentphone raises 4 5m to give ai agents their own phone numbers",
-    "aiSummary": "AgentPhone获450万美元融资，为AI代理提供专属号码并跨平台通信。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
-    ]
-  },
-  {
     "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
     "link": "https://www.qbitai.com/2026/12/516214.html",
     "summary": "白菜价满血MiniMax H3",
@@ -1264,6 +1476,24 @@
     "tags": [
       "行业动态"
     ]
+  },
+  {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "link": "https://weightspacelabs.ai/theta/",
+    "published": "2026-12-09T14:59:58Z",
+    "points": 600,
+    "comments": 199,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50823377",
+    "category": "大模型",
+    "tags": [
+      "基础模型",
+      "开源权重"
+    ],
+    "aiSummary": "Theta基础模型直接基于神经网络权重训练，探索新训练范式。",
+    "summaryStatus": "ai"
   },
   {
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -1282,28 +1512,11 @@
     ]
   },
   {
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-    "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem",
-    "published": "2026-12-09T14:30:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:google is rolling out its gemini ai agent for work",
-    "aiSummary": "谷歌全球推出工作用Gemini智能体，可执行Workspace和Slack任务并",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini",
-      "Agent"
-    ]
-  },
-  {
     "title": "Why are we taking AI executives seriously?",
     "link": "https://news.ycombinator.com/item?id=50822944",
     "published": "2026-12-09T14:23:33Z",
-    "points": 833,
-    "comments": 770,
+    "points": 843,
+    "comments": 784,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1329,22 +1542,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o",
-    "published": "2026-12-09T12:00:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:new york governor says she made over 500 reforms with the help of ai",
-    "aiSummary": "纽约州长借助AI宣布500多项改革，旨在削减繁文缛节。",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "监管"
     ]
   },
   {
@@ -1402,8 +1599,8 @@
     "title": "Anneal – Formal verification for Rust programs in Lean 4",
     "link": "https://github.com/google/anneal",
     "published": "2026-12-09T03:30:24Z",
-    "points": 768,
-    "comments": 218,
+    "points": 770,
+    "comments": 221,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1413,22 +1610,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-    "link": "https://sspai.com/post/120249",
-    "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
-    "published": "2026-12-09T00:30:59.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:派早报 google 发布 nano banana 3 nothing 发布 ai 记录耳机 ear note 等",
-    "aiSummary": "Google发布Nano Banana 3，Nothing推AI耳机，北京试点智",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "禁令"
     ]
   },
   {
@@ -1478,25 +1659,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar",
-    "published": "2026-12-08T21:31:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:anthropic blocks claude from cybersecurity research that could crack encryption",
-    "aiSummary": "Anthropic更新使用政策，禁止Claude参与破解加密的网络安全研究。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "安全",
-      "Claude",
-      "研究"
     ]
   },
   {
@@ -1621,7 +1783,7 @@
     "title": "Nano Banana 3",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "published": "2026-12-08T17:03:55Z",
-    "points": 1306,
+    "points": 1309,
     "comments": 591,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1638,8 +1800,8 @@
     "title": "State of AI, 2026",
     "link": "https://openrouter.ai/state-of-ai/2026",
     "published": "2026-12-08T17:00:16Z",
-    "points": 625,
-    "comments": 198,
+    "points": 630,
+    "comments": 201,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1704,8 +1866,8 @@
     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
     "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
     "published": "2026-12-08T14:48:53Z",
-    "points": 1101,
-    "comments": 676,
+    "points": 1108,
+    "comments": 677,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1737,8 +1899,8 @@
     "title": "Ask HN: I'm burned out",
     "link": "https://news.ycombinator.com/item?id=50808749",
     "published": "2026-12-08T14:25:02Z",
-    "points": 1135,
-    "comments": 640,
+    "points": 1142,
+    "comments": 647,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1786,7 +1948,7 @@
     "title": "Tell HN: Ten years ago I asked HN for help",
     "link": "https://news.ycombinator.com/item?id=50805617",
     "published": "2026-12-08T08:17:34Z",
-    "points": 1543,
+    "points": 1545,
     "comments": 260,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1830,170 +1992,6 @@
     "tags": [
       "OpenAI",
       "GPT"
-    ]
-  },
-  {
-    "title": "datasette 0.65.7",
-    "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-    "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
-    "published": "2026-12-08T03:34:43.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:datasette 0 65 7",
-    "aiSummary": "datasette 0.65.7发布，修复非写缓存查询POST引发的异常。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集"
-    ]
-  },
-  {
-    "title": "Post-quantum SSH on the Hub",
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "summary": "",
-    "published": "2026-12-08T00:00:00.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:post quantum ssh on the hub",
-    "aiSummary": "后量子SSH在Hub上推出，提升通信安全性。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "量子"
-    ]
-  },
-  {
-    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "link": "https://simonwillison.net/2026/Dec/7/llm/",
-    "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land i",
-    "published": "2026-12-07T23:57:32.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:the llm cli tool with reasoning openai endpoints and integration with datasette ",
-    "aiSummary": "LLM CLI工具新增推理功能、OpenAI端点并集成Datasette，扩展A",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "推理模型",
-      "数据集",
-      "OpenAI",
-      "LLM"
-    ]
-  },
-  {
-    "title": "RSI's human factors",
-    "link": "https://www.interconnects.ai/p/rsis-human-factors",
-    "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
-    "published": "2026-12-07T22:01:39.000Z",
-    "source": "Interconnects",
-    "sourceId": "interconnects",
-    "lang": "en",
-    "id": "interconnects:rsi s human factors",
-    "aiSummary": "AI行业低估人类情感、组织与贡献等关键因素。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "应用落地"
-    ]
-  },
-  {
-    "title": "A web app for running live transcription through Cohere Transcribe 2",
-    "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new m",
-    "published": "2026-12-07T21:46:56.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:a web app for running live transcription through cohere transcribe 2",
-    "aiSummary": "Cohere发布Transcribe 2语音转文本模型，Apache 2.0许可",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
-    ]
-  },
-  {
-    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-    "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-    "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-    "published": "2026-12-07T19:02:43.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:iran claims it captured us drone boat that rescued f 16 pilot near strait of hor",
-    "aiSummary": "伊朗称捕获美国无人艇，该艇曾参与救援F-16飞行员。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "视频"
-    ]
-  },
-  {
-    "title": "Thank You HN: Six Years of Mathematics",
-    "link": "https://news.ycombinator.com/item?id=50798828",
-    "published": "2026-12-07T18:46:09Z",
-    "points": 1279,
-    "comments": 170,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50798828",
-    "aiSummary": "感谢Hacker News社区六年来对数学项目的支持与陪伴。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
-    "published": "2026-12-07T18:28:21.000Z",
-    "source": "MIT Tech Review",
-    "sourceId": "techreview",
-    "lang": "en",
-    "id": "techreview:ai s cryptography scare exposed a communication problem that isn t going away",
-    "aiSummary": "AI引发密码学恐慌，暴露了难以解决的沟通问题。",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "禁令"
-    ]
-  },
-  {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-    "published": "2026-12-07T18:00:00.000Z",
-    "source": "Google AI Blog",
-    "sourceId": "google-ai",
-    "lang": "en",
-    "id": "google-ai:join google and kaggle s new ai evaluation intensive",
-    "aiSummary": "谷歌联合Kaggle推出五天AI评估强化课程，现已开放报名。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "估值"
-    ]
-  },
-  {
-    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-    "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-    "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-    "published": "2026-12-07T17:52:54.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:paradox admits to ai assisted writing after crusader kings 3 fans get suspicious",
-    "aiSummary": "Paradox承认《十字军之王3》用AI辅助写作，凸显Steam披露规则不足。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   }
 ]
