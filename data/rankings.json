@@ -10,8 +10,8 @@
           "fullName": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 321068,
-          "forks": 47026,
+          "stars": 321444,
+          "forks": 47046,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T04:25:46Z",
@@ -26,7 +26,7 @@
             "mcp",
             "productivity"
           ],
-          "heat": 143048
+          "heat": 104936
         },
         {
           "id": "NousResearch/hermes-agent",
@@ -34,11 +34,11 @@
           "fullName": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
-          "stars": 270533,
-          "forks": 61805,
+          "stars": 270760,
+          "forks": 61876,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:17:28Z",
+          "pushedAt": "2026-12-12T05:56:22Z",
           "archived": false,
           "topics": [
             "ai",
@@ -50,7 +50,7 @@
             "claude-code",
             "codex"
           ],
-          "heat": 270467
+          "heat": 270676
         },
         {
           "id": "firecrawl/firecrawl",
@@ -58,11 +58,11 @@
           "fullName": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "stars": 219225,
-          "forks": 11556,
+          "stars": 219540,
+          "forks": 11570,
           "license": "AGPL-3.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:22:27Z",
+          "pushedAt": "2026-12-12T05:20:36Z",
           "archived": false,
           "topics": [
             "ai",
@@ -74,7 +74,7 @@
             "data-extraction",
             "html-to-markdown"
           ],
-          "heat": 211108
+          "heat": 214154
         },
         {
           "id": "DietrichGebert/ponytail",
@@ -82,11 +82,11 @@
           "fullName": "DietrichGebert/ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 208770,
-          "forks": 12131,
+          "stars": 209617,
+          "forks": 12248,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T01:04:04Z",
+          "pushedAt": "2026-12-12T04:18:38Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -98,7 +98,7 @@
             "developer-tools",
             "llm"
           ],
-          "heat": 150785
+          "heat": 196237
         },
         {
           "id": "ollama/ollama",
@@ -106,11 +106,11 @@
           "fullName": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 189915,
-          "forks": 19526,
+          "stars": 189911,
+          "forks": 19554,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T04:59:38Z",
+          "pushedAt": "2026-12-11T23:08:17Z",
           "archived": false,
           "topics": [
             "deepseek",
@@ -122,7 +122,7 @@
             "llama",
             "llm"
           ],
-          "heat": 155545
+          "heat": 147940
         },
         {
           "id": "Significant-Gravitas/AutoGPT",
@@ -130,11 +130,11 @@
           "fullName": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188439,
-          "forks": 45803,
+          "stars": 188465,
+          "forks": 45798,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:07:10Z",
+          "pushedAt": "2026-12-12T05:52:13Z",
           "archived": false,
           "topics": [
             "agentic-ai",
@@ -146,7 +146,7 @@
             "artificial-intelligence",
             "automation"
           ],
-          "heat": 187055
+          "heat": 187865
         },
         {
           "id": "f/prompts.chat",
@@ -154,11 +154,11 @@
           "fullName": "f/prompts.chat",
           "url": "https://github.com/f/prompts.chat",
           "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-          "stars": 179828,
-          "forks": 22843,
+          "stars": 179870,
+          "forks": 22842,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T06:59:27Z",
+          "pushedAt": "2026-12-11T15:22:07Z",
           "archived": false,
           "topics": [
             "ai",
@@ -170,7 +170,7 @@
             "gemini",
             "gpt"
           ],
-          "heat": 158055
+          "heat": 111899
         },
         {
           "id": "huggingface/transformers",
@@ -178,11 +178,11 @@
           "fullName": "huggingface/transformers",
           "url": "https://github.com/huggingface/transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-          "stars": 169785,
-          "forks": 35461,
+          "stars": 169733,
+          "forks": 35470,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:13:49Z",
+          "pushedAt": "2026-12-12T01:50:55Z",
           "archived": false,
           "topics": [
             "audio",
@@ -194,7 +194,7 @@
             "llm",
             "machine-learning"
           ],
-          "heat": 169314
+          "heat": 144977
         },
         {
           "id": "langgenius/dify",
@@ -202,11 +202,11 @@
           "fullName": "langgenius/dify",
           "url": "https://github.com/langgenius/dify",
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-          "stars": 162834,
-          "forks": 25758,
+          "stars": 162878,
+          "forks": 25764,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:14:51Z",
+          "pushedAt": "2026-12-12T05:53:10Z",
           "archived": false,
           "topics": [
             "agent",
@@ -218,7 +218,7 @@
             "claude",
             "deepseek"
           ],
-          "heat": 162499
+          "heat": 162467
         },
         {
           "id": "open-webui/open-webui",
@@ -226,11 +226,11 @@
           "fullName": "open-webui/open-webui",
           "url": "https://github.com/open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stars": 160790,
-          "forks": 23314,
+          "stars": 160863,
+          "forks": 23324,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T09:53:44Z",
+          "pushedAt": "2026-12-12T04:50:24Z",
           "archived": false,
           "topics": [
             "ai",
@@ -242,7 +242,7 @@
             "ollama",
             "ollama-webui"
           ],
-          "heat": 158145
+          "heat": 153771
         },
         {
           "id": "Graphify-Labs/graphify",
@@ -250,8 +250,8 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 159677,
-          "forks": 15387,
+          "stars": 159988,
+          "forks": 15417,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-09T01:27:19Z",
@@ -266,7 +266,7 @@
             "codex",
             "cursor"
           ],
-          "heat": 47404
+          "heat": 38209
         },
         {
           "id": "langchain-ai/langchain",
@@ -274,11 +274,11 @@
           "fullName": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
-          "stars": 150641,
-          "forks": 25270,
+          "stars": 150680,
+          "forks": 25283,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:38:43Z",
+          "pushedAt": "2026-12-12T03:16:51Z",
           "archived": false,
           "topics": [
             "agents",
@@ -290,7 +290,7 @@
             "enterprise",
             "framework"
           ],
-          "heat": 146659
+          "heat": 135615
         },
         {
           "id": "harry0703/MoneyPrinterTurbo",
@@ -298,11 +298,11 @@
           "fullName": "harry0703/MoneyPrinterTurbo",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
           "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-          "stars": 148770,
-          "forks": 24057,
+          "stars": 148844,
+          "forks": 24053,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-09T10:10:07Z",
+          "pushedAt": "2026-12-11T23:18:05Z",
           "archived": false,
           "topics": [
             "ai-video-generator",
@@ -314,7 +314,7 @@
             "short-video",
             "subtitles"
           ],
-          "heat": 49502
+          "heat": 116567
         },
         {
           "id": "JuliusBrussee/caveman",
@@ -322,8 +322,8 @@
           "fullName": "JuliusBrussee/caveman",
           "url": "https://github.com/JuliusBrussee/caveman",
           "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-          "stars": 126113,
-          "forks": 7407,
+          "stars": 126253,
+          "forks": 7384,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-08T21:35:11Z",
@@ -338,7 +338,7 @@
             "meme",
             "prompt-engineering"
           ],
-          "heat": 35730
+          "heat": 29035
         },
         {
           "id": "TauricResearch/TradingAgents",
@@ -346,20 +346,21 @@
           "fullName": "TauricResearch/TradingAgents",
           "url": "https://github.com/TauricResearch/TradingAgents",
           "description": "TradingAgents: Towards Agentic Finance Research",
-          "stars": 126065,
-          "forks": 24094,
+          "stars": 126116,
+          "forks": 24105,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-08T21:46:59Z",
+          "pushedAt": "2026-12-12T03:38:08Z",
           "archived": false,
           "topics": [
             "agent",
             "finance",
+            "investment",
             "llm",
             "multiagent",
             "trading"
           ],
-          "heat": 35800
+          "heat": 115037
         }
       ]
     },
@@ -373,11 +374,11 @@
           "fullName": "morluto/rea",
           "url": "https://github.com/morluto/rea",
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "stars": 496190,
-          "forks": 119366,
+          "stars": 496832,
+          "forks": 119490,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:16:34Z",
+          "pushedAt": "2026-12-12T05:54:05Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -389,7 +390,7 @@
             "dsh-plugin",
             "html"
           ],
-          "heat": 495755
+          "heat": 495889
         },
         {
           "id": "affaan-m/ECC",
@@ -397,8 +398,8 @@
           "fullName": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 321068,
-          "forks": 47026,
+          "stars": 321444,
+          "forks": 47046,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T04:25:46Z",
@@ -413,7 +414,7 @@
             "mcp",
             "productivity"
           ],
-          "heat": 143047
+          "heat": 104936
         },
         {
           "id": "n8n-io/n8n",
@@ -421,11 +422,11 @@
           "fullName": "n8n-io/n8n",
           "url": "https://github.com/n8n-io/n8n",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "stars": 213819,
-          "forks": 61810,
+          "stars": 213894,
+          "forks": 61826,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:17:47Z",
+          "pushedAt": "2026-12-12T02:49:11Z",
           "archived": false,
           "topics": [
             "ai",
@@ -437,7 +438,7 @@
             "integration-framework",
             "integrations"
           ],
-          "heat": 213812
+          "heat": 189236
         },
         {
           "id": "Significant-Gravitas/AutoGPT",
@@ -445,11 +446,11 @@
           "fullName": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188439,
-          "forks": 45803,
+          "stars": 188465,
+          "forks": 45798,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:07:10Z",
+          "pushedAt": "2026-12-12T05:52:13Z",
           "archived": false,
           "topics": [
             "agentic-ai",
@@ -461,7 +462,7 @@
             "artificial-intelligence",
             "automation"
           ],
-          "heat": 187054
+          "heat": 187864
         },
         {
           "id": "langgenius/dify",
@@ -469,11 +470,11 @@
           "fullName": "langgenius/dify",
           "url": "https://github.com/langgenius/dify",
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-          "stars": 162834,
-          "forks": 25758,
+          "stars": 162878,
+          "forks": 25764,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:14:51Z",
+          "pushedAt": "2026-12-12T05:53:10Z",
           "archived": false,
           "topics": [
             "agent",
@@ -485,7 +486,7 @@
             "claude",
             "deepseek"
           ],
-          "heat": 162498
+          "heat": 162466
         },
         {
           "id": "open-webui/open-webui",
@@ -493,11 +494,11 @@
           "fullName": "open-webui/open-webui",
           "url": "https://github.com/open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stars": 160790,
-          "forks": 23314,
+          "stars": 160863,
+          "forks": 23324,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T09:53:44Z",
+          "pushedAt": "2026-12-12T04:50:24Z",
           "archived": false,
           "topics": [
             "ai",
@@ -509,7 +510,7 @@
             "ollama",
             "ollama-webui"
           ],
-          "heat": 158144
+          "heat": 153770
         },
         {
           "id": "farion1231/cc-switch",
@@ -517,11 +518,11 @@
           "fullName": "farion1231/cc-switch",
           "url": "https://github.com/farion1231/cc-switch",
           "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "stars": 160482,
-          "forks": 10447,
+          "stars": 160600,
+          "forks": 10450,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T03:42:19Z",
+          "pushedAt": "2026-12-12T03:37:49Z",
           "archived": false,
           "topics": [
             "ai-tools",
@@ -533,31 +534,7 @@
             "grokbuild",
             "hermes"
           ],
-          "heat": 125902
-        },
-        {
-          "id": "Snailclimb/JavaGuide",
-          "name": "JavaGuide",
-          "fullName": "Snailclimb/JavaGuide",
-          "url": "https://github.com/Snailclimb/JavaGuide",
-          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-          "stars": 159849,
-          "forks": 46063,
-          "license": "Apache-2.0",
-          "openSource": true,
-          "pushedAt": "2026-12-10T08:23:33Z",
-          "archived": false,
-          "topics": [
-            "agent",
-            "ai",
-            "context-engineering",
-            "deepseek",
-            "interview",
-            "java",
-            "mcp",
-            "mysql"
-          ],
-          "heat": 76874
+          "heat": 146462
         },
         {
           "id": "Graphify-Labs/graphify",
@@ -565,8 +542,8 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 159677,
-          "forks": 15387,
+          "stars": 159988,
+          "forks": 15417,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-09T01:27:19Z",
@@ -581,7 +558,31 @@
             "codex",
             "cursor"
           ],
-          "heat": 47404
+          "heat": 38209
+        },
+        {
+          "id": "Snailclimb/JavaGuide",
+          "name": "JavaGuide",
+          "fullName": "Snailclimb/JavaGuide",
+          "url": "https://github.com/Snailclimb/JavaGuide",
+          "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+          "stars": 159855,
+          "forks": 46059,
+          "license": "Apache-2.0",
+          "openSource": true,
+          "pushedAt": "2026-12-11T11:22:55Z",
+          "archived": false,
+          "topics": [
+            "agent",
+            "ai",
+            "context-engineering",
+            "deepseek",
+            "interview",
+            "java",
+            "mcp",
+            "mysql"
+          ],
+          "heat": 90133
         },
         {
           "id": "browser-use/browser-use",
@@ -589,11 +590,11 @@
           "fullName": "browser-use/browser-use",
           "url": "https://github.com/browser-use/browser-use",
           "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-          "stars": 123229,
-          "forks": 13804,
+          "stars": 123270,
+          "forks": 13808,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-09T15:50:25Z",
+          "pushedAt": "2026-12-12T03:48:42Z",
           "archived": false,
           "topics": [
             "ai-agents",
@@ -605,7 +606,7 @@
             "cdp",
             "cloud-browser"
           ],
-          "heat": 44502
+          "heat": 113198
         },
         {
           "id": "paperclipai/paperclip",
@@ -613,11 +614,11 @@
           "fullName": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
           "description": "The open-source app everyone uses to manage agents at work",
-          "stars": 121036,
-          "forks": 20200,
+          "stars": 121195,
+          "forks": 20240,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:48:56Z",
+          "pushedAt": "2026-12-12T05:54:16Z",
           "archived": false,
           "topics": [
             "acpx",
@@ -629,7 +630,7 @@
             "ai-governance",
             "ai-tools"
           ],
-          "heat": 118655
+          "heat": 120980
         },
         {
           "id": "Panniantong/Agent-Reach",
@@ -637,8 +638,8 @@
           "fullName": "Panniantong/Agent-Reach",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "stars": 119501,
-          "forks": 10828,
+          "stars": 119680,
+          "forks": 10843,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-04T13:06:06Z",
@@ -653,7 +654,7 @@
             "cli",
             "cursor"
           ],
-          "heat": 15159
+          "heat": 13753
         },
         {
           "id": "D4Vinci/Scrapling",
@@ -661,11 +662,11 @@
           "fullName": "D4Vinci/Scrapling",
           "url": "https://github.com/D4Vinci/Scrapling",
           "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-          "stars": 109000,
-          "forks": 11481,
+          "stars": 109092,
+          "forks": 11492,
           "license": "BSD-3-Clause",
           "openSource": true,
-          "pushedAt": "2026-12-08T12:34:31Z",
+          "pushedAt": "2026-12-11T18:51:43Z",
           "archived": false,
           "topics": [
             "ai",
@@ -677,7 +678,7 @@
             "data",
             "data-extraction"
           ],
-          "heat": 27912
+          "heat": 74625
         },
         {
           "id": "ruvnet/RuView",
@@ -685,11 +686,11 @@
           "fullName": "ruvnet/RuView",
           "url": "https://github.com/ruvnet/RuView",
           "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-          "stars": 106970,
-          "forks": 13931,
+          "stars": 107075,
+          "forks": 13938,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T06:19:27Z",
+          "pushedAt": "2026-12-12T00:27:30Z",
           "archived": false,
           "topics": [
             "claude",
@@ -701,7 +702,7 @@
             "iot",
             "mcp"
           ],
-          "heat": 91777
+          "heat": 87145
         },
         {
           "id": "punkpeye/awesome-mcp-servers",
@@ -709,17 +710,17 @@
           "fullName": "punkpeye/awesome-mcp-servers",
           "url": "https://github.com/punkpeye/awesome-mcp-servers",
           "description": "A collection of MCP servers.",
-          "stars": 99040,
-          "forks": 22294,
+          "stars": 99068,
+          "forks": 22394,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-09T23:53:14Z",
+          "pushedAt": "2026-12-11T20:39:44Z",
           "archived": false,
           "topics": [
             "ai",
             "mcp"
           ],
-          "heat": 40694
+          "heat": 71433
         }
       ]
     },
@@ -733,11 +734,11 @@
           "fullName": "thedotmack/claude-mem",
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Herme",
-          "stars": 122550,
-          "forks": 10713,
+          "stars": 122621,
+          "forks": 10722,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:08:49Z",
+          "pushedAt": "2026-12-12T03:43:10Z",
           "archived": false,
           "topics": [
             "ai",
@@ -749,7 +750,7 @@
             "claude",
             "claude-agent-sdk"
           ],
-          "heat": 121787
+          "heat": 112206
         },
         {
           "id": "paperclipai/paperclip",
@@ -757,11 +758,11 @@
           "fullName": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
           "description": "The open-source app everyone uses to manage agents at work",
-          "stars": 121036,
-          "forks": 20200,
+          "stars": 121195,
+          "forks": 20240,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:48:56Z",
+          "pushedAt": "2026-12-12T05:54:16Z",
           "archived": false,
           "topics": [
             "acpx",
@@ -773,7 +774,7 @@
             "ai-governance",
             "ai-tools"
           ],
-          "heat": 118654
+          "heat": 120980
         },
         {
           "id": "tt-a1i/archify",
@@ -781,11 +782,11 @@
           "fullName": "tt-a1i/archify",
           "url": "https://github.com/tt-a1i/archify",
           "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-          "stars": 107691,
-          "forks": 7458,
+          "stars": 108065,
+          "forks": 7484,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T05:18:24Z",
+          "pushedAt": "2026-12-12T05:25:55Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -797,7 +798,7 @@
             "codex",
             "coding-agents"
           ],
-          "heat": 89152
+          "heat": 105794
         },
         {
           "id": "Egonex-AI/Understand-Anything",
@@ -805,8 +806,8 @@
           "fullName": "Egonex-AI/Understand-Anything",
           "url": "https://github.com/Egonex-AI/Understand-Anything",
           "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-          "stars": 96161,
-          "forks": 8176,
+          "stars": 96226,
+          "forks": 8179,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-08T08:00:12Z",
@@ -821,7 +822,7 @@
             "codex-skills",
             "developer-tools-ai-agent"
           ],
-          "heat": 23479
+          "heat": 19581
         },
         {
           "id": "code-yeongyu/oh-my-openagent",
@@ -829,11 +830,11 @@
           "fullName": "code-yeongyu/oh-my-openagent",
           "url": "https://github.com/code-yeongyu/oh-my-openagent",
           "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-          "stars": 71472,
-          "forks": 5871,
+          "stars": 71490,
+          "forks": 5872,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:11:27Z",
+          "pushedAt": "2026-12-12T05:54:19Z",
           "archived": false,
           "topics": [
             "ai",
@@ -845,7 +846,7 @@
             "codex",
             "cursor"
           ],
-          "heat": 71156
+          "heat": 71365
         },
         {
           "id": "ayghri/i-have-adhd",
@@ -853,8 +854,8 @@
           "fullName": "ayghri/i-have-adhd",
           "url": "https://github.com/ayghri/i-have-adhd",
           "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-          "stars": 66024,
-          "forks": 3892,
+          "stars": 66136,
+          "forks": 3897,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T06:09:59Z",
@@ -867,7 +868,7 @@
             "developer-tools",
             "productivity"
           ],
-          "heat": 30396
+          "heat": 22113
         },
         {
           "id": "coreyhaines31/marketingskills",
@@ -875,11 +876,11 @@
           "fullName": "coreyhaines31/marketingskills",
           "url": "https://github.com/coreyhaines31/marketingskills",
           "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-          "stars": 65718,
-          "forks": 9780,
+          "stars": 65848,
+          "forks": 9806,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T04:09:59Z",
+          "pushedAt": "2026-12-11T18:26:58Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -891,7 +892,7 @@
             "claude-skills",
             "codex"
           ],
-          "heat": 52346
+          "heat": 44520
         },
         {
           "id": "K-Dense-AI/scientific-agent-skills",
@@ -899,8 +900,8 @@
           "fullName": "K-Dense-AI/scientific-agent-skills",
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discove",
-          "stars": 60236,
-          "forks": 5248,
+          "stars": 60298,
+          "forks": 5252,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-07T09:22:48Z",
@@ -915,7 +916,7 @@
             "claudecode",
             "clinical-research"
           ],
-          "heat": 11956
+          "heat": 10295
         },
         {
           "id": "obsidianmd/obsidian-skills",
@@ -923,8 +924,8 @@
           "fullName": "obsidianmd/obsidian-skills",
           "url": "https://github.com/obsidianmd/obsidian-skills",
           "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-          "stars": 58034,
-          "forks": 4052,
+          "stars": 58222,
+          "forks": 4060,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-11-26T17:50:16Z",
@@ -939,7 +940,7 @@
             "claude-skills",
             "cli"
           ],
-          "heat": 3700
+          "heat": 3528
         },
         {
           "id": "wshobson/agents",
@@ -947,11 +948,11 @@
           "fullName": "wshobson/agents",
           "url": "https://github.com/wshobson/agents",
           "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-          "stars": 43446,
-          "forks": 4601,
+          "stars": 43473,
+          "forks": 4602,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-08T16:59:10Z",
+          "pushedAt": "2026-12-12T01:19:51Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -963,7 +964,7 @@
             "claude-code",
             "claude-code-marketplace"
           ],
-          "heat": 11675
+          "heat": 36460
         },
         {
           "id": "alchaincyf/nuwa-skill",
@@ -971,8 +972,8 @@
           "fullName": "alchaincyf/nuwa-skill",
           "url": "https://github.com/alchaincyf/nuwa-skill",
           "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-          "stars": 40224,
-          "forks": 5078,
+          "stars": 40262,
+          "forks": 5083,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T21:48:40Z",
@@ -987,7 +988,7 @@
             "cursor",
             "decision-making"
           ],
-          "heat": 26459
+          "heat": 17213
         },
         {
           "id": "VoltAgent/awesome-agent-skills",
@@ -995,11 +996,11 @@
           "fullName": "VoltAgent/awesome-agent-skills",
           "url": "https://github.com/VoltAgent/awesome-agent-skills",
           "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-          "stars": 38003,
-          "forks": 4442,
+          "stars": 38016,
+          "forks": 4455,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:14:27Z",
+          "pushedAt": "2026-12-11T11:21:59Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -1011,7 +1012,7 @@
             "codex",
             "codex-skills"
           ],
-          "heat": 37914
+          "heat": 21427
         },
         {
           "id": "elementalsouls/Claude-BugHunter",
@@ -1019,11 +1020,11 @@
           "fullName": "elementalsouls/Claude-BugHunter",
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-          "stars": 37469,
-          "forks": 3509,
+          "stars": 37669,
+          "forks": 3524,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T04:33:51Z",
+          "pushedAt": "2026-12-12T04:32:47Z",
           "archived": false,
           "topics": [
             "ai-security",
@@ -1035,7 +1036,7 @@
             "claude",
             "claude-code"
           ],
-          "heat": 30244
+          "heat": 35592
         },
         {
           "id": "alchaincyf/huashu-design",
@@ -1043,8 +1044,8 @@
           "fullName": "alchaincyf/huashu-design",
           "url": "https://github.com/alchaincyf/huashu-design",
           "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
-          "stars": 32103,
-          "forks": 3353,
+          "stars": 32137,
+          "forks": 3357,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T21:48:38Z",
@@ -1059,7 +1060,7 @@
             "codex",
             "cursor"
           ],
-          "heat": 21116
+          "heat": 13739
         },
         {
           "id": "nanocoai/nanoclaw",
@@ -1067,11 +1068,11 @@
           "fullName": "nanocoai/nanoclaw",
           "url": "https://github.com/nanocoai/nanoclaw",
           "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Disco",
-          "stars": 31256,
-          "forks": 12568,
+          "stars": 31259,
+          "forks": 12567,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:01:36Z",
+          "pushedAt": "2026-12-11T21:24:40Z",
           "archived": false,
           "topics": [
             "ai-agents",
@@ -1083,7 +1084,7 @@
             "docker",
             "openclaw"
           ],
-          "heat": 30907
+          "heat": 23058
         }
       ]
     },
@@ -1097,8 +1098,8 @@
           "fullName": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 321068,
-          "forks": 47026,
+          "stars": 321444,
+          "forks": 47046,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-12-10T04:25:46Z",
@@ -1113,7 +1114,7 @@
             "mcp",
             "productivity"
           ],
-          "heat": 143046
+          "heat": 104936
         },
         {
           "id": "deepseek-ai/deepseek-harness",
@@ -1121,11 +1122,11 @@
           "fullName": "deepseek-ai/deepseek-harness",
           "url": "https://github.com/deepseek-ai/deepseek-harness",
           "description": "DeepSeek Harness: Everything is a Plugin.",
-          "stars": 293371,
-          "forks": 36902,
+          "stars": 293654,
+          "forks": 36942,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-05T14:05:59Z",
+          "pushedAt": "2026-12-11T13:38:09Z",
           "archived": false,
           "topics": [
             "ai-agents",
@@ -1133,7 +1134,7 @@
             "dsh",
             "dsh-plugin"
           ],
-          "heat": 42881
+          "heat": 174831
         },
         {
           "id": "NousResearch/hermes-agent",
@@ -1141,11 +1142,11 @@
           "fullName": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
-          "stars": 270533,
-          "forks": 61805,
+          "stars": 270760,
+          "forks": 61876,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:17:28Z",
+          "pushedAt": "2026-12-12T05:56:22Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1157,7 +1158,7 @@
             "claude-code",
             "codex"
           ],
-          "heat": 270461
+          "heat": 270672
         },
         {
           "id": "firecrawl/firecrawl",
@@ -1165,11 +1166,11 @@
           "fullName": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "stars": 219225,
-          "forks": 11556,
+          "stars": 219540,
+          "forks": 11570,
           "license": "AGPL-3.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:22:27Z",
+          "pushedAt": "2026-12-12T05:20:36Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1181,7 +1182,7 @@
             "data-extraction",
             "html-to-markdown"
           ],
-          "heat": 211103
+          "heat": 214151
         },
         {
           "id": "DietrichGebert/ponytail",
@@ -1189,11 +1190,11 @@
           "fullName": "DietrichGebert/ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 208770,
-          "forks": 12131,
+          "stars": 209617,
+          "forks": 12248,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T01:04:04Z",
+          "pushedAt": "2026-12-12T04:18:38Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -1205,7 +1206,7 @@
             "developer-tools",
             "llm"
           ],
-          "heat": 150783
+          "heat": 196234
         },
         {
           "id": "Significant-Gravitas/AutoGPT",
@@ -1213,11 +1214,11 @@
           "fullName": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188439,
-          "forks": 45803,
+          "stars": 188465,
+          "forks": 45798,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T10:07:10Z",
+          "pushedAt": "2026-12-12T05:52:13Z",
           "archived": false,
           "topics": [
             "agentic-ai",
@@ -1229,7 +1230,7 @@
             "artificial-intelligence",
             "automation"
           ],
-          "heat": 187051
+          "heat": 187862
         },
         {
           "id": "stablyai/orca",
@@ -1237,11 +1238,11 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 174507,
-          "forks": 11224,
+          "stars": 176247,
+          "forks": 11342,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:17:17Z",
+          "pushedAt": "2026-12-12T05:56:21Z",
           "archived": false,
           "topics": [
             "agent-ide",
@@ -1253,7 +1254,7 @@
             "ghostty",
             "grok-bot"
           ],
-          "heat": 174438
+          "heat": 176187
         },
         {
           "id": "Graphify-Labs/graphify",
@@ -1261,8 +1262,8 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 159677,
-          "forks": 15387,
+          "stars": 159988,
+          "forks": 15417,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-09T01:27:19Z",
@@ -1277,7 +1278,7 @@
             "codex",
             "cursor"
           ],
-          "heat": 47404
+          "heat": 38209
         },
         {
           "id": "langchain-ai/langchain",
@@ -1285,11 +1286,11 @@
           "fullName": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
-          "stars": 150641,
-          "forks": 25270,
+          "stars": 150680,
+          "forks": 25283,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:38:43Z",
+          "pushedAt": "2026-12-12T03:16:51Z",
           "archived": false,
           "topics": [
             "agents",
@@ -1301,7 +1302,7 @@
             "enterprise",
             "framework"
           ],
-          "heat": 146655
+          "heat": 135613
         },
         {
           "id": "garrytan/gstack",
@@ -1309,11 +1310,11 @@
           "fullName": "garrytan/gstack",
           "url": "https://github.com/garrytan/gstack",
           "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "stars": 143501,
-          "forks": 21327,
+          "stars": 143666,
+          "forks": 21340,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T08:54:59Z",
+          "pushedAt": "2026-12-12T05:55:51Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -1322,7 +1323,7 @@
             "code-review",
             "codex"
           ],
-          "heat": 135692
+          "heat": 143568
         },
         {
           "id": "Leonxlnx/taste-skill",
@@ -1330,11 +1331,11 @@
           "fullName": "Leonxlnx/taste-skill",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 128140,
-          "forks": 8708,
+          "stars": 128417,
+          "forks": 8716,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T03:57:32Z",
+          "pushedAt": "2026-12-11T15:48:29Z",
           "archived": false,
           "topics": [
             "agent-skills",
@@ -1346,7 +1347,7 @@
             "design-system",
             "frontend"
           ],
-          "heat": 101368
+          "heat": 80809
         },
         {
           "id": "browser-use/browser-use",
@@ -1354,11 +1355,11 @@
           "fullName": "browser-use/browser-use",
           "url": "https://github.com/browser-use/browser-use",
           "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-          "stars": 123229,
-          "forks": 13804,
+          "stars": 123270,
+          "forks": 13808,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-09T15:50:25Z",
+          "pushedAt": "2026-12-12T03:48:42Z",
           "archived": false,
           "topics": [
             "ai-agents",
@@ -1370,7 +1371,7 @@
             "cdp",
             "cloud-browser"
           ],
-          "heat": 44502
+          "heat": 113197
         },
         {
           "id": "thedotmack/claude-mem",
@@ -1378,11 +1379,11 @@
           "fullName": "thedotmack/claude-mem",
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Herme",
-          "stars": 122550,
-          "forks": 10713,
+          "stars": 122621,
+          "forks": 10722,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:08:49Z",
+          "pushedAt": "2026-12-12T03:43:10Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1394,7 +1395,7 @@
             "claude",
             "claude-agent-sdk"
           ],
-          "heat": 121786
+          "heat": 112205
         },
         {
           "id": "paperclipai/paperclip",
@@ -1402,11 +1403,11 @@
           "fullName": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
           "description": "The open-source app everyone uses to manage agents at work",
-          "stars": 121036,
-          "forks": 20200,
+          "stars": 121195,
+          "forks": 20240,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:48:56Z",
+          "pushedAt": "2026-12-12T05:54:16Z",
           "archived": false,
           "topics": [
             "acpx",
@@ -1418,7 +1419,7 @@
             "ai-governance",
             "ai-tools"
           ],
-          "heat": 118653
+          "heat": 120979
         },
         {
           "id": "google-gemini/gemini-cli",
@@ -1426,11 +1427,11 @@
           "fullName": "google-gemini/gemini-cli",
           "url": "https://github.com/google-gemini/gemini-cli",
           "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-          "stars": 109896,
-          "forks": 15134,
+          "stars": 109908,
+          "forks": 15138,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T01:33:36Z",
+          "pushedAt": "2026-12-12T01:16:46Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1441,7 +1442,7 @@
             "mcp-client",
             "mcp-server"
           ],
-          "heat": 80565
+          "heat": 92012
         }
       ]
     },
@@ -1455,11 +1456,11 @@
           "fullName": "open-webui/open-webui",
           "url": "https://github.com/open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stars": 160790,
-          "forks": 23314,
+          "stars": 160863,
+          "forks": 23324,
           "license": "NOASSERTION",
           "openSource": false,
-          "pushedAt": "2026-12-11T09:53:44Z",
+          "pushedAt": "2026-12-12T04:50:24Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1471,7 +1472,7 @@
             "ollama",
             "ollama-webui"
           ],
-          "heat": 158140
+          "heat": 153768
         },
         {
           "id": "Graphify-Labs/graphify",
@@ -1479,8 +1480,8 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 159677,
-          "forks": 15387,
+          "stars": 159988,
+          "forks": 15417,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-09T01:27:19Z",
@@ -1495,7 +1496,7 @@
             "codex",
             "cursor"
           ],
-          "heat": 47404
+          "heat": 38209
         },
         {
           "id": "langchain-ai/langchain",
@@ -1503,11 +1504,11 @@
           "fullName": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
-          "stars": 150641,
-          "forks": 25270,
+          "stars": 150680,
+          "forks": 25283,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:38:43Z",
+          "pushedAt": "2026-12-12T03:16:51Z",
           "archived": false,
           "topics": [
             "agents",
@@ -1519,7 +1520,7 @@
             "enterprise",
             "framework"
           ],
-          "heat": 146654
+          "heat": 135612
         },
         {
           "id": "Shubhamsaboo/awesome-llm-apps",
@@ -1527,11 +1528,11 @@
           "fullName": "Shubhamsaboo/awesome-llm-apps",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-          "stars": 147608,
-          "forks": 21803,
+          "stars": 147671,
+          "forks": 21821,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-08T21:44:42Z",
+          "pushedAt": "2026-12-11T20:29:35Z",
           "archived": false,
           "topics": [
             "agents",
@@ -1539,7 +1540,7 @@
             "python",
             "rag"
           ],
-          "heat": 41898
+          "heat": 105938
         },
         {
           "id": "thedotmack/claude-mem",
@@ -1547,11 +1548,11 @@
           "fullName": "thedotmack/claude-mem",
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Herme",
-          "stars": 122550,
-          "forks": 10713,
+          "stars": 122621,
+          "forks": 10722,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T10:08:49Z",
+          "pushedAt": "2026-12-12T03:43:10Z",
           "archived": false,
           "topics": [
             "ai",
@@ -1563,7 +1564,7 @@
             "claude",
             "claude-agent-sdk"
           ],
-          "heat": 121785
+          "heat": 112205
         },
         {
           "id": "infiniflow/ragflow",
@@ -1571,11 +1572,11 @@
           "fullName": "infiniflow/ragflow",
           "url": "https://github.com/infiniflow/ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-          "stars": 95440,
-          "forks": 11589,
+          "stars": 95459,
+          "forks": 11593,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T09:36:37Z",
+          "pushedAt": "2026-12-12T04:33:37Z",
           "archived": false,
           "topics": [
             "agent-harness",
@@ -1587,7 +1588,7 @@
             "ai-agents",
             "context-engine"
           ],
-          "heat": 92783
+          "heat": 90243
         },
         {
           "id": "PaddlePaddle/PaddleOCR",
@@ -1595,8 +1596,8 @@
           "fullName": "PaddlePaddle/PaddleOCR",
           "url": "https://github.com/PaddlePaddle/PaddleOCR",
           "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-          "stars": 94186,
-          "forks": 11797,
+          "stars": 94220,
+          "forks": 11802,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-03T07:14:18Z",
@@ -1611,7 +1612,7 @@
             "paddleocr-vl",
             "pdf-extractor-rag"
           ],
-          "heat": 10319
+          "heat": 9473
         },
         {
           "id": "datawhalechina/hello-agents",
@@ -1619,8 +1620,8 @@
           "fullName": "datawhalechina/hello-agents",
           "url": "https://github.com/datawhalechina/hello-agents",
           "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-          "stars": 89732,
-          "forks": 11206,
+          "stars": 89770,
+          "forks": 11207,
           "license": "NOASSERTION",
           "openSource": false,
           "pushedAt": "2026-12-07T04:14:19Z",
@@ -1631,7 +1632,7 @@
             "rag",
             "tutorial"
           ],
-          "heat": 17084
+          "heat": 14786
         },
         {
           "id": "unclecode/crawl4ai",
@@ -1639,8 +1640,8 @@
           "fullName": "unclecode/crawl4ai",
           "url": "https://github.com/unclecode/crawl4ai",
           "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-          "stars": 88851,
-          "forks": 9297,
+          "stars": 88887,
+          "forks": 9307,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-11-30T11:27:36Z",
@@ -1655,7 +1656,7 @@
             "markdown",
             "mcp"
           ],
-          "heat": 7434
+          "heat": 6960
         },
         {
           "id": "headroomlabs-ai/headroom",
@@ -1663,11 +1664,11 @@
           "fullName": "headroomlabs-ai/headroom",
           "url": "https://github.com/headroomlabs-ai/headroom",
           "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-          "stars": 81888,
-          "forks": 6477,
+          "stars": 81935,
+          "forks": 6483,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-11T07:08:50Z",
+          "pushedAt": "2026-12-12T03:59:03Z",
           "archived": false,
           "topics": [
             "agent",
@@ -1679,7 +1680,7 @@
             "context-window",
             "cursor"
           ],
-          "heat": 72386
+          "heat": 75739
         },
         {
           "id": "dair-ai/Prompt-Engineering-Guide",
@@ -1687,8 +1688,8 @@
           "fullName": "dair-ai/Prompt-Engineering-Guide",
           "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
           "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
-          "stars": 80685,
-          "forks": 8822,
+          "stars": 80699,
+          "forks": 8820,
           "license": "MIT",
           "openSource": true,
           "pushedAt": "2026-03-11T20:09:13Z",
@@ -1703,7 +1704,7 @@
             "language-model",
             "llms"
           ],
-          "heat": 293
+          "heat": 292
         },
         {
           "id": "mem0ai/mem0",
@@ -1711,11 +1712,11 @@
           "fullName": "mem0ai/mem0",
           "url": "https://github.com/mem0ai/mem0",
           "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-          "stars": 70347,
+          "stars": 70375,
           "forks": 8411,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-09T09:26:50Z",
+          "pushedAt": "2026-12-11T12:50:25Z",
           "archived": false,
           "topics": [
             "agentic-memory",
@@ -1727,7 +1728,7 @@
             "genai",
             "llm"
           ],
-          "heat": 23175
+          "heat": 41088
         },
         {
           "id": "Mintplex-Labs/anything-llm",
@@ -1735,11 +1736,11 @@
           "fullName": "Mintplex-Labs/anything-llm",
           "url": "https://github.com/Mintplex-Labs/anything-llm",
           "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-          "stars": 69094,
-          "forks": 7847,
+          "stars": 69127,
+          "forks": 7846,
           "license": "MIT",
           "openSource": true,
-          "pushedAt": "2026-12-11T01:12:51Z",
+          "pushedAt": "2026-12-11T23:49:48Z",
           "archived": false,
           "topics": [
             "agent-computer",
@@ -1751,7 +1752,7 @@
             "computer-use",
             "hermes-agent"
           ],
-          "heat": 50123
+          "heat": 55086
         },
         {
           "id": "HKUDS/DeepTutor",
@@ -1759,11 +1760,11 @@
           "fullName": "HKUDS/DeepTutor",
           "url": "https://github.com/HKUDS/DeepTutor",
           "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-          "stars": 66869,
-          "forks": 8053,
+          "stars": 66975,
+          "forks": 8067,
           "license": "Apache-2.0",
           "openSource": true,
-          "pushedAt": "2026-12-10T13:23:43Z",
+          "pushedAt": "2026-12-12T01:56:07Z",
           "archived": false,
           "topics": [
             "ai-agents",
@@ -1775,7 +1776,7 @@
             "learning",
             "multi-agent-systems"
           ],
-          "heat": 35741
+          "heat": 57382
         },
         {
           "id": "bojieli/ai-agent-book",
@@ -1783,8 +1784,8 @@
           "fullName": "bojieli/ai-agent-book",
           "url": "https://github.com/bojieli/ai-agent-book",
           "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-          "stars": 61306,
-          "forks": 7225,
+          "stars": 61351,
+          "forks": 7233,
           "license": "Apache-2.0",
           "openSource": true,
           "pushedAt": "2026-12-10T03:52:43Z",
@@ -1799,7 +1800,7 @@
             "large-language-models",
             "llm"
           ],
-          "heat": 27037
+          "heat": 19879
         }
       ]
     }
@@ -1809,9 +1810,9 @@
       "id": "Qwen/Qwen4-35B-A3B",
       "name": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "downloads": 214555,
-      "likes": 8218,
-      "trendingScore": 4134,
+      "downloads": 244580,
+      "likes": 8646,
+      "trendingScore": 2817,
       "pipelineTag": "image-text-to-text",
       "tags": [
         "license:apache-2.0"
@@ -1821,23 +1822,9 @@
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "name": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "downloads": 22053345,
-      "likes": 3297,
-      "trendingScore": 1863,
-      "pipelineTag": "image-text-to-text",
-      "tags": [
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0"
-      ]
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "downloads": 6120465,
-      "likes": 2738,
-      "trendingScore": 1211.6999999999998,
+      "downloads": 24144575,
+      "likes": 3482,
+      "trendingScore": 1343,
       "pipelineTag": "image-text-to-text",
       "tags": [
         "base_model:Qwen/Qwen4-35B-A3B",
@@ -1849,9 +1836,9 @@
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "downloads": 2238683,
-      "likes": 1537,
-      "trendingScore": 1059,
+      "downloads": 2793716,
+      "likes": 1800,
+      "trendingScore": 1252,
       "pipelineTag": "image-text-to-text",
       "tags": [
         "base_model:Qwen/Qwen4-35B-A3B",
@@ -1860,24 +1847,26 @@
       ]
     },
     {
-      "id": "baidu/Unlimited-SVG",
-      "name": "baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "downloads": 35075,
-      "likes": 3112,
-      "trendingScore": 644,
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "downloads": 7178563,
+      "likes": 3087,
+      "trendingScore": 1177.3999999999999,
       "pipelineTag": "image-text-to-text",
       "tags": [
-        "license:mit"
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0"
       ]
     },
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "name": "ideogram-ai/Ideogram-4.6-dev",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "downloads": 1481,
-      "likes": 720,
-      "trendingScore": 572,
+      "downloads": 3749,
+      "likes": 847,
+      "trendingScore": 652,
       "pipelineTag": "image-to-image",
       "tags": [
         "license:other"
@@ -1887,21 +1876,33 @@
       "id": "CohereLabs/cohere-transcribe-2.0",
       "name": "CohereLabs/cohere-transcribe-2.0",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "downloads": 15019,
-      "likes": 805,
-      "trendingScore": 552,
+      "downloads": 18559,
+      "likes": 883,
+      "trendingScore": 589,
       "pipelineTag": "automatic-speech-recognition",
       "tags": [
         "license:apache-2.0"
       ]
     },
     {
+      "id": "baidu/Unlimited-SVG",
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "downloads": 36815,
+      "likes": 3176,
+      "trendingScore": 574,
+      "pipelineTag": "image-text-to-text",
+      "tags": [
+        "license:mit"
+      ]
+    },
+    {
       "id": "Nanbeige/Nanbeige4.3-3B",
       "name": "Nanbeige/Nanbeige4.3-3B",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "downloads": 2847,
-      "likes": 670,
-      "trendingScore": 443,
+      "downloads": 5992,
+      "likes": 1165,
+      "trendingScore": 500,
       "pipelineTag": "text-generation",
       "tags": [
         "base_model:Nanbeige/Nanbeige4.2-3B",
@@ -1910,12 +1911,24 @@
       ]
     },
     {
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "downloads": 116145,
+      "likes": 633,
+      "trendingScore": 380,
+      "pipelineTag": "image-to-image",
+      "tags": [
+        "license:other"
+      ]
+    },
+    {
       "id": "Amazon-FMR/Ergo",
       "name": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "downloads": 39690,
-      "likes": 2992,
-      "trendingScore": 439,
+      "downloads": 43114,
+      "likes": 3064,
+      "trendingScore": 371,
       "pipelineTag": "text-generation",
       "tags": [
         "base_model:Amazon-FMR/Ergo-bf16",
@@ -1927,54 +1940,14 @@
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "name": "strata-engine/Qwen4-35B-A3B-Strata",
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "downloads": 1325352,
-      "likes": 858,
-      "trendingScore": 383,
+      "downloads": 1458348,
+      "likes": 919,
+      "trendingScore": 347,
       "pipelineTag": "text-generation",
       "tags": [
         "base_model:Qwen/Qwen4-35B-A3B",
         "base_model:quantized:Qwen/Qwen4-35B-A3B",
         "license:apache-2.0"
-      ]
-    },
-    {
-      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "downloads": 325826,
-      "likes": 1407,
-      "trendingScore": 323.4,
-      "pipelineTag": "text-generation",
-      "tags": [
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0"
-      ]
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B-FP8",
-      "name": "Qwen/Qwen4-35B-A3B-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "downloads": 156790,
-      "likes": 929,
-      "trendingScore": 314,
-      "pipelineTag": "image-text-to-text",
-      "tags": [
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:quantized:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0"
-      ]
-    },
-    {
-      "id": "Lightricks/LTX-2.5",
-      "name": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "downloads": 3133647,
-      "likes": 15152,
-      "trendingScore": 313,
-      "pipelineTag": "image-to-video",
-      "tags": [
-        "license:other"
       ]
     },
     {
@@ -1982,58 +1955,32 @@
       "name": "GensPI/Vidu-S3",
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "downloads": 0,
-      "likes": 554,
-      "trendingScore": 309,
+      "likes": 596,
+      "trendingScore": 320,
       "pipelineTag": "image-to-video",
       "tags": [
         "license:other"
       ]
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "downloads": 28623,
-      "likes": 477,
-      "trendingScore": 297,
-      "pipelineTag": "image-to-image",
+      "id": "Lightricks/LTX-2.5",
+      "name": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "downloads": 3148309,
+      "likes": 15269,
+      "trendingScore": 302,
+      "pipelineTag": "image-to-video",
       "tags": [
         "license:other"
-      ]
-    },
-    {
-      "id": "black-forest-labs/flung-8b",
-      "name": "black-forest-labs/flung-8b",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "downloads": 4336,
-      "likes": 553,
-      "trendingScore": 292,
-      "pipelineTag": "text-generation",
-      "tags": [
-        "license:cc-by-nc-4.0"
-      ]
-    },
-    {
-      "id": "jesdga/Qwen4-35B-A3B-Basalt",
-      "name": "jesdga/Qwen4-35B-A3B-Basalt",
-      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
-      "downloads": 3040247,
-      "likes": 610,
-      "trendingScore": 278,
-      "pipelineTag": "",
-      "tags": [
-        "base_model:Qwen/Qwen4-35B-A3B",
-        "base_model:finetune:Qwen/Qwen4-35B-A3B",
-        "license:apache-2.0"
       ]
     },
     {
       "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "downloads": 3563254,
-      "likes": 806,
-      "trendingScore": 266,
+      "downloads": 4166320,
+      "likes": 908,
+      "trendingScore": 263.2,
       "pipelineTag": "image-text-to-text",
       "tags": [
         "base_model:unsloth/Qwen4-35B-A3B-GGUF",
@@ -2042,14 +1989,58 @@
       ]
     },
     {
-      "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "name": "openbmb/MiniCPM5-15B-A2.5B",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "downloads": 33718,
-      "likes": 1234,
-      "trendingScore": 264,
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "name": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "downloads": 349429,
+      "likes": 1518,
+      "trendingScore": 249.89999999999998,
       "pipelineTag": "text-generation",
       "tags": [
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:quantized:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0"
+      ]
+    },
+    {
+      "id": "jesdga/Qwen4-35B-A3B-Basalt",
+      "name": "jesdga/Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "downloads": 3333707,
+      "likes": 681,
+      "trendingScore": 249,
+      "pipelineTag": "",
+      "tags": [
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "base_model:finetune:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0"
+      ]
+    },
+    {
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "name": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "downloads": 453036,
+      "likes": 418,
+      "trendingScore": 242,
+      "pipelineTag": "image-text-to-text",
+      "tags": [
+        "base_model:sergiogmn/Qwen4-35B-A3B-Cyber",
+        "base_model:quantized:sergiogmn/Qwen4-35B-A3B-Cyber",
+        "license:apache-2.0"
+      ]
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "downloads": 432732,
+      "likes": 4278,
+      "trendingScore": 236,
+      "pipelineTag": "image-text-to-text",
+      "tags": [
+        "base_model:thinkingmachines/Inkling-2-Mini-Base",
+        "base_model:finetune:thinkingmachines/Inkling-2-Mini-Base",
         "license:apache-2.0"
       ]
     },
@@ -2058,166 +2049,170 @@
       "name": "sliderforthewin/Looped-Qwen4-35B-A3B",
       "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
       "downloads": 0,
-      "likes": 500,
-      "trendingScore": 251,
+      "likes": 543,
+      "trendingScore": 236,
       "pipelineTag": "",
       "tags": [
         "base_model:Qwen/Qwen4-35B-A3B",
         "base_model:adapter:Qwen/Qwen4-35B-A3B",
         "license:mit"
       ]
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "name": "CohereLabs/cohere-transcribe-2.0-nano",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "downloads": 14929,
+      "likes": 471,
+      "trendingScore": 235,
+      "pipelineTag": "automatic-speech-recognition",
+      "tags": [
+        "license:apache-2.0"
+      ]
     }
   ],
   "hfSpaces": [
     {
-      "id": "rdata92/qwen-image-21-uncensored",
-      "name": "rdata92/qwen-image-21-uncensored",
-      "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
-      "likes": 508,
-      "trendingScore": 153.29999999999998,
-      "sdk": "gradio"
-    },
-    {
       "id": "harness-hub/harness-leaderboard",
       "name": "harness-hub/harness-leaderboard",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "likes": 767,
-      "trendingScore": 119,
+      "likes": 781,
+      "trendingScore": 125,
       "sdk": "docker"
+    },
+    {
+      "id": "hf-Asdqqq/wan2-2-i2v-v3",
+      "name": "hf-Asdqqq/wan2-2-i2v-v3",
+      "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "likes": 225,
+      "trendingScore": 122,
+      "sdk": "gradio"
     },
     {
       "id": "baidu/Unlimited-SVG",
       "name": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "likes": 282,
-      "trendingScore": 118,
+      "likes": 298,
+      "trendingScore": 113,
       "sdk": "gradio"
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "name": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "likes": 420,
-      "trendingScore": 103,
-      "sdk": "gradio"
-    },
-    {
-      "id": "hf-Asdqqq/wan2-2-i2v-v3",
-      "name": "hf-Asdqqq/wan2-2-i2v-v3",
-      "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-      "likes": 178,
-      "trendingScore": 98,
+      "likes": 430,
+      "trendingScore": 95,
       "sdk": "gradio"
     },
     {
       "id": "CohereLabs/cohere-transcribe-2.0",
       "name": "CohereLabs/cohere-transcribe-2.0",
       "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
-      "likes": 124,
-      "trendingScore": 83,
-      "sdk": "gradio"
-    },
-    {
-      "id": "rdata92/LTX-2.3-10Eros",
-      "name": "rdata92/LTX-2.3-10Eros",
-      "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
-      "likes": 501,
-      "trendingScore": 81,
+      "likes": 132,
+      "trendingScore": 88,
       "sdk": "gradio"
     },
     {
       "id": "hugging-apps/bfs-best-face-swap",
       "name": "hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "likes": 1260,
-      "trendingScore": 80,
+      "likes": 1284,
+      "trendingScore": 71,
       "sdk": "gradio"
     },
     {
       "id": "MiniMaxAI/minimax-h3-image",
       "name": "MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "likes": 603,
-      "trendingScore": 80,
+      "likes": 608,
+      "trendingScore": 70,
       "sdk": "gradio"
     },
     {
       "id": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "name": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
       "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-      "likes": 312,
-      "trendingScore": 54,
-      "sdk": "gradio"
-    },
-    {
-      "id": "google/cellgemma",
-      "name": "google/cellgemma",
-      "url": "https://huggingface.co/spaces/google/cellgemma",
-      "likes": 216,
-      "trendingScore": 47,
+      "likes": 313,
+      "trendingScore": 51,
       "sdk": "gradio"
     },
     {
       "id": "alesha-pro/moe-blogpost-ru",
       "name": "alesha-pro/moe-blogpost-ru",
       "url": "https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru",
-      "likes": 93,
-      "trendingScore": 47,
+      "likes": 96,
+      "trendingScore": 49,
       "sdk": "static"
     },
     {
-      "id": "webml-community/Qwen4-WebGPU",
-      "name": "webml-community/Qwen4-WebGPU",
-      "url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
-      "likes": 104,
-      "trendingScore": 46,
+      "id": "ukisai/swift-qwen4-35b-countdown",
+      "name": "ukisai/swift-qwen4-35b-countdown",
+      "url": "https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown",
+      "likes": 50,
+      "trendingScore": 49,
       "sdk": "static"
     },
     {
       "id": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
       "name": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
       "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-      "likes": 3956,
-      "trendingScore": 45,
+      "likes": 3975,
+      "trendingScore": 48,
       "sdk": "gradio"
     },
     {
-      "id": "Lakonik/pi-H3",
-      "name": "Lakonik/pi-H3",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
-      "likes": 430,
-      "trendingScore": 45,
-      "sdk": "gradio"
-    },
-    {
-      "id": "waitinghere/Krea2T-Revamped",
-      "name": "waitinghere/Krea2T-Revamped",
-      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
-      "likes": 355,
-      "trendingScore": 43,
-      "sdk": "gradio"
-    },
-    {
-      "id": "HikariDawn/CodecOPSD-H3-Ref2VA",
-      "name": "HikariDawn/CodecOPSD-H3-Ref2VA",
-      "url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA",
-      "likes": 150,
-      "trendingScore": 41,
-      "sdk": "gradio"
-    },
-    {
-      "id": "selfit-camera/Omni-Image-Editor",
-      "name": "selfit-camera/Omni-Image-Editor",
-      "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
-      "likes": 3019,
-      "trendingScore": 37,
+      "id": "google/cellgemma",
+      "name": "google/cellgemma",
+      "url": "https://huggingface.co/spaces/google/cellgemma",
+      "likes": 222,
+      "trendingScore": 46,
       "sdk": "gradio"
     },
     {
       "id": "ideogram-ai/ideogram-4.6",
       "name": "ideogram-ai/ideogram-4.6",
       "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-      "likes": 38,
+      "likes": 46,
+      "trendingScore": 43,
+      "sdk": "gradio"
+    },
+    {
+      "id": "waitinghere/Krea2T-Revamped",
+      "name": "waitinghere/Krea2T-Revamped",
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "likes": 364,
+      "trendingScore": 42,
+      "sdk": "gradio"
+    },
+    {
+      "id": "webml-community/Qwen4-WebGPU",
+      "name": "webml-community/Qwen4-WebGPU",
+      "url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+      "likes": 110,
+      "trendingScore": 42,
+      "sdk": "static"
+    },
+    {
+      "id": "Lakonik/pi-H3",
+      "name": "Lakonik/pi-H3",
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "likes": 432,
+      "trendingScore": 41,
+      "sdk": "gradio"
+    },
+    {
+      "id": "HikariDawn/CodecOPSD-H3-Ref2VA",
+      "name": "HikariDawn/CodecOPSD-H3-Ref2VA",
+      "url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA",
+      "likes": 152,
+      "trendingScore": 39,
+      "sdk": "gradio"
+    },
+    {
+      "id": "selfit-camera/Omni-Image-Editor",
+      "name": "selfit-camera/Omni-Image-Editor",
+      "url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
+      "likes": 3025,
       "trendingScore": 36,
       "sdk": "gradio"
     },
@@ -2225,17 +2220,34 @@
       "id": "FrameAI4687/Omni-Video-Factory",
       "name": "FrameAI4687/Omni-Video-Factory",
       "url": "https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory",
-      "likes": 1741,
-      "trendingScore": 34,
+      "likes": 1750,
+      "trendingScore": 36,
+      "sdk": "gradio"
+    },
+    {
+      "id": "aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+      "name": "aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+      "url": "https://huggingface.co/spaces/aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+      "likes": 665,
+      "trendingScore": 31,
       "sdk": "gradio"
     }
   ],
   "hn": [
     {
+      "id": "50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "points": 1916,
+      "comments": 924,
+      "published": "2026-12-11T12:28:05Z",
+      "source": "Hacker News"
+    },
+    {
       "id": "50805617",
       "title": "Tell HN: Ten years ago I asked HN for help",
       "url": "https://news.ycombinator.com/item?id=50805617",
-      "points": 1545,
+      "points": 1546,
       "comments": 260,
       "published": "2026-12-08T08:17:34Z",
       "source": "Hacker News"
@@ -2244,8 +2256,8 @@
       "id": "50810966",
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "points": 1309,
-      "comments": 591,
+      "points": 1314,
+      "comments": 593,
       "published": "2026-12-08T17:03:55Z",
       "source": "Hacker News"
     },
@@ -2253,8 +2265,8 @@
       "id": "50798828",
       "title": "Thank You HN: Six Years of Mathematics",
       "url": "https://news.ycombinator.com/item?id=50798828",
-      "points": 1281,
-      "comments": 170,
+      "points": 1286,
+      "comments": 171,
       "published": "2026-12-07T18:46:09Z",
       "source": "Hacker News"
     },
@@ -2262,8 +2274,8 @@
       "id": "50783703",
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "points": 1157,
-      "comments": 367,
+      "points": 1159,
+      "comments": 368,
       "published": "2026-12-06T13:36:11Z",
       "source": "Hacker News"
     },
@@ -2271,27 +2283,27 @@
       "id": "50808749",
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
-      "points": 1142,
-      "comments": 647,
+      "points": 1154,
+      "comments": 656,
       "published": "2026-12-08T14:25:02Z",
+      "source": "Hacker News"
+    },
+    {
+      "id": "50848787",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "points": 1114,
+      "comments": 195,
+      "published": "2026-12-11T05:00:21Z",
       "source": "Hacker News"
     },
     {
       "id": "50797973",
       "title": "Ask HN: Is learning a waste of time?",
       "url": "https://news.ycombinator.com/item?id=50797973",
-      "points": 1026,
-      "comments": 916,
+      "points": 1028,
+      "comments": 919,
       "published": "2026-12-07T17:37:36Z",
-      "source": "Hacker News"
-    },
-    {
-      "id": "50762585",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "points": 1009,
-      "comments": 680,
-      "published": "2026-12-04T16:00:11Z",
       "source": "Hacker News"
     },
     {
@@ -2304,11 +2316,29 @@
       "source": "Hacker News"
     },
     {
+      "id": "50850418",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "points": 941,
+      "comments": 181,
+      "published": "2026-12-11T08:57:01Z",
+      "source": "Hacker News"
+    },
+    {
+      "id": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "points": 940,
+      "comments": 484,
+      "published": "2026-12-11T02:39:54Z",
+      "source": "Hacker News"
+    },
+    {
       "id": "50822944",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
-      "points": 843,
-      "comments": 784,
+      "points": 847,
+      "comments": 791,
       "published": "2026-12-09T14:23:33Z",
       "source": "Hacker News"
     },
@@ -2316,8 +2346,8 @@
       "id": "50828982",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "points": 734,
-      "comments": 364,
+      "points": 742,
+      "comments": 371,
       "published": "2026-12-09T21:16:45Z",
       "source": "Hacker News"
     },
@@ -2326,7 +2356,7 @@
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "points": 717,
-      "comments": 212,
+      "comments": 213,
       "published": "2026-12-06T00:06:28Z",
       "source": "Hacker News"
     },
@@ -2334,8 +2364,8 @@
       "id": "50783316",
       "title": "Local models are good enough now",
       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "points": 643,
-      "comments": 509,
+      "points": 645,
+      "comments": 510,
       "published": "2026-12-06T12:32:50Z",
       "source": "Hacker News"
     },
@@ -2343,43 +2373,34 @@
       "id": "50810899",
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "points": 630,
-      "comments": 201,
+      "points": 632,
+      "comments": 202,
       "published": "2026-12-08T17:00:16Z",
-      "source": "Hacker News"
-    },
-    {
-      "id": "50760520",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "points": 627,
-      "comments": 358,
-      "published": "2026-12-04T13:35:38Z",
       "source": "Hacker News"
     },
     {
       "id": "50823377",
       "title": "Theta – A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
-      "points": 600,
-      "comments": 199,
+      "points": 604,
+      "comments": 206,
       "published": "2026-12-09T14:59:58Z",
       "source": "Hacker News"
     },
     {
-      "id": "50847856",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "points": 598,
-      "comments": 302,
-      "published": "2026-12-11T02:39:54Z",
+      "id": "50841026",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "points": 582,
+      "comments": 294,
+      "published": "2026-12-10T17:17:34Z",
       "source": "Hacker News"
     },
     {
       "id": "50778049",
       "title": "OpenBridge, a modern standard for industrial UIs",
       "url": "https://www.openbridge.no",
-      "points": 536,
+      "points": 538,
       "comments": 128,
       "published": "2026-12-05T21:31:51Z",
       "source": "Hacker News"
@@ -2388,27 +2409,9 @@
       "id": "50812260",
       "title": "I am curious about the anti-AI motivations",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "points": 522,
-      "comments": 1354,
+      "points": 524,
+      "comments": 1377,
       "published": "2026-12-08T18:25:27Z",
-      "source": "Hacker News"
-    },
-    {
-      "id": "50841026",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "points": 519,
-      "comments": 275,
-      "published": "2026-12-10T17:17:34Z",
-      "source": "Hacker News"
-    },
-    {
-      "id": "50806994",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "points": 509,
-      "comments": 425,
-      "published": "2026-12-08T11:43:29Z",
       "source": "Hacker News"
     }
   ],
@@ -2419,20 +2422,9 @@
       "org": "deepseek-ai",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 408809,
+      "stars": 409145,
       "mentions": 0,
       "heat": 129,
-      "cn": true
-    },
-    {
-      "id": "cn:baidu",
-      "name": "百度",
-      "org": "baidu",
-      "url": "https://github.com/baidu/Unlimited-OCR",
-      "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
-      "stars": 39515,
-      "mentions": 0,
-      "heat": 106,
       "cn": true
     },
     {
@@ -2441,20 +2433,20 @@
       "org": "QwenLM",
       "url": "https://github.com/QwenLM/Qwen-MM-Plugins",
       "description": "Make any agent harness multimodal-native.",
-      "stars": 12870,
-      "mentions": 2,
-      "heat": 103,
+      "stars": 13415,
+      "mentions": 3,
+      "heat": 107,
       "cn": true
     },
     {
-      "id": "cn:MoonshotAI",
-      "name": "Kimi",
-      "org": "MoonshotAI",
-      "url": "https://github.com/MoonshotAI/Kimi-K3",
-      "description": "Open Frontier Intelligence",
-      "stars": 29316,
+      "id": "cn:baidu",
+      "name": "百度",
+      "org": "baidu",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.",
+      "stars": 39647,
       "mentions": 0,
-      "heat": 103,
+      "heat": 106,
       "cn": true
     },
     {
@@ -2463,9 +2455,20 @@
       "org": "MiniMax-AI",
       "url": "https://github.com/MiniMax-AI/MiniMax-H3",
       "description": "",
-      "stars": 24882,
+      "stars": 25216,
+      "mentions": 1,
+      "heat": 105,
+      "cn": true
+    },
+    {
+      "id": "cn:MoonshotAI",
+      "name": "Kimi",
+      "org": "MoonshotAI",
+      "url": "https://github.com/MoonshotAI/Kimi-K3",
+      "description": "Open Frontier Intelligence",
+      "stars": 29322,
       "mentions": 0,
-      "heat": 101,
+      "heat": 103,
       "cn": true
     },
     {
@@ -2474,7 +2477,7 @@
       "org": "THUDM",
       "url": "https://github.com/THUDM/slime",
       "description": "slime is an LLM training framework for RL Scaling.",
-      "stars": 10952,
+      "stars": 10951,
       "mentions": 0,
       "heat": 93,
       "cn": true
@@ -2485,7 +2488,7 @@
       "org": "stepfun-ai",
       "url": "https://github.com/stepfun-ai/gelab-zero",
       "description": "STEP-GUI: The top GUI agent solution in the galaxy.  Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities.",
-      "stars": 9716,
+      "stars": 9712,
       "mentions": 0,
       "heat": 92,
       "cn": true
@@ -2496,7 +2499,7 @@
       "org": "01-ai",
       "url": "https://github.com/01-ai/Yi",
       "description": "A series of large language models trained from scratch by developers @01-ai",
-      "stars": 9146,
+      "stars": 9145,
       "mentions": 0,
       "heat": 91,
       "cn": true
@@ -2507,7 +2510,7 @@
       "org": "internlm",
       "url": "https://github.com/InternLM/Intern-Decision",
       "description": "Fast multi-modal decision model",
-      "stars": 2164,
+      "stars": 2166,
       "mentions": 0,
       "heat": 77,
       "cn": true
@@ -2518,7 +2521,7 @@
       "org": "Tencent",
       "url": "https://github.com/Tencent/WePocketModel",
       "description": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.",
-      "stars": 1915,
+      "stars": 1950,
       "mentions": 0,
       "heat": 76,
       "cn": true
@@ -2529,72 +2532,67 @@
       "org": "aliyun",
       "url": "https://github.com/aliyun/alibabacloud-autowonder",
       "description": "Autowonder is a platform that helps organizations improve the efficiency of their AI R&D.",
-      "stars": 317,
-      "mentions": 0,
-      "heat": 58,
+      "stars": 320,
+      "mentions": 1,
+      "heat": 62,
       "cn": true
     }
   ],
   "hotTopics": [
     {
-      "tag": "Agent",
-      "count": 12,
+      "tag": "OpenAI",
+      "count": 14,
       "sourceCount": 6
     },
     {
-      "tag": "OpenAI",
-      "count": 12,
-      "sourceCount": 5
-    },
-    {
-      "tag": "Gemini",
-      "count": 9,
-      "sourceCount": 5
+      "tag": "Agent",
+      "count": 10,
+      "sourceCount": 6
     },
     {
       "tag": "GPT",
-      "count": 9,
+      "count": 10,
       "sourceCount": 4
     },
     {
       "tag": "英伟达",
-      "count": 8,
-      "sourceCount": 4
-    },
-    {
-      "tag": "Claude",
-      "count": 7,
+      "count": 9,
       "sourceCount": 5
-    },
-    {
-      "tag": "研究",
-      "count": 7,
-      "sourceCount": 5
-    },
-    {
-      "tag": "Anthropic",
-      "count": 7,
-      "sourceCount": 4
-    },
-    {
-      "tag": "图像",
-      "count": 6,
-      "sourceCount": 4
     },
     {
       "tag": "视频",
-      "count": 6,
-      "sourceCount": 2
+      "count": 8,
+      "sourceCount": 3
+    },
+    {
+      "tag": "Gemini",
+      "count": 7,
+      "sourceCount": 5
+    },
+    {
+      "tag": "图像",
+      "count": 7,
+      "sourceCount": 4
     },
     {
       "tag": "数据集",
-      "count": 5,
+      "count": 7,
       "sourceCount": 1
     },
     {
-      "tag": "机器人",
-      "count": 4,
+      "tag": "研究",
+      "count": 6,
+      "sourceCount": 5
+    },
+    {
+      "tag": "Claude",
+      "count": 6,
       "sourceCount": 4
+    },
+    {
+      "tag": "Anthropic",
+      "count": 5,
+      "sourceCount": 3
     },
     {
       "tag": "芯片",
@@ -2602,7 +2600,12 @@
       "sourceCount": 3
     },
     {
-      "tag": "政策",
+      "tag": "数据中心",
+      "count": 4,
+      "sourceCount": 2
+    },
+    {
+      "tag": "Qwen",
       "count": 3,
       "sourceCount": 3
     },
@@ -2619,11 +2622,11 @@
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 37331,
-      "forks": 13504,
+      "stars": 38292,
+      "forks": 13823,
       "license": "AGPL-3.0",
       "openSource": true,
-      "pushedAt": "2026-12-11T10:05:17Z",
+      "pushedAt": "2026-12-12T03:52:47Z",
       "archived": false,
       "topics": [
         "ai",
@@ -2635,97 +2638,7 @@
         "golang",
         "linux"
       ],
-      "heat": 36940
-    },
-    {
-      "id": "KKKKhazix/AIHOT",
-      "name": "AIHOT",
-      "fullName": "KKKKhazix/AIHOT",
-      "url": "https://github.com/KKKKhazix/AIHOT",
-      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
-      "stars": 12065,
-      "forks": 2773,
-      "license": "MIT",
-      "openSource": true,
-      "pushedAt": "2026-12-11T08:17:00Z",
-      "archived": false,
-      "topics": [
-        "ai",
-        "chinese",
-        "content-curation",
-        "daily-digest",
-        "docker-compose",
-        "llm",
-        "mcp",
-        "news-aggregator"
-      ],
-      "heat": 10952
-    },
-    {
-      "id": "vercel-labs/ui",
-      "name": "ui",
-      "fullName": "vercel-labs/ui",
-      "url": "https://github.com/vercel-labs/ui",
-      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
-      "stars": 8917,
-      "forks": 326,
-      "license": "Apache-2.0",
-      "openSource": true,
-      "pushedAt": "2026-12-11T10:00:07Z",
-      "archived": false,
-      "topics": [
-        "accessibility",
-        "agent",
-        "agents",
-        "ai",
-        "angular",
-        "aria",
-        "behaviors",
-        "component"
-      ],
-      "heat": 8786
-    },
-    {
-      "id": "phone-harness/phone-harness",
-      "name": "phone-harness",
-      "fullName": "phone-harness/phone-harness",
-      "url": "https://github.com/phone-harness/phone-harness",
-      "description": "let your agent control your phone",
-      "stars": 7188,
-      "forks": 742,
-      "license": "MIT",
-      "openSource": true,
-      "pushedAt": "2026-12-11T08:28:07Z",
-      "archived": false,
-      "topics": [
-        "agent",
-        "ai",
-        "automation",
-        "developer-tools",
-        "mobile-ai",
-        "mobile-development"
-      ],
-      "heat": 6581
-    },
-    {
-      "id": "yi1108/printfilm",
-      "name": "printfilm",
-      "fullName": "yi1108/printfilm",
-      "url": "https://github.com/yi1108/printfilm",
-      "description": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
-      "stars": 7081,
-      "forks": 832,
-      "license": "MIT",
-      "openSource": true,
-      "pushedAt": "2026-12-11T07:31:57Z",
-      "archived": false,
-      "topics": [
-        "ai",
-        "ai-video",
-        "short-drama",
-        "short-video"
-      ],
-      "heat": 6212
+      "heat": 34674
     },
     {
       "id": "guillaumemeyer/watermarks-remover",
@@ -2733,11 +2646,11 @@
       "fullName": "guillaumemeyer/watermarks-remover",
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "description": "A privacy-first app that strips AI watermarks from content you own.",
-      "stars": 30206,
-      "forks": 3346,
+      "stars": 30267,
+      "forks": 3350,
       "license": "MIT",
       "openSource": true,
-      "pushedAt": "2026-12-08T15:04:26Z",
+      "pushedAt": "2026-12-11T15:10:17Z",
       "archived": false,
       "topics": [
         "agent-skill",
@@ -2749,7 +2662,97 @@
         "gemini",
         "openai"
       ],
-      "heat": 6084
+      "heat": 17018
+    },
+    {
+      "id": "KKKKhazix/AIHOT",
+      "name": "AIHOT",
+      "fullName": "KKKKhazix/AIHOT",
+      "url": "https://github.com/KKKKhazix/AIHOT",
+      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
+      "stars": 12090,
+      "forks": 2775,
+      "license": "MIT",
+      "openSource": true,
+      "pushedAt": "2026-12-12T02:18:54Z",
+      "archived": false,
+      "topics": [
+        "ai",
+        "chinese",
+        "content-curation",
+        "daily-digest",
+        "docker-compose",
+        "llm",
+        "mcp",
+        "news-aggregator"
+      ],
+      "heat": 10208
+    },
+    {
+      "id": "vercel-labs/ui",
+      "name": "ui",
+      "fullName": "vercel-labs/ui",
+      "url": "https://github.com/vercel-labs/ui",
+      "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+      "stars": 8958,
+      "forks": 331,
+      "license": "Apache-2.0",
+      "openSource": true,
+      "pushedAt": "2026-12-11T18:50:32Z",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "agent",
+        "agents",
+        "ai",
+        "angular",
+        "aria",
+        "behaviors",
+        "component"
+      ],
+      "heat": 5675
+    },
+    {
+      "id": "phone-harness/phone-harness",
+      "name": "phone-harness",
+      "fullName": "phone-harness/phone-harness",
+      "url": "https://github.com/phone-harness/phone-harness",
+      "description": "let your agent control your phone",
+      "stars": 7222,
+      "forks": 745,
+      "license": "MIT",
+      "openSource": true,
+      "pushedAt": "2026-12-11T19:22:30Z",
+      "archived": false,
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "developer-tools",
+        "mobile-ai",
+        "mobile-development"
+      ],
+      "heat": 4660
+    },
+    {
+      "id": "yi1108/printfilm",
+      "name": "printfilm",
+      "fullName": "yi1108/printfilm",
+      "url": "https://github.com/yi1108/printfilm",
+      "description": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
+      "stars": 7085,
+      "forks": 834,
+      "license": "MIT",
+      "openSource": true,
+      "pushedAt": "2026-12-11T07:31:57Z",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-video",
+        "short-drama",
+        "short-video"
+      ],
+      "heat": 3211
     },
     {
       "id": "XinaTian/MROffice",
@@ -2757,8 +2760,8 @@
       "fullName": "XinaTian/MROffice",
       "url": "https://github.com/XinaTian/MROffice",
       "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases",
-      "stars": 5137,
-      "forks": 289,
+      "stars": 5049,
+      "forks": 278,
       "license": "AGPL-3.0",
       "openSource": true,
       "pushedAt": "2026-12-08T20:46:07Z",
@@ -2773,31 +2776,7 @@
         "document-editor",
         "docx"
       ],
-      "heat": 1118
-    },
-    {
-      "id": "opensetlabs/openset-llm",
-      "name": "openset-llm",
-      "fullName": "opensetlabs/openset-llm",
-      "url": "https://github.com/opensetlabs/openset-llm",
-      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-      "stars": 3667,
-      "forks": 425,
-      "license": "MIT",
-      "openSource": true,
-      "pushedAt": "2026-12-09T17:09:14Z",
-      "archived": false,
-      "topics": [
-        "ai",
-        "avx512",
-        "cpu-inference",
-        "edge-ai",
-        "gguf",
-        "inference-engine",
-        "llama-cpp",
-        "llm"
-      ],
-      "heat": 1106
+      "heat": 857
     },
     {
       "id": "lixiaoxiao9888-create/manju-laoli-skill",
@@ -2805,8 +2784,8 @@
       "fullName": "lixiaoxiao9888-create/manju-laoli-skill",
       "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
       "description": "🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41 质检。53 份规则库 · 场景五宫格 · 站位方案 C+/C++ · 三大打戏引擎 · Seedance 2.5/2.0 · 素材形态 M0/M1/M2（不持有图）。测试版，二次修改整合开源内容。",
-      "stars": 3798,
-      "forks": 481,
+      "stars": 3811,
+      "forks": 483,
       "license": "MIT",
       "openSource": true,
       "pushedAt": "2026-12-09T10:16:06Z",
@@ -2821,7 +2800,31 @@
         "screenplay",
         "seedance"
       ],
-      "heat": 1016
+      "heat": 763
+    },
+    {
+      "id": "opensetlabs/openset-llm",
+      "name": "openset-llm",
+      "fullName": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "stars": 3082,
+      "forks": 398,
+      "license": "MIT",
+      "openSource": true,
+      "pushedAt": "2026-12-09T17:09:14Z",
+      "archived": false,
+      "topics": [
+        "ai",
+        "avx512",
+        "cpu-inference",
+        "edge-ai",
+        "gguf",
+        "inference-engine",
+        "llama-cpp",
+        "llm"
+      ],
+      "heat": 678
     },
     {
       "id": "kuafuai/andee",
@@ -2829,8 +2832,8 @@
       "fullName": "kuafuai/andee",
       "url": "https://github.com/kuafuai/andee",
       "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
-      "stars": 5289,
-      "forks": 301,
+      "stars": 5110,
+      "forks": 300,
       "license": "NOASSERTION",
       "openSource": false,
       "pushedAt": "2026-11-28T02:19:47Z",
@@ -2845,7 +2848,7 @@
         "personal-ai",
         "phone-automation"
       ],
-      "heat": 217
+      "heat": 196
     },
     {
       "id": "NxcoreAI/EverRoom",
@@ -2853,7 +2856,7 @@
       "fullName": "NxcoreAI/EverRoom",
       "url": "https://github.com/NxcoreAI/EverRoom",
       "description": "EverRoom - A workspace that remembers your projects, decisions, and sources.",
-      "stars": 2838,
+      "stars": 2836,
       "forks": 269,
       "license": "NOASSERTION",
       "openSource": false,
@@ -2869,7 +2872,7 @@
         "obisidian",
         "typescript"
       ],
-      "heat": 177
+      "heat": 161
     },
     {
       "id": "fuxicodex/Fuxi",
@@ -2877,7 +2880,7 @@
       "fullName": "fuxicodex/Fuxi",
       "url": "https://github.com/fuxicodex/Fuxi",
       "description": "FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across LLM providers.",
-      "stars": 3158,
+      "stars": 3157,
       "forks": 215,
       "license": "NOASSERTION",
       "openSource": false,
@@ -2893,7 +2896,7 @@
         "code-assistant",
         "coding-agent"
       ],
-      "heat": 98
+      "heat": 93
     },
     {
       "id": "jtydhr88/screenwriting-skills",
@@ -2901,7 +2904,7 @@
       "fullName": "jtydhr88/screenwriting-skills",
       "url": "https://github.com/jtydhr88/screenwriting-skills",
       "description": "Professional agent skills for screenwriting, television writing and dramaturgy",
-      "stars": 2320,
+      "stars": 2327,
       "forks": 248,
       "license": "MIT",
       "openSource": true,
@@ -2911,7 +2914,7 @@
         "ai",
         "skills"
       ],
-      "heat": 72
+      "heat": 69
     },
     {
       "id": "shadcn-ui/lint",
@@ -2919,7 +2922,7 @@
       "fullName": "shadcn-ui/lint",
       "url": "https://github.com/shadcn-ui/lint",
       "description": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
-      "stars": 3844,
+      "stars": 3849,
       "forks": 86,
       "license": "MIT",
       "openSource": true,
@@ -2935,7 +2938,7 @@
         "shadcn-ui",
         "tailwindcss"
       ],
-      "heat": 46
+      "heat": 45
     },
     {
       "id": "xzf-thu/VoiceMem",
@@ -2943,8 +2946,8 @@
       "fullName": "xzf-thu/VoiceMem",
       "url": "https://github.com/xzf-thu/VoiceMem",
       "description": "Infrastructure for the next generation of voice agents, designed to provide universal memory. It is divided into a left brain and a right brain, storing information and emotions respectively, while a fully streaming architecture eliminates ",
-      "stars": 2910,
-      "forks": 269,
+      "stars": 2893,
+      "forks": 270,
       "license": "Apache-2.0",
       "openSource": true,
       "pushedAt": "2026-09-14T06:01:08Z",
@@ -2968,132 +2971,132 @@
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to pr",
-      "stars": 162834,
-      "forks": 25758,
+      "stars": 162878,
+      "forks": 25764,
       "license": "NOASSERTION",
-      "pushedAt": "2026-12-11T10:14:51Z",
+      "pushedAt": "2026-12-12T05:53:10Z",
       "mentions": 0,
-      "heat": 162477
+      "heat": 162444
     },
     {
       "id": "langchain-ai/langchain",
       "name": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 150641,
-      "forks": 25270,
+      "stars": 150680,
+      "forks": 25283,
       "license": "MIT",
-      "pushedAt": "2026-12-11T09:38:43Z",
+      "pushedAt": "2026-12-12T03:16:51Z",
       "mentions": 0,
-      "heat": 146643
+      "heat": 135602
     },
     {
       "id": "OpenHands/OpenHands",
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 95336,
-      "forks": 12802,
+      "stars": 95388,
+      "forks": 12814,
       "license": "MIT",
-      "pushedAt": "2026-12-11T09:37:19Z",
+      "pushedAt": "2026-12-12T05:11:57Z",
       "mentions": 0,
-      "heat": 92715
+      "heat": 92493
     },
     {
       "id": "crewAIInc/crewAI",
       "name": "crewAIInc/crewAI",
       "url": "https://github.com/crewAIInc/crewAI",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-      "stars": 61733,
-      "forks": 9477,
+      "stars": 61768,
+      "forks": 9485,
       "license": "MIT",
-      "pushedAt": "2026-12-11T10:17:36Z",
+      "pushedAt": "2026-12-12T00:10:52Z",
       "mentions": 0,
-      "heat": 61716
-    },
-    {
-      "id": "langchain-ai/langgraph",
-      "name": "langchain-ai/langgraph",
-      "url": "https://github.com/langchain-ai/langgraph",
-      "description": "Build resilient agents.",
-      "stars": 46162,
-      "forks": 8021,
-      "license": "MIT",
-      "pushedAt": "2026-12-11T00:40:30Z",
-      "mentions": 0,
-      "heat": 32948
-    },
-    {
-      "id": "openai/openai-agents-python",
-      "name": "openai/openai-agents-python",
-      "url": "https://github.com/openai/openai-agents-python",
-      "description": "A lightweight, powerful framework for multi-agent workflows",
-      "stars": 31155,
-      "forks": 5214,
-      "license": "MIT",
-      "pushedAt": "2026-12-11T09:22:24Z",
-      "mentions": 0,
-      "heat": 29997
-    },
-    {
-      "id": "google/adk-python",
-      "name": "google/adk-python",
-      "url": "https://github.com/google/adk-python",
-      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-      "stars": 22626,
-      "forks": 4551,
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T05:32:32Z",
-      "mentions": 0,
-      "heat": 18882
+      "heat": 49799
     },
     {
       "id": "run-llama/llama_index",
       "name": "run-llama/llama_index",
       "url": "https://github.com/run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
-      "stars": 53217,
-      "forks": 8783,
+      "stars": 53233,
+      "forks": 8788,
       "license": "MIT",
-      "pushedAt": "2026-12-08T21:27:34Z",
+      "pushedAt": "2026-12-11T23:29:16Z",
       "mentions": 0,
-      "heat": 15054
+      "heat": 41941
+    },
+    {
+      "id": "langchain-ai/langgraph",
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Build resilient agents.",
+      "stars": 46211,
+      "forks": 8029,
+      "license": "MIT",
+      "pushedAt": "2026-12-12T02:02:04Z",
+      "mentions": 0,
+      "heat": 39729
+    },
+    {
+      "id": "openai/openai-agents-python",
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31161,
+      "forks": 5219,
+      "license": "MIT",
+      "pushedAt": "2026-12-12T03:34:12Z",
+      "mentions": 0,
+      "heat": 28350
+    },
+    {
+      "id": "google/adk-python",
+      "name": "google/adk-python",
+      "url": "https://github.com/google/adk-python",
+      "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+      "stars": 22627,
+      "forks": 4557,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-12T03:25:36Z",
+      "mentions": 0,
+      "heat": 20474
     },
     {
       "id": "huggingface/smolagents",
       "name": "huggingface/smolagents",
       "url": "https://github.com/huggingface/smolagents",
       "description": "🤗 smolagents: a barebones library for agents that think in code.",
-      "stars": 30764,
-      "forks": 3329,
+      "stars": 30780,
+      "forks": 3334,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-09T15:44:54Z",
+      "pushedAt": "2026-12-11T17:08:56Z",
       "mentions": 0,
-      "heat": 11094
+      "heat": 20073
     },
     {
       "id": "camel-ai/camel",
       "name": "camel-ai/camel",
       "url": "https://github.com/camel-ai/camel",
       "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
-      "stars": 18108,
-      "forks": 2175,
+      "stars": 18109,
+      "forks": 2174,
       "license": "Apache-2.0",
       "pushedAt": "2026-12-10T08:30:14Z",
       "mentions": 0,
-      "heat": 8727
+      "heat": 6258
     },
     {
       "id": "openai/openai-agents-js",
       "name": "openai/openai-agents-js",
       "url": "https://github.com/openai/openai-agents-js",
       "description": "A lightweight, powerful framework for multi-agent workflows and voice agents",
-      "stars": 4082,
+      "stars": 4087,
       "forks": 1046,
       "license": "MIT",
-      "pushedAt": "2026-12-11T10:08:26Z",
+      "pushedAt": "2026-12-12T02:00:00Z",
       "mentions": 0,
-      "heat": 4055
+      "heat": 3509
     },
     {
       "id": "microsoft/autogen",
@@ -3101,31 +3104,31 @@
       "url": "https://github.com/microsoft/autogen",
       "description": "A programming framework for agentic AI",
       "stars": 61986,
-      "forks": 9459,
+      "forks": 9463,
       "license": "CC-BY-4.0",
       "pushedAt": "2026-11-12T10:19:36Z",
       "mentions": 0,
-      "heat": 2066
+      "heat": 2011
     },
     {
       "id": "microsoft/agent-framework",
       "name": "microsoft/agent-framework",
       "url": "https://github.com/microsoft/agent-framework",
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-      "stars": 286,
-      "forks": 2684,
+      "stars": 299,
+      "forks": 2687,
       "license": "MIT",
-      "pushedAt": "2026-12-11T10:02:57Z",
+      "pushedAt": "2026-12-12T00:55:58Z",
       "mentions": 0,
-      "heat": 283
+      "heat": 247
     },
     {
       "id": "FoundationAgents/MetaGPT",
       "name": "FoundationAgents/MetaGPT",
       "url": "https://github.com/FoundationAgents/MetaGPT",
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-      "stars": 71621,
-      "forks": 9141,
+      "stars": 71626,
+      "forks": 9140,
       "license": "MIT",
       "pushedAt": "2026-01-21T10:12:33Z",
       "mentions": 0,
