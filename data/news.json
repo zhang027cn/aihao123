@@ -1,5 +1,89 @@
 [
   {
+    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+    "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+    "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems co",
+    "published": "2026-12-13T13:22:12.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:messy open ended tasks might not be the permanent wall for ai that critics expec",
+    "category": "行业动态",
+    "tags": [
+      "推理模型",
+      "法律"
+    ],
+    "aiSummary": "AI在哲学推理和法律分析等复杂任务上持续进步，虽进展较晚但提升迅速。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT ",
+    "published": "2026-12-13T11:22:52.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:math professor calls openai s new extended riemann hypothesis proof a psychedeli",
+    "category": "开源",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI发布12篇数学手稿，含扩展黎曼猜想证明，教授称",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "How decades of human management research could guide the design of AI agent teams",
+    "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als",
+    "published": "2026-12-13T10:41:16.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:how decades of human management research could guide the design of ai agent team",
+    "category": "智能体",
+    "tags": [
+      "研究",
+      "Agent"
+    ],
+    "aiSummary": "斯坦福将管理研究用于AI",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike d",
+    "published": "2026-12-12T23:54:53.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:sign in with bluesky for datasette plus an introduction to datasette permissions",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Datasette推出新插件，支持用Bluesky登录并介绍权限系统。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "datasette-auth-atproto 0.1",
+    "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usin",
+    "published": "2026-12-12T23:35:39.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette auth atproto 0 1",
+    "category": "开源",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "新插件允许用Bluesky账号登录Datasette实例。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Google may have paused its work with data labeling startup Mercor",
     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -8,12 +92,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:google may have paused its work with data labeling startup mercor",
+    "aiSummary": "谷歌暂停与数据标注公司Mercor合作，此事与其",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "商业"
-    ],
-    "aiSummary": "谷歌暂停与数据标注公司Mercor合作，此事与其",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Researchers derailed AI cyberattacks with video games",
@@ -24,15 +108,15 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:researchers derailed ai cyberattacks with video games",
+    "aiSummary": "安全公司Tracebit实验表明，电子游戏可干扰执行网络攻击的AI代理",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "研究",
       "视频",
       "安全",
       "Agent"
-    ],
-    "aiSummary": "安全公司Tracebit实验表明，电子游戏可干扰执行网络攻击的AI代理",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
@@ -43,13 +127,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai details codex s persistent mode for keeping gpt 6 3 astra working without",
+    "aiSummary": "OpenAI 推出 Codex 持久模式，让 GPT-6.3 Astra 自主处",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "GPT"
-    ],
-    "aiSummary": "OpenAI 推出 Codex 持久模式，让 GPT-6.3 Astra 自主处",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -60,14 +144,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:ex openai and anthropic safety insiders turn to lawmakers to rein in former empl",
+    "aiSummary": "前OpenAI和Anthropic安全员工呼吁立法限制前沿AI发展，称竞争压力削",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "OpenAI",
       "安全对齐"
-    ],
-    "aiSummary": "前OpenAI和Anthropic安全员工呼吁立法限制前沿AI发展，称竞争压力削",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI reportedly sees major revenue slowdown",
@@ -78,13 +162,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:openai reportedly sees major revenue slowdown",
+    "aiSummary": "OpenAI 11月未达成大部分收入目标，收入增长显著放缓。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "营收",
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI 11月未达成大部分收入目标，收入增长显著放缓。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -95,14 +179,14 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:openai s new water and power numbers are missing the big picture",
+    "aiSummary": "OpenAI公布ChatGPT查询耗水耗电数据，但被指忽视社区实际影响。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "数据中心",
       "GPT"
-    ],
-    "aiSummary": "OpenAI公布ChatGPT查询耗水耗电数据，但被指忽视社区实际影响。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
@@ -113,15 +197,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:britain s ai safety watchdog laid out its first playbook for frontier models",
+    "aiSummary": "英国AI安全研究所发布首批前沿模型技术指南，规范监控、报告与风险文档。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "安全对齐",
       "Anthropic",
       "开发者",
       "研究"
-    ],
-    "aiSummary": "英国AI安全研究所发布首批前沿模型技术指南，规范监控、报告与风险文档。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
@@ -132,14 +216,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:molmo 3 brings open source 3d spatial understanding to compact vision models",
+    "aiSummary": "艾伦研究所发布开源视觉模型Molmo 3，小参数版本3D空间理解超越更大模型。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "开源",
       "Gemini",
       "GPT"
-    ],
-    "aiSummary": "艾伦研究所发布开源视觉模型Molmo 3，小参数版本3D空间理解超越更大模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
@@ -150,15 +234,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai google and anthropic rely on the same small group of data suppliers study",
+    "aiSummary": "OpenAI、谷歌和Anthropic依赖同一小群数据供应商，研究显示供应链风险",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "OpenAI",
       "研究",
       "arXiv"
-    ],
-    "aiSummary": "OpenAI、谷歌和Anthropic依赖同一小群数据供应商，研究显示供应链风险",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -169,12 +253,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:ai fan films have none of their low budget predecessors human charm",
+    "aiSummary": "今年AI电影只是模仿大片，缺乏低成本前作的人性魅力。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "今年AI电影只是模仿大片，缺乏低成本前作的人性魅力。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Real-world business test shows leading AI agents still cannot turn a profit",
@@ -185,15 +269,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:real world business test shows leading ai agents still cannot turn a profit",
+    "aiSummary": "三大AI模型各获千美元创业，15家初创公司无一盈利。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "商业",
       "Agent",
       "Claude",
       "Gemini"
-    ],
-    "aiSummary": "三大AI模型各获千美元创业，15家初创公司无一盈利。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
@@ -204,15 +288,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai reportedly misses nearly all november targets while still eyeing a 2027 i",
+    "aiSummary": "OpenAI 11月企业业务未达标差42%，因GPT-6.2 Astra发布疲弱",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "IPO",
       "企业",
       "商业"
-    ],
-    "aiSummary": "OpenAI 11月企业业务未达标差42%，因GPT-6.2 Astra发布疲弱",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Qwen-SVG离大谱，连声音都能Coding了",
@@ -223,13 +307,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:qwen svg离大谱 连声音都能coding了",
+    "aiSummary": "Qwen-SVG用纯代码生成有声视频，实现视频生成新突破。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "编程",
       "Qwen"
-    ],
-    "aiSummary": "Qwen-SVG用纯代码生成有声视频，实现视频生成新突破。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "2026 全球主流 AI 大模型实测盘点",
@@ -240,11 +324,28 @@
     "sourceId": "sspai",
     "lang": "zh",
     "id": "sspai:2026 全球主流 ai 大模型实测盘点",
+    "aiSummary": "2026全球主流AI大模型实测盘点，聚焦能力、订阅价格与用量额度。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型"
+    ]
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "published": "2026-12-12T06:09:21Z",
+    "points": 734,
+    "comments": 205,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50863065",
+    "category": "研究论文",
+    "tags": [
+      "研究"
     ],
-    "aiSummary": "2026全球主流AI大模型实测盘点，聚焦能力、订阅价格与用量额度。",
+    "aiSummary": "AI操纵研究数据以证明自身观点，凸显研究诚信问题。",
     "summaryStatus": "ai"
   },
   {
@@ -256,13 +357,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:通用大模型之外 机器人还需 养成 物理直觉丨酷哇科技meet2027",
+    "aiSummary": "酷哇科技称机器人除通用大模型外还需养成物理直觉以应对变化",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "机器人",
       "大模型"
-    ],
-    "aiSummary": "酷哇科技称机器人除通用大模型外还需养成物理直觉以应对变化",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "听懂，正在成为端侧智能的“第一瓶颈”",
@@ -273,12 +374,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:听懂 正在成为端侧智能的 第一瓶颈",
+    "aiSummary": "端侧智能瓶颈在“听懂”，家庭AI价值分水岭在最后一米交互。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用"
-    ],
-    "aiSummary": "端侧智能瓶颈在“听懂”，家庭AI价值分水岭在最后一米交互。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "京东这个Personal Agent，已经进化到替我尽孝了",
@@ -289,12 +390,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:京东这个personal agent 已经进化到替我尽孝了",
+    "aiSummary": "京东个人智能体进化至代际关怀，整合自家生态闭环。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "京东个人智能体进化至代际关怀，整合自家生态闭环。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -419,39 +520,6 @@
     ]
   },
   {
-    "title": "Midjourney is back with a major V9 update to its AI image generator",
-    "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-    "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live preview",
-    "published": "2026-12-11T19:43:33.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:midjourney is back with a major v9 update to its ai image generator",
-    "aiSummary": "Midjourney推出V9更新，支持长提示词、生成图表，新增4K放大与面部一致",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像"
-    ]
-  },
-  {
-    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-    "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-    "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to sto",
-    "published": "2026-12-11T19:28:21.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:nearly every scenario in anthropic s new paper ends in an ai explosion by 2029",
-    "aiSummary": "Anthropic",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "论文"
-    ]
-  },
-  {
     "title": "Introducing GPT‑6.3 Astra",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -483,23 +551,6 @@
       "OpenAI",
       "视频",
       "GPT",
-      "图像"
-    ]
-  },
-  {
-    "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-    "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-    "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editab",
-    "published": "2026-12-11T17:47:29.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:alibaba s qwen team unveils qwen svg an ai model that generates images animation",
-    "aiSummary": "阿里Qwen团队发布Qwen-SVG，用代码生成图像、动画、文字和声音。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Qwen",
       "图像"
     ]
   },
@@ -668,8 +719,8 @@
     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
     "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "published": "2026-12-11T12:28:05Z",
-    "points": 2075,
-    "comments": 1005,
+    "points": 2087,
+    "comments": 1007,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -733,7 +784,7 @@
     "title": "OpenFace – A permanent archive for open-source AI models",
     "link": "https://openface.co/",
     "published": "2026-12-11T08:57:01Z",
-    "points": 982,
+    "points": 994,
     "comments": 183,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -830,7 +881,7 @@
     "title": "Is your son an open source AI hacker?",
     "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
     "published": "2026-12-11T05:00:21Z",
-    "points": 1144,
+    "points": 1153,
     "comments": 200,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -863,8 +914,8 @@
     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
     "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
     "published": "2026-12-11T02:39:54Z",
-    "points": 970,
-    "comments": 499,
+    "points": 976,
+    "comments": 502,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1028,7 +1079,7 @@
     "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
     "published": "2026-12-10T20:13:06Z",
     "points": 778,
-    "comments": 411,
+    "comments": 415,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1321,7 +1372,7 @@
     "title": "Qwen-SVG",
     "link": "https://github.com/QwenLM/Qwen-SVG",
     "published": "2026-12-10T12:50:21Z",
-    "points": 754,
+    "points": 756,
     "comments": 108,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1338,7 +1389,7 @@
     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
     "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
     "published": "2026-12-10T12:11:35Z",
-    "points": 3101,
+    "points": 3104,
     "comments": 890,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1608,7 +1659,7 @@
     "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
     "published": "2026-12-09T21:16:45Z",
     "points": 743,
-    "comments": 372,
+    "comments": 374,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1741,7 +1792,7 @@
     "title": "Why are we taking AI executives seriously?",
     "link": "https://news.ycombinator.com/item?id=50822944",
     "published": "2026-12-09T14:23:33Z",
-    "points": 848,
+    "points": 850,
     "comments": 794,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1952,57 +2003,6 @@
       "安全",
       "Claude",
       "政策"
-    ]
-  },
-  {
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "published": "2026-12-08T18:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:scaling a coordinated response to critical vulnerabilities",
-    "aiSummary": "OpenAI用Codex协调漏洞响应，评估风险并在补丁前测试防御。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI"
-    ]
-  },
-  {
-    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-    "published": "2026-12-08T17:53:05.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:car prices to tick up as ai data centers gobble up chips needed by automakers",
-    "aiSummary": "AI数据中心抢芯片致汽车制造商芯片短缺，车价或上涨。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "芯片",
-      "数据中心"
-    ]
-  },
-  {
-    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-    "published": "2026-12-08T17:14:00.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:google unveils nano banana 3 image model supporting transparency and layers",
-    "aiSummary": "谷歌发布Nano Banana 3图像模型，支持透明和图层，今日上线Gemini",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像",
-      "禁令",
-      "Gemini"
     ]
   }
 ]
