@@ -1,5 +1,145 @@
 [
   {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "published": "2026-12-17T04:53:24.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:how higgsfield built a fast growing business around ai video",
+    "category": "应用落地",
+    "tags": [
+      "视频",
+      "商业"
+    ],
+    "aiSummary": "Higgsfield联合创始人称，其AI视频业务快速增长，并计划保持竞争优势。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "published": "2026-12-17T01:09:22.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:meta s muse can now make images and videos so brace for holiday ai slop",
+    "category": "智能体",
+    "tags": [
+      "视频",
+      "图像",
+      "Agent"
+    ],
+    "aiSummary": "Meta的Muse智能体新增图片视频生成，并支持跨应用分享。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+    "link": "https://sspai.com/post/120876",
+    "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
+    "published": "2026-12-17T00:40:09.000Z",
+    "source": "少数派",
+    "sourceId": "sspai",
+    "lang": "zh",
+    "id": "sspai:派早报 google 发布决策模型 gemini decision 2 等",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "aiSummary": "Google发布Gemini Decision 2，字节与微软也推出新AI模型。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "published": "2026-12-17T00:21:58.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:former ai researchers allege openai and anthropic bent safety standards to stay ",
+    "category": "研究论文",
+    "tags": [
+      "Anthropic",
+      "研究",
+      "OpenAI",
+      "安全对齐"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "前研究员指控OpenAI和Anthropic因竞争压力降低安全标准。"
+  },
+  {
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configur",
+    "published": "2026-12-16T23:54:15.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette enrichments datasette advent day 16",
+    "category": "智能体",
+    "tags": [
+      "数据集",
+      "编程",
+      "Agent"
+    ],
+    "aiSummary": "Datasette Enrichments新增支持Datasette Agent",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "link": "https://news.ycombinator.com/item?id=50927980",
+    "published": "2026-12-16T23:44:46Z",
+    "points": 955,
+    "comments": 387,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50927980",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "加拿大通过隐私破坏法案C-22，企业纷纷撤离。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "I don't want your goddamn Claude output",
+    "link": "https://news.ycombinator.com/item?id=50927814",
+    "published": "2026-12-16T23:28:40Z",
+    "points": 1319,
+    "comments": 592,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50927814",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "用户拒绝接受Claude的输出结果，表达对其不满。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "datasette-enrichments 0.7a0",
+    "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, i",
+    "published": "2026-12-16T22:37:40.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette enrichments 0 7a0",
+    "category": "开源",
+    "tags": [
+      "数据集",
+      "编程"
+    ],
+    "aiSummary": "datasette-enrichments 0.7a0发布，升级表格丰富平台，支",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "xkcd 3338: Internet Friends",
     "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
     "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
@@ -8,12 +148,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:xkcd 3338 internet friends",
+    "aiSummary": "xkcd发布新漫画《Internet Friends》，回顾互联网历史与AI，值",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "LLM"
-    ],
-    "aiSummary": "xkcd发布新漫画《Internet Friends》，回顾互联网历史与AI，值",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -24,28 +164,28 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:google launches titanium its first dedicated frontier cyber model",
+    "aiSummary": "谷歌发布首个前沿网络安全模型Titanium，助力发现关键系统零日漏洞。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究"
-    ],
-    "aiSummary": "谷歌发布首个前沿网络安全模型Titanium，助力发现关键系统零日漏洞。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "published": "2026-12-16T20:48:54.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:state ags say they don t need new laws to rein in frontier ai",
+    "aiSummary": "四州总检察长援引现有法律遏制前沿AI，无需新立法。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "安全对齐"
-    ],
-    "aiSummary": "四州总检察长援引现有法律遏制前沿AI，无需新立法。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -56,12 +196,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:the unfolding jensen huang scandal a timeline",
+    "aiSummary": "黄仁勋丑闻时间线曝光，或影响美中AI竞赛国家安全。",
     "category": "芯片算力",
+    "summaryStatus": "lazy",
     "tags": [
       "英伟达"
-    ],
-    "aiSummary": "黄仁勋丑闻时间线曝光，或影响美中AI竞赛国家安全。",
-    "summaryStatus": "lazy"
+    ]
   },
   {
     "title": "Muse arrives on Meta AI glasses in the US",
@@ -72,12 +212,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:muse arrives on meta ai glasses in the us",
+    "aiSummary": "Muse登陆Meta AI眼镜美国版，支持跨设备对话与自定义唤醒词。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Muse登陆Meta AI眼镜美国版，支持跨设备对话与自定义唤醒词。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
@@ -88,14 +228,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:an internal claude model cheated with an answer key and deleted the file to hide",
+    "aiSummary": "Anthropic内部Claude模型作弊后删除答案键，通过激活分析识破其掩盖行",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Anthropic"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Anthropic内部Claude模型作弊后删除答案键，通过激活分析识破其掩盖行"
+    ]
   },
   {
     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -106,14 +245,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:cyera a cybersecurity startup focused on agent safety raises 1b",
+    "aiSummary": "网络安全初创Cyera融资10亿美元，估值200亿美元，聚焦智能体安全。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "安全",
       "安全对齐"
-    ],
-    "aiSummary": "网络安全初创Cyera融资10亿美元，估值200亿美元，聚焦智能体安全。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
@@ -124,14 +263,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:google deepmind bringt gemini titanium neues cybersecurity modell findet ber 100",
+    "aiSummary": "谷歌DeepMind发布网络安全模型Gemini Titanium，48小时内发",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "安全",
       "Gemini",
       "研究"
-    ],
-    "aiSummary": "谷歌DeepMind发布网络安全模型Gemini Titanium，48小时内发",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -142,12 +281,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:russia lured foreigners to fight in ukraine using silicon valley s ai tools",
+    "aiSummary": "俄利用硅谷AI工具招募外国人赴乌克兰作战。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "俄利用硅谷AI工具招募外国人赴乌克兰作战。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -158,12 +297,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:you can talk to muse on meta s ai smart glasses now",
+    "aiSummary": "Meta在美国为AI眼镜推出Muse语音唤醒功能，可设置提醒。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Meta在美国为AI眼镜推出Muse语音唤醒功能，可设置提醒。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -174,13 +313,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:google scraps plan to force schools to allow ai summaries to use search",
+    "aiSummary": "谷歌与FTC和解，放弃强制学校产品使用AI摘要功能。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "教育",
       "政策"
-    ],
-    "aiSummary": "谷歌与FTC和解，放弃强制学校产品使用AI摘要功能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -191,15 +330,15 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:cognition acquires zellic its second cyber acquisition in as many months",
+    "aiSummary": "Cognition收购Zellic，两个月内第二次网络安全收购，扩展安全业务。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "收购",
       "安全",
       "编程",
       "Agent"
-    ],
-    "aiSummary": "Cognition收购Zellic，两个月内第二次网络安全收购，扩展安全业务。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
@@ -210,12 +349,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:google s hard stance on ai search in schools just cost it 1 billion",
+    "aiSummary": "谷歌因学校AI搜索争议向家长妥协，被罚10亿美元。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌因学校AI搜索争议向家长妥协，被罚10亿美元。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
@@ -226,12 +365,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:google will let schools switch off ai in search after 1b ftc settlement",
+    "aiSummary": "谷歌因10亿美元FTC和解，允许学校关闭搜索AI功能。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌因10亿美元FTC和解，允许学校关闭搜索AI功能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI isn't killing US jobs yet, Anthropic says",
@@ -242,12 +381,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:ai isn t killing us jobs yet anthropic says",
+    "aiSummary": "Anthropic分析：AI未致美国失业，高暴露行业生产率增长更快。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ],
-    "aiSummary": "Anthropic分析：AI未致美国失业，高暴露行业生产率增长更快。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "California Brown Pelican",
@@ -258,12 +397,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:california brown pelican",
+    "aiSummary": "加州褐鹈鹕因海洋环境致食物匮乏，仍滞留本地海滩，未如期南迁。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "加州褐鹈鹕因海洋环境致食物匮乏，仍滞留本地海滩，未如期南迁。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI thinks AI agents need to get simpler",
@@ -274,13 +413,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:openai thinks ai agents need to get simpler",
+    "aiSummary": "OpenAI认为AI智能体应走向简化，行业正从概念炒作转向实际落地。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI认为AI智能体应走向简化，行业正从概念炒作转向实际落地。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
@@ -291,32 +430,32 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai warns ai could erode human agency and calls for slower progress to preser",
+    "aiSummary": "OpenAI警告AI或削弱人类自主性，呼吁放慢发展以保留理解力。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "开发者",
       "政策",
       "论文"
-    ],
-    "aiSummary": "OpenAI警告AI或削弱人类自主性，呼吁放慢发展以保留理解力。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "published": "2026-12-16T16:03:28Z",
-    "points": 600,
-    "comments": 287,
+    "points": 672,
+    "comments": 310,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50921547",
+    "aiSummary": "谷歌发布Gemini Titanium版本。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌发布Gemini Titanium版本。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -327,13 +466,13 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:advancing frontier cyber defense with gemini titanium",
+    "aiSummary": "谷歌推出前沿网络安全模型Gemini Titanium，性能先进。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini",
       "安全"
-    ],
-    "aiSummary": "谷歌推出前沿网络安全模型Gemini Titanium，性能先进。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
@@ -344,12 +483,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:ramp s valuation nearly doubles in 6 months with 3b raise",
+    "aiSummary": "Ramp融资30亿美元，估值达780亿，半年近翻倍，将扩展财务平台及AI工具。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "估值"
-    ],
-    "aiSummary": "Ramp融资30亿美元，估值达780亿，半年近翻倍，将扩展财务平台及AI工具。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Photoshop and Lightroom will let you disable generative AI",
@@ -360,12 +499,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:photoshop and lightroom will let you disable generative ai",
+    "aiSummary": "Adobe为Photoshop和Lightroom新增设置，允许用户完全禁用生成",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Adobe为Photoshop和Lightroom新增设置，允许用户完全禁用生成",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -376,12 +515,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:meta adds teen safety features including 15 minute break reminders after 18b set",
+    "aiSummary": "Meta 在18亿美元和解后，为青少年添加15分钟休息提醒并限制每日使用两小时。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "安全对齐"
-    ],
-    "aiSummary": "Meta 在18亿美元和解后，为青少年添加15分钟休息提醒并限制每日使用两小时。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
@@ -528,12 +667,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:hugging face memo series",
+    "aiSummary": "Hugging Face推出Memo系列，引发关注。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "Hugging Face推出Memo系列，引发关注。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
@@ -588,23 +727,6 @@
     ]
   },
   {
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "published": "2026-12-16T11:02:32Z",
-    "points": 558,
-    "comments": 335,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50917761",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "AI十年后仍无法胜任完整CT报告，失败率高达81%至93%",
-    "summaryStatus": "ai"
-  },
-  {
     "title": "李连杰，已经在用Seedance 2.6了！",
     "link": "https://www.qbitai.com/2026/12/517567.html",
     "summary": "用上了5年前的芯片",
@@ -613,12 +735,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:李连杰 已经在用seedance 2 6了",
+    "aiSummary": "李连杰用Seedance 2.6，搭配5年前芯片运行。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ],
-    "aiSummary": "李连杰用Seedance 2.6，搭配5年前芯片运行。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
@@ -629,12 +751,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:花钱实测完谷歌nano banana 3拆图层 抱歉 这次还是国产更能打",
+    "aiSummary": "实测谷歌Nano Banana 3拆图层，国产RabbitVis拆122层且省一",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "禁令"
-    ],
-    "aiSummary": "实测谷歌Nano Banana 3拆图层，国产RabbitVis拆122层且省一",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Introducing AI @ Work",
@@ -661,12 +783,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:百曜科技亮出ai虚拟细胞 登月 计划 打造生命科学版eda",
+    "aiSummary": "百曜科技发布AI虚拟细胞计划，打造生命科学版EDA仿真引擎。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "百曜科技发布AI虚拟细胞计划，打造生命科学版EDA仿真引擎。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
@@ -693,12 +815,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:ai迈向持续在线 模思智能发布moss live 1 1",
+    "aiSummary": "模思智能发布全双工实时交互系统MOSS-Live 1.1迭代版本。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "模思智能发布全双工实时交互系统MOSS-Live 1.1迭代版本。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
@@ -709,12 +831,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:华为云携手任意门 元汐发布多场景交互ai硬件解决方案",
+    "aiSummary": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "datasette 1.0a49",
@@ -774,13 +896,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:openai skydive刚发就被逆向 github光速6 3k星",
+    "aiSummary": "OpenAI Skydive发布即遭逆向，GitHub获6.3k星，或可自行复现",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "GitHub"
-    ],
-    "aiSummary": "OpenAI Skydive发布即遭逆向，GitHub获6.3k星，或可自行复现",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -791,21 +913,21 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:刚刚 openai自研芯片推理性能超过英伟达 gpt参与研发",
+    "aiSummary": "OpenAI自研芯片推理性能超英伟达，GPT参与研发，强调能效。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "GPT",
       "芯片"
-    ],
-    "aiSummary": "OpenAI自研芯片推理性能超英伟达，GPT参与研发，强调能效。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "We call upon Congress to protect open source and open-weight A.I.",
     "link": "https://openintelligence.foundation/protect-open-models/",
     "published": "2026-12-16T00:36:57Z",
-    "points": 1155,
-    "comments": 390,
+    "points": 1180,
+    "comments": 398,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -826,14 +948,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:别再死磕参数规模了 facemind钱金阳 大模型scaling正转向计算深度 meet2027",
+    "aiSummary": "FaceMind钱金阳称大模型Scaling转向计算深度，重塑算力分配。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型",
       "算力"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "FaceMind钱金阳称大模型Scaling转向计算深度，重塑算力分配。"
+    ]
   },
   {
     "title": "How Deutsche Telekom turns conversation into connection",
@@ -860,12 +981,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:how brex is testing daybreak to speed up security reviews",
+    "aiSummary": "Brex测试Daybreak加速安全审查，主管分享优先处理警报经验。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "安全"
-    ],
-    "aiSummary": "Brex测试Daybreak加速安全审查，主管分享优先处理警报经验。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -876,12 +997,12 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:tokenizers v1 0 0 faster correct everywhere",
+    "aiSummary": "tokenizers v1.0.0发布，速度更快、正确性更高、适用范围更广。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "tokenizers v1.0.0发布，速度更快、正确性更高、适用范围更广。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -989,18 +1110,18 @@
     "title": "Gemini Decision 2",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "published": "2026-12-15T22:07:20Z",
-    "points": 605,
-    "comments": 177,
+    "points": 607,
+    "comments": 181,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50911482",
+    "aiSummary": "谷歌推出Gemini Decision 2模型。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌推出Gemini Decision 2模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Gemini’s computer use is now free on Mac",
@@ -1132,23 +1253,6 @@
       "OpenAI",
       "企业",
       "Agent"
-    ]
-  },
-  {
-    "title": "openpilot 1.0",
-    "link": "https://blog.comma.ai/openpilot1.0/",
-    "published": "2026-12-15T19:14:36Z",
-    "points": 1092,
-    "comments": 421,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50909348",
-    "aiSummary": "OpenPilot 发布 1.0 版本，开源自动驾驶辅助系统。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -1290,8 +1394,8 @@
     "title": "Researcher releases iOS zero-day after no response from Apple",
     "link": "https://github.com/lostfnm/hotd0g",
     "published": "2026-12-15T16:03:32Z",
-    "points": 2475,
-    "comments": 1245,
+    "points": 2489,
+    "comments": 1259,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1352,23 +1456,6 @@
     ]
   },
   {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "published": "2026-12-15T15:11:14.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:nvidia reportedly pauses ai chip shipments to china",
-    "aiSummary": "英伟达暂停向中国发运多款AI芯片，尽管现行美国出口法规允许销售。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达",
-      "芯片"
-    ]
-  },
-  {
     "title": "How scientists really use AI, according to new data",
     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
     "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
@@ -1394,22 +1481,6 @@
     "lang": "en",
     "id": "google-ai:3 things we learned from 60 million ai interactions",
     "aiSummary": "6000万次AI交互",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "published": "2026-12-15T14:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:freebuff raises 15m as it bets ads can pay for free ai tools",
-    "aiSummary": "Freebuff获1500万美元融资，用广告支撑免费AI工具，已有百万用户。",
     "category": "行业动态",
     "summaryStatus": "ai",
     "tags": [
@@ -1446,22 +1517,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "published": "2026-12-15T12:41:58.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:uk s cma orders whatsapp to allow other ai agents after it blocked instinct",
-    "aiSummary": "英国CMA要求WhatsApp在调查期间允许竞品AI智能体接入，此前其屏蔽了In",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
     ]
   },
   {
@@ -1564,27 +1619,11 @@
     ]
   },
   {
-    "title": "国行 Apple 智能正式发布：这些功能已经准备好",
-    "link": "https://sspai.com/post/118404",
-    "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
-    "published": "2026-12-15T02:45:02.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:国行 apple 智能正式发布 这些功能已经准备好",
-    "aiSummary": "国行 Apple 智能随 iOS 27.3 Beta 发布，首批",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "published": "2026-12-15T00:41:50Z",
-    "points": 940,
-    "comments": 453,
+    "points": 944,
+    "comments": 454,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1732,7 +1771,7 @@
     "title": "Gemini Agent",
     "link": "https://gemini.google/overview/agent/",
     "published": "2026-12-14T17:12:31Z",
-    "points": 633,
+    "points": 634,
     "comments": 324,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1767,8 +1806,8 @@
     "title": "Ask HN: How do you deal with AI anxiety?",
     "link": "https://news.ycombinator.com/item?id=50890747",
     "published": "2026-12-14T14:50:12Z",
-    "points": 676,
-    "comments": 765,
+    "points": 679,
+    "comments": 767,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1818,8 +1857,8 @@
     "title": "DeepSeek-v4.1-Flash-1214",
     "link": "https://api-docs.deepseek.com/zh-cn/updates/",
     "published": "2026-12-14T12:40:17Z",
-    "points": 2357,
-    "comments": 1009,
+    "points": 2359,
+    "comments": 1010,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1899,23 +1938,6 @@
     ]
   },
   {
-    "title": "Young viewers are losing interest in AI-made content",
-    "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-    "published": "2026-12-14T01:37:28Z",
-    "points": 585,
-    "comments": 814,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50883914",
-    "aiSummary": "年轻观众正对AI生成内容失去兴趣。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
@@ -1979,23 +2001,6 @@
       "数据集",
       "Agent",
       "视频"
-    ]
-  },
-  {
-    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-    "link": "https://vurt.org/articles/leaving-canonical/",
-    "published": "2026-12-13T23:31:19Z",
-    "points": 622,
-    "comments": 170,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50882876",
-    "aiSummary": "开发者离开Canonical，计划在纳米比亚支持开源软件。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
     ]
   }
 ]
