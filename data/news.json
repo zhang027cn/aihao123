@@ -1,5 +1,55 @@
 [
   {
+    "title": "Quoting Maciej Cegłowski",
+    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
+    "published": "2026-12-19T21:53:24.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting maciej ceg owski",
+    "category": "应用落地",
+    "tags": [
+      "编程"
+    ],
+    "aiSummary": "使用过AI编程助手的人普遍认为它是变革性技术，与仅文本交互者形成鲜明对比。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "published": "2026-12-19T20:43:28.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:faa whistleblower says ai rollout is leaving air traffic controllers confused an",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "FAA内部人士称AI系统SMART仓促上线令空中交通管制员困惑沮丧。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "published": "2026-12-19T20:05:57.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:is anthropic restricting ai research for safety or to kneecap its competitors",
+    "category": "研究论文",
+    "tags": [
+      "Anthropic",
+      "研究",
+      "安全对齐"
+    ],
+    "aiSummary": "Anthropic限制AI研究遭质疑，称做法不受欢迎。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
     "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
     "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important",
@@ -8,31 +58,48 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai s ai agents took on more research decisions while humans lost track",
+    "aiSummary": "OpenAI的Codex研究决策激增16倍，但披露不足一半，人类仅答对51%。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "研究",
       "OpenAI",
       "Agent"
+    ]
+  },
+  {
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "link": "https://news.ycombinator.com/item?id=50968353",
+    "published": "2026-12-19T18:29:30Z",
+    "points": 875,
+    "comments": 298,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50968353",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "OpenAI的Codex研究决策激增16倍，但披露不足一半，人类仅答对51%。",
+    "aiSummary": "Opus 5.5拒绝处理任何生物学相关代码，引发开发者热议。",
     "summaryStatus": "ai"
   },
   {
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 1012,
-    "comments": 279,
+    "points": 1517,
+    "comments": 384,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50966598",
+    "aiSummary": "MIT发布MITNC-1.0许可证，禁止使用Claude模型。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "MIT发布MITNC-1.0许可证，禁止使用Claude模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
@@ -43,12 +110,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:清华数学系退学转码做3a 他带着1个亿逐梦游戏圈",
+    "aiSummary": "清华数学系退学生携1亿元投身3A游戏开发，立志成为游戏界梵高。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "清华数学系退学生携1亿元投身3A游戏开发，立志成为游戏界梵高。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
@@ -59,12 +126,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:绷 gpt 6 3 astra学会汽修了 听声就能修",
+    "aiSummary": "GPT-6.3 Astra学会汽修，仅凭声音诊断故障，还能推测未拍到部件。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT"
-    ],
-    "aiSummary": "GPT-6.3 Astra学会汽修，仅凭声音诊断故障，还能推测未拍到部件。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The year AI got better, and the backlash got worse",
@@ -75,12 +142,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:the year ai got better and the backlash got worse",
+    "aiSummary": "The Verge年终AI回顾：AI从聊天机器人进化为智能体，模型能力大幅提升。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "The Verge年终AI回顾：AI从聊天机器人进化为智能体，模型能力大幅提升。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
@@ -91,14 +158,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai launches skydive to let chatgpt control computers via live video",
+    "aiSummary": "OpenAI发布Skydive，让ChatGPT通过实时视频控制电脑，速度远超逐",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "视频",
       "GPT"
-    ],
-    "aiSummary": "OpenAI发布Skydive，让ChatGPT通过实时视频控制电脑，速度远超逐",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -109,14 +176,14 @@
     "sourceId": "interconnects",
     "lang": "en",
     "id": "interconnects:anthropic s guardrails against open science will rapidly increase ai risk",
+    "aiSummary": "Anthropic对开放科学的限制将迅速加剧AI风险，安全无法独力解决。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "安全对齐",
       "端侧"
-    ],
-    "aiSummary": "Anthropic对开放科学的限制将迅速加剧AI风险，安全无法独力解决。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
@@ -127,15 +194,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic built rattle a rust inspired language that formally verifies code down",
+    "aiSummary": "Anthropic发布Rust启发语言Rattle，可形式化验证代码至机器码，面",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "研究",
       "安全对齐"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Anthropic发布Rust启发语言Rattle，可形式化验证代码至机器码，面"
+    ]
   },
   {
     "title": "Of course AI can’t make GTA VI",
@@ -302,29 +368,29 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:a社ceo也嘉豪 本可血洗ai圈但我忍住了 少赚数十亿美元",
+    "aiSummary": "A社CEO也嘉豪称本可血洗AI圈却忍住，少赚数十亿美元。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "A社CEO也嘉豪称本可血洗AI圈却忍住，少赚数十亿美元。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 671,
-    "comments": 721,
+    "points": 744,
+    "comments": 759,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50960304",
+    "aiSummary": "扩展AI研究安全保障，加强风险防控。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究"
-    ],
-    "aiSummary": "扩展AI研究安全保障，加强风险防控。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
@@ -335,12 +401,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:ai正在推动生物工程走向可编程时代 分子之心张德强 meet2027",
+    "aiSummary": "AI推动生物工程走向可编程时代，从预测结构到设计功能，生命科学迎来关键跃迁。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI推动生物工程走向可编程时代，从预测结构到设计功能，生命科学迎来关键跃迁。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
@@ -351,12 +417,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:菲尔兹奖得主上车ai一天连发3篇论文 陶哲轩用35页解释ai五页证明",
+    "aiSummary": "菲尔兹奖得主陶哲轩一天连发3篇论文，用35页解读AI",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究论文"
-    ],
-    "aiSummary": "菲尔兹奖得主陶哲轩一天连发3篇论文，用35页解读AI",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
@@ -367,12 +433,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:刚刚 谷歌发布新一代gemini 为并行开发而生",
+    "aiSummary": "谷歌发布新一代Gemini，专为并行开发设计，编程成本降低30%。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌发布新一代Gemini，专为并行开发设计，编程成本降低30%。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -461,18 +527,18 @@
     "title": "GTA VI Now Playable at 30 FPS on Linux",
     "link": "https://portwatch-vi.xyz/",
     "published": "2026-12-18T21:47:17Z",
-    "points": 667,
-    "comments": 628,
+    "points": 683,
+    "comments": 661,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50957790",
+    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -547,8 +613,8 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1418,
-    "comments": 371,
+    "points": 1434,
+    "comments": 377,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -629,8 +695,8 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 799,
-    "comments": 645,
+    "points": 806,
+    "comments": 658,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -646,8 +712,8 @@
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
-    "points": 785,
-    "comments": 432,
+    "points": 791,
+    "comments": 440,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -884,8 +950,8 @@
     "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
     "link": "https://github.com/jonathanmuller/NoModem",
     "published": "2026-12-18T05:40:48Z",
-    "points": 710,
-    "comments": 186,
+    "points": 712,
+    "comments": 187,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1273,7 +1339,7 @@
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1673,
+    "points": 1678,
     "comments": 392,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1405,7 +1471,7 @@
     "title": "Claude Conjectures",
     "link": "https://www.anthropic.com/conjectures",
     "published": "2026-12-17T17:05:34Z",
-    "points": 671,
+    "points": 673,
     "comments": 406,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1500,40 +1566,6 @@
       "安全对齐",
       "研究",
       "医疗"
-    ]
-  },
-  {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "link": "https://opencode.ai/changelog/v2.6.0",
-    "published": "2026-12-17T15:01:06Z",
-    "points": 1032,
-    "comments": 625,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50936753",
-    "aiSummary": "Rune推出原生桌面与Web方案，旨在替代Electron框架。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "published": "2026-12-17T14:30:22.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:lutnick testifies on megaspeed delay as senators ask who knew what and when",
-    "aiSummary": "美国商务部长就英伟达丑闻作证，被质问为何延迟将Megaspeed列黑名单。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达",
-      "禁令"
     ]
   },
   {
@@ -1651,23 +1683,6 @@
     ]
   },
   {
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-    "published": "2026-12-17T04:53:24.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:how higgsfield built a fast growing business around ai video",
-    "aiSummary": "Higgsfield联合创始人称，其AI视频业务快速增长，并计划保持竞争优势。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "视频",
-      "商业"
-    ]
-  },
-  {
     "title": "datasette-enrichments-re2 0.2a0",
     "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
     "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w",
@@ -1772,7 +1787,7 @@
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "published": "2026-12-16T23:44:46Z",
-    "points": 2498,
+    "points": 2500,
     "comments": 1088,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1789,7 +1804,7 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1897,
+    "points": 1899,
     "comments": 847,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1996,23 +2011,6 @@
     "tags": [
       "数据集",
       "视频"
-    ]
-  },
-  {
-    "title": "We call upon Congress to protect open source and open-weight A.I.",
-    "link": "https://openintelligence.foundation/protect-open-models/",
-    "published": "2026-12-16T00:36:57Z",
-    "points": 1238,
-    "comments": 409,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50913048",
-    "aiSummary": "呼吁国会保护开源及开放权重AI。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
     ]
   }
 ]
