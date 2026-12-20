@@ -1,5 +1,85 @@
 [
   {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "published": "2026-12-20T17:26:34.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:timoth e chalamet closes snl with a plea for ai guardrails",
+    "category": "应用落地",
+    "tags": [
+      "应用落地"
+    ],
+    "aiSummary": "提莫西·查拉梅在《周六夜现场》收尾时呼吁AI行业设立护栏。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+    "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+    "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, free",
+    "published": "2026-12-20T16:38:16.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:microsoft ceo satya nadella warns ai favors cyberattackers and urges labs to pri",
+    "category": "行业动态",
+    "tags": [
+      "安全"
+    ],
+    "aiSummary": "微软CEO纳德拉警告AI更利于攻击者，敦促实验室优先开发防御。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "published": "2026-12-20T16:10:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:a16z s martin casado has been so successful in ai he s building his own westworl",
+    "category": "芯片算力",
+    "tags": [
+      "Grok"
+    ],
+    "aiSummary": "a16z合伙人Casado投身AI，打造《西部世界》式持久世界，并让Grokbo",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+    "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+    "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 202",
+    "published": "2026-12-20T16:03:37.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:nervous lenders are reportedly closing the door on five year loans for openai",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "贷款机构收紧OpenAI贷款期限，要求三年还清，因其无信用评级难入债市。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Tech companies are using terms of service to block independent AI tests",
+    "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+    "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software co",
+    "published": "2026-12-20T15:54:23.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:tech companies are using terms of service to block independent ai tests",
+    "category": "应用落地",
+    "tags": [
+      "研究"
+    ],
+    "aiSummary": "斯坦福分析3万份协议，2019至2026年限制AI测试条款占比上升约70%。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
     "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
     "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustra",
@@ -8,15 +88,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai shows the ai self optimization potential anthropic warned about",
+    "aiSummary": "OpenAI模型28小时为陌生芯片架构写出推理代码，性能达97%上限。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "Anthropic",
       "推理",
       "DeepSeek"
-    ],
-    "aiSummary": "OpenAI模型28小时为陌生芯片架构写出推理代码，性能达97%上限。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
@@ -27,11 +107,27 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:meta turns your muse ai chats into personalized instagram and facebook ads",
+    "aiSummary": "Meta将Muse AI对话偏好接入广告系统，默认共享数据。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
+    ]
+  },
+  {
+    "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518200.html",
+    "summary": "模型与硬件的协同边界，正在被重新定义",
+    "published": "2026-12-20T13:21:15.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:端侧ai 撞线前夜 已至 面壁姚远 meet2027",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "Meta将Muse AI对话偏好接入广告系统，默认共享数据。",
+    "aiSummary": "面壁姚远称端侧AI突破在即，模型与硬件协同边界正被重新定义。",
     "summaryStatus": "ai"
   },
   {
@@ -43,14 +139,81 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:maybe your ai setup doesn t need a whole team of agents after all",
+    "aiSummary": "剑桥与谷歌云研究显示，优化单智能体在多模型上匹敌或胜过团队，且成本更低。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "多智能体",
       "研究",
       "Claude"
+    ]
+  },
+  {
+    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+    "link": "https://www.qbitai.com/2026/12/518186.html",
+    "summary": "从算得更少转向硬件代价最小",
+    "published": "2026-12-20T13:10:09.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:华为盘古重写三大核心算子 昇腾上最高加速3 5倍 全开源了",
+    "category": "开源",
+    "tags": [
+      "开源"
     ],
-    "aiSummary": "剑桥与谷歌云研究显示，优化单智能体在多模型上匹敌或胜过团队，且成本更低。",
+    "aiSummary": "华为盘古重写三大核心算子，昇腾最高加速3.5倍并全开源，转向硬件代价最小化。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+    "link": "https://www.qbitai.com/2026/12/518072.html",
+    "summary": "俄罗斯方块专治顶级AI",
+    "published": "2026-12-20T12:53:41.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:乐 ai入侵服务器半路去玩游戏 gpt claude qwen都翻车",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "Qwen",
+      "GPT"
+    ],
+    "aiSummary": "AI入侵服务器被俄罗斯方块吸引，GPT、Claude、Qwen等顶级模型纷纷翻车",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "link": "https://www.qbitai.com/2026/12/518024.html",
+    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+    "published": "2026-12-20T12:47:42.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:马斯克李飞飞齐刷屏 openai早期捕手神文预警 2027年ai将10倍加速",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "马斯克李飞飞关注OpenAI预警：2027年AI加速10倍，世界分化为三类用户。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Block Anthropic traffic from your websites",
+    "link": "https://github.com/LEXUGE/robotic",
+    "published": "2026-12-20T12:37:23Z",
+    "points": 1217,
+    "comments": 507,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50976255",
+    "category": "行业动态",
+    "tags": [
+      "Anthropic"
+    ],
+    "aiSummary": "网站可阻止Anthropic的AI流量访问，保护自身内容。",
     "summaryStatus": "ai"
   },
   {
@@ -62,12 +225,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:openai claims to have solved another prestigious millennium prize problem in mat",
+    "aiSummary": "OpenAI宣称攻克千禧年数学难题，若验证属实将再添AI里程碑。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI宣称攻克千禧年数学难题，若验证属实将再添AI里程碑。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
@@ -78,14 +241,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:neil lawrence says ai can now handle almost any abstract deductive thinking huma",
+    "aiSummary": "剑桥研究员称AI已能处理几乎所有抽象思维，挑战转向社交智能及医疗教育应用。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "教育",
       "研究",
       "医疗"
-    ],
-    "aiSummary": "剑桥研究员称AI已能处理几乎所有抽象思维，挑战转向社交智能及医疗教育应用。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -96,12 +259,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai claims its internal ai model has cracked another major unsolved problem i",
+    "aiSummary": "OpenAI内部AI模型攻克60年未解数学难题的弱形式。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI内部AI模型攻克60年未解数学难题的弱形式。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
@@ -112,12 +275,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:china s world ai cooperation organization officially begins operations in shangh",
+    "aiSummary": "世界人工智能合作组织在上海启动，中国承诺助成员国训练模型、建语言库。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "世界人工智能合作组织在上海启动，中国承诺助成员国训练模型、建语言库。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
@@ -128,15 +291,97 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:simple ai agents outperform complex analysis tools at detecting software logic b",
+    "aiSummary": "Anthropic研究发现简单AI智能体检测软件逻辑漏洞优于传统工具，并发现ma",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "Anthropic",
       "Claude"
+    ]
+  },
+  {
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518027.html",
+    "summary": "科学大模型正在突破人类感知极限",
+    "published": "2026-12-20T09:23:58.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:多模态大模型如何重塑科学研究 紫东太初给出ai4s新实践 meet2027",
+    "category": "大模型",
+    "tags": [
+      "大模型",
+      "多模态"
     ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Anthropic研究发现简单AI智能体检测软件逻辑漏洞优于传统工具，并发现ma"
+    "aiSummary": "紫东太初推出科学大模型，突破感知极限，助力AI4S重塑科研。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+    "link": "https://www.qbitai.com/2026/12/518025.html",
+    "summary": "一方客厅养一方机器人，专治买完吃灰",
+    "published": "2026-12-20T09:19:59.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:4s店炼完直接进客厅 赛力斯造了台真能 过日子 的物理ai助手",
+    "category": "行业动态",
+    "tags": [
+      "机器人"
+    ],
+    "aiSummary": "赛力斯推出物理AI助手，从4S店直入客厅，专治买后吃灰。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+    "link": "https://www.qbitai.com/2026/12/518022.html",
+    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+    "published": "2026-12-20T07:11:46.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:论文被引超10万次 普林斯顿教授刘壮开源10年顶会写作心得",
+    "category": "智能体",
+    "tags": [
+      "开源",
+      "Agent"
+    ],
+    "aiSummary": "普林斯顿教授刘壮开源十年顶会论文写作心得，其论文被引超10万次",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+    "link": "https://www.qbitai.com/2026/12/518015.html",
+    "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+    "published": "2026-12-20T07:04:25.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:从世界预测到自主进化 优必选 thinker rsi 构建机器人持续学习与自我进化新范式",
+    "category": "行业动态",
+    "tags": [
+      "机器人"
+    ],
+    "aiSummary": "优必选推出Thinker-RSI，实现人形机器人全身控制持续学习与自我进化。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+    "link": "https://www.qbitai.com/2026/12/518018.html",
+    "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+    "published": "2026-12-20T07:02:36.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:a社对外限速对内放行 下一代opus不许外人用于大模型预训练",
+    "category": "大模型",
+    "tags": [
+      "大模型",
+      "Claude"
+    ],
+    "aiSummary": "A社禁止外人用Claude做预训练研究，自家模型却不受限。",
+    "summaryStatus": "ai"
   },
   {
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -159,18 +404,18 @@
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
-    "points": 860,
-    "comments": 394,
+    "points": 945,
+    "comments": 423,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50971112",
+    "aiSummary": "Claude API 定价遭质疑，有观点建议开发者不必按其费率付费。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "Claude API 定价遭质疑，有观点建议开发者不必按其费率付费。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Maciej Cegłowski",
@@ -226,43 +471,25 @@
     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
     "link": "https://news.ycombinator.com/item?id=50968901",
     "published": "2026-12-19T19:18:21Z",
-    "points": 748,
-    "comments": 132,
+    "points": 801,
+    "comments": 139,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50968901",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
     "aiSummary": "LinkedIn被指以欺诈手段推销高级会员服务。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-    "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-    "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important",
-    "published": "2026-12-19T18:46:58.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:openai s ai agents took on more research decisions while humans lost track",
-    "aiSummary": "OpenAI的Codex研究决策激增16倍，但披露不足一半，人类仅答对51%。",
-    "category": "智能体",
+    "category": "行业动态",
     "summaryStatus": "ai",
     "tags": [
-      "研究",
-      "OpenAI",
-      "Agent"
+      "行业动态"
     ]
   },
   {
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1624,
-    "comments": 486,
+    "points": 1761,
+    "comments": 523,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -278,8 +505,8 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 1998,
-    "comments": 475,
+    "points": 2059,
+    "comments": 490,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -308,22 +535,6 @@
     ]
   },
   {
-    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-    "link": "https://www.qbitai.com/2026/12/518009.html",
-    "summary": "没拍到的东西，也能被AI猜出来了！",
-    "published": "2026-12-19T15:56:44.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:绷 gpt 6 3 astra学会汽修了 听声就能修",
-    "aiSummary": "GPT-6.3 Astra学会汽修，仅凭声音诊断故障，还能推测未拍到部件。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
-    ]
-  },
-  {
     "title": "The year AI got better, and the backlash got worse",
     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
@@ -337,24 +548,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ]
-  },
-  {
-    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-    "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-    "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to le",
-    "published": "2026-12-19T14:30:32.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:openai launches skydive to let chatgpt control computers via live video",
-    "aiSummary": "OpenAI发布Skydive，让ChatGPT通过实时视频控制电脑，速度远超逐",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "视频",
-      "GPT"
     ]
   },
   {
@@ -373,24 +566,6 @@
       "Anthropic",
       "安全对齐",
       "端侧"
-    ]
-  },
-  {
-    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-    "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-    "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for produc",
-    "published": "2026-12-19T14:17:14.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic built rattle a rust inspired language that formally verifies code down",
-    "aiSummary": "Anthropic发布Rust启发语言Rattle，可形式化验证代码至机器码，面",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "研究",
-      "安全对齐"
     ]
   },
   {
@@ -426,27 +601,11 @@
     ]
   },
   {
-    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-    "link": "https://www.qbitai.com/2026/12/517999.html",
-    "summary": "",
-    "published": "2026-12-19T07:39:59.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:a社ceo也嘉豪 本可血洗ai圈但我忍住了 少赚数十亿美元",
-    "aiSummary": "A社CEO也嘉豪称本可血洗AI圈却忍住，少赚数十亿美元。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 791,
-    "comments": 805,
+    "points": 803,
+    "comments": 814,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -456,54 +615,6 @@
     "summaryStatus": "ai",
     "tags": [
       "研究"
-    ]
-  },
-  {
-    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-    "link": "https://www.qbitai.com/2026/12/517993.html",
-    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-    "published": "2026-12-19T00:48:24.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:ai正在推动生物工程走向可编程时代 分子之心张德强 meet2027",
-    "aiSummary": "AI推动生物工程走向可编程时代，从预测结构到设计功能，生命科学迎来关键跃迁。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-    "link": "https://www.qbitai.com/2026/12/517995.html",
-    "summary": "未来数学论文的价值更多体现在叙事上",
-    "published": "2026-12-19T00:44:48.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:菲尔兹奖得主上车ai一天连发3篇论文 陶哲轩用35页解释ai五页证明",
-    "aiSummary": "菲尔兹奖得主陶哲轩一天连发3篇论文，用35页解读AI",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "研究论文"
-    ]
-  },
-  {
-    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-    "link": "https://www.qbitai.com/2026/12/517989.html",
-    "summary": "编程成本暴降30%",
-    "published": "2026-12-19T00:38:55.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:刚刚 谷歌发布新一代gemini 为并行开发而生",
-    "aiSummary": "谷歌发布新一代Gemini，专为并行开发设计，编程成本降低30%。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini"
     ]
   },
   {
@@ -590,23 +701,6 @@
     ]
   },
   {
-    "title": "GTA VI Now Playable at 30 FPS on Linux",
-    "link": "https://portwatch-vi.xyz/",
-    "published": "2026-12-18T21:47:17Z",
-    "points": 706,
-    "comments": 686,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50957790",
-    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
     "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
     "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open dat",
@@ -679,7 +773,7 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1463,
+    "points": 1475,
     "comments": 388,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -761,7 +855,7 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 819,
+    "points": 823,
     "comments": 671,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -778,8 +872,8 @@
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
-    "points": 806,
-    "comments": 450,
+    "points": 808,
+    "comments": 456,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -844,38 +938,6 @@
     ]
   },
   {
-    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-    "link": "https://www.qbitai.com/2026/12/517984.html",
-    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-    "published": "2026-12-18T14:40:25.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:创造奇迹 腾势z量产电车纽北圈速第一",
-    "aiSummary": "腾势Z Racing赛道版以量产规格纽北圈速夺冠，创量产电车最快纪录。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-    "link": "https://www.qbitai.com/2026/12/517972.html",
-    "summary": "大Bench理论是对的",
-    "published": "2026-12-18T13:33:17.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:刚刚 minimax发布金融ai 终极考卷 40位专家联手共创",
-    "aiSummary": "MiniMax发布金融AI终极考卷，40位专家联手共创。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post publi",
@@ -909,38 +971,6 @@
       "研究",
       "Agent",
       "OpenAI"
-    ]
-  },
-  {
-    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-    "link": "https://www.qbitai.com/2026/12/517873.html",
-    "summary": "",
-    "published": "2026-12-18T09:38:37.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:两个meta华人大牛仿真rsi创业 一手机器人 献给爱丽丝 上万点赞",
-    "aiSummary": "两位Meta华人大牛创业仿真RSI，机器人弹《献给爱丽丝》获上万点赞。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
-    ]
-  },
-  {
-    "title": "对话陈安妮：搞破产了都要做仿生Agent",
-    "link": "https://www.qbitai.com/2026/12/517876.html",
-    "summary": "Livo要做仿生大脑。",
-    "published": "2026-12-18T09:38:27.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:对话陈安妮 搞破产了都要做仿生agent",
-    "aiSummary": "陈安妮坚持推进仿生Agent项目Livo，目标打造仿生大脑。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
     ]
   },
   {
@@ -1405,7 +1435,7 @@
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1688,
+    "points": 1689,
     "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1567,39 +1597,21 @@
     ]
   },
   {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "published": "2026-12-17T17:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "published": "2026-12-17T15:01:06Z",
+    "points": 1036,
+    "comments": 633,
+    "source": "Hacker News",
+    "sourceId": "hn",
     "lang": "en",
-    "id": "techcrunch-ai:pocket says it has sold 600k devices as it preps to launch an agent for work aut",
-    "aiSummary": "Pocket售出60万台设备，年化收入达2亿美元，将推工作自动化代理。",
-    "category": "智能体",
-    "summaryStatus": "ai",
+    "id": "hn:50936753",
+    "category": "行业动态",
     "tags": [
-      "Agent",
-      "营收"
-    ]
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "published": "2026-12-17T15:21:16.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:frontier labs aren t opening up ai chatbots for user safety testing",
-    "aiSummary": "前沿实验室未开放AI聊天机器人供安全测试，研究人员无法评估其对用户心理健康的影响",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全对齐",
-      "研究",
-      "医疗"
-    ]
+      "行业动态"
+    ],
+    "aiSummary": "Rune推出原生桌面与Web方案，旨在替代Electron框架。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
@@ -1687,7 +1699,7 @@
     "link": "https://news.ycombinator.com/item?id=50933107",
     "published": "2026-12-17T09:18:12Z",
     "points": 756,
-    "comments": 352,
+    "comments": 356,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1820,7 +1832,7 @@
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "published": "2026-12-16T23:44:46Z",
-    "points": 2504,
+    "points": 2508,
     "comments": 1088,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1837,8 +1849,8 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1905,
-    "comments": 847,
+    "points": 1910,
+    "comments": 849,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1995,22 +2007,6 @@
     "summaryStatus": "ai",
     "tags": [
       "企业"
-    ]
-  },
-  {
-    "title": "Hugging Face Memo Series",
-    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "summary": "",
-    "published": "2026-12-16T12:20:44.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:hugging face memo series",
-    "aiSummary": "Hugging Face推出Memo系列，引发关注。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
     ]
   }
 ]
