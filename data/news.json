@@ -1,5 +1,22 @@
 [
   {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
+    "published": "2026-12-19T23:56:01.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:how datasette io and the datasette advent calendar are built on top of datasette",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Datasette官网及降临日历基于Datasette构建，展示视频转录页面实现",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Quoting Maciej Cegłowski",
     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
     "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
@@ -8,12 +25,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:quoting maciej ceg owski",
+    "aiSummary": "使用过AI编程助手的人普遍认为它是变革性技术，与仅文本交互者形成鲜明对比。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "编程"
-    ],
-    "aiSummary": "使用过AI编程助手的人普遍认为它是变革性技术，与仅文本交互者形成鲜明对比。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -24,12 +41,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:faa whistleblower says ai rollout is leaving air traffic controllers confused an",
+    "aiSummary": "FAA内部人士称AI系统SMART仓促上线令空中交通管制员困惑沮丧。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "FAA内部人士称AI系统SMART仓促上线令空中交通管制员困惑沮丧。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -40,14 +57,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:is anthropic restricting ai research for safety or to kneecap its competitors",
+    "aiSummary": "Anthropic限制AI研究遭质疑，称做法不受欢迎。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "研究",
       "安全对齐"
-    ],
-    "aiSummary": "Anthropic限制AI研究遭质疑，称做法不受欢迎。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
@@ -68,28 +85,28 @@
     ]
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 875,
-    "comments": 298,
+    "points": 1248,
+    "comments": 407,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50968353",
+    "aiSummary": "Opus 5.5拒绝处理任何生物学相关代码，引发开发者热议。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Opus 5.5拒绝处理任何生物学相关代码，引发开发者热议。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 1517,
-    "comments": 384,
+    "points": 1773,
+    "comments": 425,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -379,8 +396,8 @@
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 744,
-    "comments": 759,
+    "points": 769,
+    "comments": 785,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -527,8 +544,8 @@
     "title": "GTA VI Now Playable at 30 FPS on Linux",
     "link": "https://portwatch-vi.xyz/",
     "published": "2026-12-18T21:47:17Z",
-    "points": 683,
-    "comments": 661,
+    "points": 692,
+    "comments": 672,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -613,8 +630,8 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1434,
-    "comments": 377,
+    "points": 1442,
+    "comments": 382,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -695,8 +712,8 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 806,
-    "comments": 658,
+    "points": 814,
+    "comments": 665,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -712,8 +729,8 @@
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
-    "points": 791,
-    "comments": 440,
+    "points": 799,
+    "comments": 448,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -950,8 +967,8 @@
     "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
     "link": "https://github.com/jonathanmuller/NoModem",
     "published": "2026-12-18T05:40:48Z",
-    "points": 712,
-    "comments": 187,
+    "points": 717,
+    "comments": 189,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1339,7 +1356,7 @@
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1678,
+    "points": 1683,
     "comments": 392,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1572,7 +1589,7 @@
     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
     "link": "https://news.ycombinator.com/item?id=50936177",
     "published": "2026-12-17T14:24:41Z",
-    "points": 770,
+    "points": 774,
     "comments": 322,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1653,7 +1670,7 @@
     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
     "link": "https://news.ycombinator.com/item?id=50933107",
     "published": "2026-12-17T09:18:12Z",
-    "points": 752,
+    "points": 755,
     "comments": 351,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1787,7 +1804,7 @@
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "published": "2026-12-16T23:44:46Z",
-    "points": 2500,
+    "points": 2501,
     "comments": 1088,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1804,8 +1821,8 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1899,
-    "comments": 847,
+    "points": 1903,
+    "comments": 846,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1902,7 +1919,7 @@
     "title": "Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "published": "2026-12-16T16:03:28Z",
-    "points": 742,
+    "points": 743,
     "comments": 343,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1994,23 +2011,6 @@
     "summaryStatus": "ai",
     "tags": [
       "GPT"
-    ]
-  },
-  {
-    "title": "datasette 1.0a49",
-    "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-    "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer",
-    "published": "2026-12-16T05:30:37.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:datasette 1 0a49",
-    "aiSummary": "datasette 1.0a49发布，新增列提取功能，可将列移至另一表并外键关联",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集",
-      "视频"
     ]
   }
 ]
