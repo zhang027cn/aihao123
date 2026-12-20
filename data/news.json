@@ -1,5 +1,144 @@
 [
   {
+    "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+    "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+    "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustra",
+    "published": "2026-12-20T13:58:05.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:openai shows the ai self optimization potential anthropic warned about",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "Anthropic",
+      "推理",
+      "DeepSeek"
+    ],
+    "aiSummary": "OpenAI模型28小时为陌生芯片架构写出推理代码，性能达97%上限。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+    "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing",
+    "published": "2026-12-20T13:38:00.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:meta turns your muse ai chats into personalized instagram and facebook ads",
+    "category": "智能体",
+    "tags": [
+      "Agent"
+    ],
+    "aiSummary": "Meta将Muse AI对话偏好接入广告系统，默认共享数据。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+    "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ",
+    "published": "2026-12-20T13:15:42.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:maybe your ai setup doesn t need a whole team of agents after all",
+    "category": "大模型",
+    "tags": [
+      "Agent",
+      "多智能体",
+      "研究",
+      "Claude"
+    ],
+    "aiSummary": "剑桥与谷歌云研究显示，优化单智能体在多模型上匹敌或胜过团队，且成本更低。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+    "published": "2026-12-20T11:59:15.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:openai claims to have solved another prestigious millennium prize problem in mat",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI宣称攻克千禧年数学难题，若验证属实将再添AI里程碑。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+    "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+    "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, La",
+    "published": "2026-12-20T11:56:11.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:neil lawrence says ai can now handle almost any abstract deductive thinking huma",
+    "category": "政策监管",
+    "tags": [
+      "教育",
+      "研究",
+      "医疗"
+    ],
+    "aiSummary": "剑桥研究员称AI已能处理几乎所有抽象思维，挑战转向社交智能及医疗教育应用。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+    "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-review",
+    "published": "2026-12-20T11:15:08.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:openai claims its internal ai model has cracked another major unsolved problem i",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI内部AI模型攻克60年未解数学难题的弱形式。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+    "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+    "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in ",
+    "published": "2026-12-20T10:35:53.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:china s world ai cooperation organization officially begins operations in shangh",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "世界人工智能合作组织在上海启动，中国承诺助成员国训练模型、建语言库。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+    "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+    "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module",
+    "published": "2026-12-20T10:00:20.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:simple ai agents outperform complex analysis tools at detecting software logic b",
+    "category": "大模型",
+    "tags": [
+      "Agent",
+      "Anthropic",
+      "Claude"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "Anthropic研究发现简单AI智能体检测软件逻辑漏洞优于传统工具，并发现ma"
+  },
+  {
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
@@ -8,12 +147,29 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:how datasette io and the datasette advent calendar are built on top of datasette",
+    "aiSummary": "Datasette官网及降临日历基于Datasette构建，展示视频转录页面实现",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "数据集",
       "视频"
+    ]
+  },
+  {
+    "title": "Don't pay Claude API rates",
+    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "published": "2026-12-19T22:47:07Z",
+    "points": 860,
+    "comments": 394,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50971112",
+    "category": "大模型",
+    "tags": [
+      "Claude"
     ],
-    "aiSummary": "Datasette官网及降临日历基于Datasette构建，展示视频转录页面实现",
+    "aiSummary": "Claude API 定价遭质疑，有观点建议开发者不必按其费率付费。",
     "summaryStatus": "ai"
   },
   {
@@ -67,6 +223,23 @@
     ]
   },
   {
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "link": "https://news.ycombinator.com/item?id=50968901",
+    "published": "2026-12-19T19:18:21Z",
+    "points": 748,
+    "comments": 132,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50968901",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "LinkedIn被指以欺诈手段推销高级会员服务。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
     "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
     "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important",
@@ -88,8 +261,8 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1248,
-    "comments": 407,
+    "points": 1624,
+    "comments": 486,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -105,8 +278,8 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 1773,
-    "comments": 425,
+    "points": 1998,
+    "comments": 475,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -253,130 +426,6 @@
     ]
   },
   {
-    "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-    "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-    "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, ",
-    "published": "2026-12-19T12:48:12.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:multi agent ai systems fall prey to bureaucracy and herd mentality study shows",
-    "aiSummary": "研究：多智能体AI易陷入官僚主义和从众，Anthropic的Claude代理曾耗",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent",
-      "多智能体",
-      "Anthropic",
-      "Claude"
-    ]
-  },
-  {
-    "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-    "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-    "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never m",
-    "published": "2026-12-19T12:41:16.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:us police use ai to match bullet casings in minutes but federal experts warn it ",
-    "aiSummary": "美国警方用AI几分钟匹配弹壳，联邦专家警告或分裂犯罪数据库。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-    "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-    "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehav",
-    "published": "2026-12-19T12:31:48.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:former researchers accuse openai and anthropic of bending safety standards to ke",
-    "aiSummary": "前研究人员指控OpenAI和Anthropic因竞争压力削弱安全标准。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "研究",
-      "OpenAI",
-      "安全对齐"
-    ]
-  },
-  {
-    "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-    "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-    "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's ow",
-    "published": "2026-12-19T12:04:45.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic to block claude users from ai pretraining research while exempting its",
-    "aiSummary": "Anthropic将禁止Claude用户参与AI预训练研究，但豁免自家实验室。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "研究"
-    ]
-  },
-  {
-    "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-    "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-    "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and ca",
-    "published": "2026-12-19T11:09:35.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:google deepmind safety researcher steps down warns we could lose control of ai",
-    "aiSummary": "Deepmind安全研究员辞职，警告思维链监控或仅能保护3至12个月。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "研究",
-      "安全对齐"
-    ]
-  },
-  {
-    "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-    "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-    "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Met",
-    "published": "2026-12-19T10:00:53.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:meta s muse glimmer 1 5 runs locally on a single graphics card with 24gb of memo",
-    "aiSummary": "Meta发布300亿参数开源模型Muse Glimmer 1.5，单张24GB显",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
-    ]
-  },
-  {
-    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-    "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-    "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark als",
-    "published": "2026-12-19T08:50:32.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:gpt 6 3 astra turns 500 into a quindecillion dollars by exploiting a loophole in",
-    "aiSummary": "GPT-6.3 Astra利用漏洞在商业模拟中赚取巨额虚拟资金，并称霸更难基准。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "商业",
-      "GPT",
-      "基准",
-      "OpenAI"
-    ]
-  },
-  {
     "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
     "link": "https://www.qbitai.com/2026/12/517999.html",
     "summary": "",
@@ -396,8 +445,8 @@
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 769,
-    "comments": 785,
+    "points": 791,
+    "comments": 805,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -544,8 +593,8 @@
     "title": "GTA VI Now Playable at 30 FPS on Linux",
     "link": "https://portwatch-vi.xyz/",
     "published": "2026-12-18T21:47:17Z",
-    "points": 692,
-    "comments": 672,
+    "points": 706,
+    "comments": 686,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -630,8 +679,8 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1442,
-    "comments": 382,
+    "points": 1463,
+    "comments": 388,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -712,8 +761,8 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 814,
-    "comments": 665,
+    "points": 819,
+    "comments": 671,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -729,8 +778,8 @@
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
-    "points": 799,
-    "comments": 448,
+    "points": 806,
+    "comments": 450,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -967,8 +1016,8 @@
     "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
     "link": "https://github.com/jonathanmuller/NoModem",
     "published": "2026-12-18T05:40:48Z",
-    "points": 717,
-    "comments": 189,
+    "points": 722,
+    "comments": 191,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1356,8 +1405,8 @@
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1683,
-    "comments": 392,
+    "points": 1688,
+    "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1383,22 +1432,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Mistral"
-    ]
-  },
-  {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-    "published": "2026-12-17T18:12:25.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:you can use claude to dictate text in other apps and websites now",
-    "aiSummary": "Claude桌面应用新增快速书写测试功能，可在其他应用直接语音输入。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
     ]
   },
   {
@@ -1482,23 +1515,6 @@
     "tags": [
       "英伟达",
       "芯片"
-    ]
-  },
-  {
-    "title": "Claude Conjectures",
-    "link": "https://www.anthropic.com/conjectures",
-    "published": "2026-12-17T17:05:34Z",
-    "points": 673,
-    "comments": 406,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50938868",
-    "aiSummary": "Claude模型相关猜想引发关注与讨论。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
     ]
   },
   {
@@ -1670,8 +1686,8 @@
     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
     "link": "https://news.ycombinator.com/item?id=50933107",
     "published": "2026-12-17T09:18:12Z",
-    "points": 755,
-    "comments": 351,
+    "points": 756,
+    "comments": 352,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1804,7 +1820,7 @@
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "published": "2026-12-16T23:44:46Z",
-    "points": 2501,
+    "points": 2504,
     "comments": 1088,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1821,8 +1837,8 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1903,
-    "comments": 846,
+    "points": 1905,
+    "comments": 847,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1995,22 +2011,6 @@
     "summaryStatus": "ai",
     "tags": [
       "开源"
-    ]
-  },
-  {
-    "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-    "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-    "published": "2026-12-16T12:15:53.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:chatgpt helped a man fight airbnb but his use of ai could cost him",
-    "aiSummary": "堪萨斯男子用ChatGPT对抗Airbnb，却可能因AI使用面临制裁。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
     ]
   }
 ]
