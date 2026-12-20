@@ -1,5 +1,54 @@
 [
   {
+    "title": "The Web Component (Datasette Advent Day 20)",
+    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
+    "published": "2026-12-20T22:50:17.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:the web component datasette advent day 20",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "published": "2026-12-20T21:48:42.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:dune director says there s no ai in the film",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "《沙丘》导演称片中无AI，强调AI不应取代人类创造力。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "summary": "The House could take up the bill on Monday.",
+    "published": "2026-12-20T21:05:06.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:us senate passes new chip export controls",
+    "category": "芯片算力",
+    "tags": [
+      "芯片"
+    ],
+    "aiSummary": "美国参议院通过新芯片出口管制，众议院或周一审议。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
@@ -8,12 +57,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:timoth e chalamet closes snl with a plea for ai guardrails",
+    "aiSummary": "提莫西·查拉梅在《周六夜现场》收尾时呼吁AI行业设立护栏。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ],
-    "aiSummary": "提莫西·查拉梅在《周六夜现场》收尾时呼吁AI行业设立护栏。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
@@ -24,12 +73,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:microsoft ceo satya nadella warns ai favors cyberattackers and urges labs to pri",
+    "aiSummary": "微软CEO纳德拉警告AI更利于攻击者，敦促实验室优先开发防御。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "安全"
-    ],
-    "aiSummary": "微软CEO纳德拉警告AI更利于攻击者，敦促实验室优先开发防御。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -40,12 +89,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:a16z s martin casado has been so successful in ai he s building his own westworl",
+    "aiSummary": "a16z合伙人Casado投身AI，打造《西部世界》式持久世界，并让Grokbo",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "Grok"
-    ],
-    "aiSummary": "a16z合伙人Casado投身AI，打造《西部世界》式持久世界，并让Grokbo",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
@@ -56,12 +105,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:nervous lenders are reportedly closing the door on five year loans for openai",
+    "aiSummary": "贷款机构收紧OpenAI贷款期限，要求三年还清，因其无信用评级难入债市。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "贷款机构收紧OpenAI贷款期限，要求三年还清，因其无信用评级难入债市。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Tech companies are using terms of service to block independent AI tests",
@@ -72,12 +121,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:tech companies are using terms of service to block independent ai tests",
+    "aiSummary": "斯坦福分析3万份协议，2019至2026年限制AI测试条款占比上升约70%。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "研究"
-    ],
-    "aiSummary": "斯坦福分析3万份协议，2019至2026年限制AI测试条款占比上升约70%。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -123,12 +172,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:端侧ai 撞线前夜 已至 面壁姚远 meet2027",
+    "aiSummary": "面壁姚远称端侧AI突破在即，模型与硬件协同边界正被重新定义。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "面壁姚远称端侧AI突破在即，模型与硬件协同边界正被重新定义。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Maybe your AI setup doesn't need a whole team of agents after all",
@@ -158,12 +207,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:华为盘古重写三大核心算子 昇腾上最高加速3 5倍 全开源了",
+    "aiSummary": "华为盘古重写三大核心算子，昇腾最高加速3.5倍并全开源，转向硬件代价最小化。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "华为盘古重写三大核心算子，昇腾最高加速3.5倍并全开源，转向硬件代价最小化。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
@@ -174,14 +223,14 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:乐 ai入侵服务器半路去玩游戏 gpt claude qwen都翻车",
+    "aiSummary": "AI入侵服务器被俄罗斯方块吸引，GPT、Claude、Qwen等顶级模型纷纷翻车",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Qwen",
       "GPT"
-    ],
-    "aiSummary": "AI入侵服务器被俄罗斯方块吸引，GPT、Claude、Qwen等顶级模型纷纷翻车",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
@@ -192,29 +241,29 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:马斯克李飞飞齐刷屏 openai早期捕手神文预警 2027年ai将10倍加速",
+    "aiSummary": "马斯克李飞飞关注OpenAI预警：2027年AI加速10倍，世界分化为三类用户。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "马斯克李飞飞关注OpenAI预警：2027年AI加速10倍，世界分化为三类用户。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
     "published": "2026-12-20T12:37:23Z",
-    "points": 1217,
-    "comments": 507,
+    "points": 1341,
+    "comments": 571,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50976255",
+    "aiSummary": "网站可阻止Anthropic的AI流量访问，保护自身内容。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ],
-    "aiSummary": "网站可阻止Anthropic的AI流量访问，保护自身内容。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -309,13 +358,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:多模态大模型如何重塑科学研究 紫东太初给出ai4s新实践 meet2027",
+    "aiSummary": "紫东太初推出科学大模型，突破感知极限，助力AI4S重塑科研。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型",
       "多模态"
-    ],
-    "aiSummary": "紫东太初推出科学大模型，突破感知极限，助力AI4S重塑科研。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
@@ -326,12 +375,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:4s店炼完直接进客厅 赛力斯造了台真能 过日子 的物理ai助手",
+    "aiSummary": "赛力斯推出物理AI助手，从4S店直入客厅，专治买后吃灰。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
-    ],
-    "aiSummary": "赛力斯推出物理AI助手，从4S店直入客厅，专治买后吃灰。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
@@ -342,13 +391,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:论文被引超10万次 普林斯顿教授刘壮开源10年顶会写作心得",
+    "aiSummary": "普林斯顿教授刘壮开源十年顶会论文写作心得，其论文被引超10万次",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "开源",
       "Agent"
-    ],
-    "aiSummary": "普林斯顿教授刘壮开源十年顶会论文写作心得，其论文被引超10万次",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
@@ -359,12 +408,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:从世界预测到自主进化 优必选 thinker rsi 构建机器人持续学习与自我进化新范式",
+    "aiSummary": "优必选推出Thinker-RSI，实现人形机器人全身控制持续学习与自我进化。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
-    ],
-    "aiSummary": "优必选推出Thinker-RSI，实现人形机器人全身控制持续学习与自我进化。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
@@ -375,13 +424,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:a社对外限速对内放行 下一代opus不许外人用于大模型预训练",
+    "aiSummary": "A社禁止外人用Claude做预训练研究，自家模型却不受限。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型",
       "Claude"
-    ],
-    "aiSummary": "A社禁止外人用Claude做预训练研究，自家模型却不受限。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -404,8 +453,8 @@
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
-    "points": 945,
-    "comments": 423,
+    "points": 952,
+    "comments": 429,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -471,7 +520,7 @@
     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
     "link": "https://news.ycombinator.com/item?id=50968901",
     "published": "2026-12-19T19:18:21Z",
-    "points": 801,
+    "points": 812,
     "comments": 139,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -488,8 +537,8 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1761,
-    "comments": 523,
+    "points": 1809,
+    "comments": 541,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -505,8 +554,8 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 2059,
-    "comments": 490,
+    "points": 2074,
+    "comments": 501,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -604,8 +653,8 @@
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 803,
-    "comments": 814,
+    "points": 809,
+    "comments": 818,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -701,6 +750,23 @@
     ]
   },
   {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "link": "https://portwatch-vi.xyz/",
+    "published": "2026-12-18T21:47:17Z",
+    "points": 721,
+    "comments": 696,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50957790",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
     "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
     "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open dat",
@@ -773,8 +839,8 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1475,
-    "comments": 388,
+    "points": 1479,
+    "comments": 389,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -855,7 +921,7 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 823,
+    "points": 825,
     "comments": 671,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -872,8 +938,8 @@
     "title": "Anthropic's Rattle Language",
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
-    "points": 808,
-    "comments": 456,
+    "points": 810,
+    "comments": 458,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1046,7 +1112,7 @@
     "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
     "link": "https://github.com/jonathanmuller/NoModem",
     "published": "2026-12-18T05:40:48Z",
-    "points": 722,
+    "points": 725,
     "comments": 191,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1435,7 +1501,7 @@
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1689,
+    "points": 1690,
     "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1498,23 +1564,6 @@
     ]
   },
   {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "summary": "Claude can also now live translate a conversation with another person.",
-    "published": "2026-12-17T18:00:08.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:claude will now let you trigger tasks and write emails by voice",
-    "aiSummary": "Claude新增语音功能，可语音触发任务、写邮件，并支持实时翻译对话。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude",
-      "语音"
-    ]
-  },
-  {
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "summary": "",
@@ -1528,23 +1577,6 @@
     "summaryStatus": "ai",
     "tags": [
       "大模型"
-    ]
-  },
-  {
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "published": "2026-12-17T17:42:57.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:nvidia s board told to testify publicly about chip smuggling next year",
-    "aiSummary": "英伟达董事会被要求明年就芯片走私问题公开作证。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达",
-      "芯片"
     ]
   },
   {
@@ -1597,27 +1629,10 @@
     ]
   },
   {
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "link": "https://opencode.ai/changelog/v2.6.0",
-    "published": "2026-12-17T15:01:06Z",
-    "points": 1036,
-    "comments": 633,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50936753",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "Rune推出原生桌面与Web方案，旨在替代Electron框架。",
-    "summaryStatus": "ai"
-  },
-  {
     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
     "link": "https://news.ycombinator.com/item?id=50936177",
     "published": "2026-12-17T14:24:41Z",
-    "points": 774,
+    "points": 775,
     "comments": 322,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1698,8 +1713,8 @@
     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
     "link": "https://news.ycombinator.com/item?id=50933107",
     "published": "2026-12-17T09:18:12Z",
-    "points": 756,
-    "comments": 356,
+    "points": 757,
+    "comments": 357,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1849,7 +1864,7 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1910,
+    "points": 1911,
     "comments": 849,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1948,7 +1963,7 @@
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "published": "2026-12-16T16:03:28Z",
     "points": 743,
-    "comments": 343,
+    "comments": 344,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1991,22 +2006,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
-    "published": "2026-12-16T13:30:00.000Z",
-    "source": "MIT Tech Review",
-    "sourceId": "techreview",
-    "lang": "en",
-    "id": "techreview:modernizing enterprise infrastructure for ai",
-    "aiSummary": "企业IT战略从云优先转向混合，重新评估关键工作负载。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "企业"
     ]
   }
 ]
