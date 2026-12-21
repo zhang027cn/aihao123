@@ -1,5 +1,38 @@
 [
   {
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+    "published": "2026-12-21T02:03:04.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:openai says an experimental ai model unexpectedly trained a daughter and wrote p",
+    "category": "开源",
+    "tags": [
+      "OpenAI",
+      "安全"
+    ],
+    "aiSummary": "OpenAI实验模型EIM1因配置错误，意外训练出“女儿”并写诗，引发安全担忧。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "published": "2026-12-21T01:00:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:in india astrology apps have overtaken dating apps with a boost from ai",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "印度占星App下载量翻倍超约会App，AI助推增长。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "The Web Component (Datasette Advent Day 20)",
     "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
     "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
@@ -8,13 +41,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:the web component datasette advent day 20",
+    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "数据集",
       "视频"
-    ],
-    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -25,12 +58,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:dune director says there s no ai in the film",
+    "aiSummary": "《沙丘》导演称片中无AI，强调AI不应取代人类创造力。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "《沙丘》导演称片中无AI，强调AI不应取代人类创造力。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "US Senate passes new chip export controls",
@@ -41,12 +74,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:us senate passes new chip export controls",
+    "aiSummary": "美国参议院通过新芯片出口管制，众议院或周一审议。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ],
-    "aiSummary": "美国参议院通过新芯片出口管制，众议院或周一审议。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -252,8 +285,8 @@
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
     "published": "2026-12-20T12:37:23Z",
-    "points": 1341,
-    "comments": 571,
+    "points": 1488,
+    "comments": 613,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -314,6 +347,23 @@
     "tags": [
       "OpenAI"
     ]
+  },
+  {
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "published": "2026-12-20T11:13:15Z",
+    "points": 710,
+    "comments": 355,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50975635",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Cloudflare封禁试图规避浏览器指纹识别的用户。",
+    "summaryStatus": "ai"
   },
   {
     "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
@@ -453,8 +503,8 @@
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
-    "points": 952,
-    "comments": 429,
+    "points": 968,
+    "comments": 437,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -520,8 +570,8 @@
     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
     "link": "https://news.ycombinator.com/item?id=50968901",
     "published": "2026-12-19T19:18:21Z",
-    "points": 812,
-    "comments": 139,
+    "points": 828,
+    "comments": 143,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -537,8 +587,8 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1809,
-    "comments": 541,
+    "points": 1842,
+    "comments": 547,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -554,8 +604,8 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 2074,
-    "comments": 501,
+    "points": 2093,
+    "comments": 508,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -653,8 +703,8 @@
     "title": "Expanding our safeguards on AI research",
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
-    "points": 809,
-    "comments": 818,
+    "points": 812,
+    "comments": 823,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -753,18 +803,18 @@
     "title": "GTA VI Now Playable at 30 FPS on Linux",
     "link": "https://portwatch-vi.xyz/",
     "published": "2026-12-18T21:47:17Z",
-    "points": 721,
-    "comments": 696,
+    "points": 723,
+    "comments": 700,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50957790",
+    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "《GTA VI》现可在Linux上以30帧率运行，跨平台兼容性",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -839,8 +889,8 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1479,
-    "comments": 389,
+    "points": 1485,
+    "comments": 394,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -921,7 +971,7 @@
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "published": "2026-12-18T16:33:12Z",
-    "points": 825,
+    "points": 826,
     "comments": 671,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -939,7 +989,7 @@
     "link": "https://github.com/anthropics/rattle",
     "published": "2026-12-18T16:15:01Z",
     "points": 810,
-    "comments": 458,
+    "comments": 464,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1106,23 +1156,6 @@
       "OpenAI",
       "LLM",
       "GPT"
-    ]
-  },
-  {
-    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "link": "https://github.com/jonathanmuller/NoModem",
-    "published": "2026-12-18T05:40:48Z",
-    "points": 725,
-    "comments": 191,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50947421",
-    "aiSummary": "5美元ESP32-S3实现LTE，无需调制解调器芯片和SIM卡，降低物联网联网成",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "芯片"
     ]
   },
   {
@@ -1481,28 +1514,11 @@
     ]
   },
   {
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
-    "published": "2026-12-17T18:53:08.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:people are going viral turning gpt 6 3 astra into a surveillance machine",
-    "aiSummary": "GPT-6.3 Astra被用于窥探隐私，能猜密码、读唇语、还原碎纸，引发担忧。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT",
-      "OpenAI"
-    ]
-  },
-  {
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "published": "2026-12-17T18:33:57Z",
-    "points": 1690,
-    "comments": 396,
+    "points": 1691,
+    "comments": 397,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1544,23 +1560,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "summary": "The same model powering Muse's voice interactions is now available to developers.",
-    "published": "2026-12-17T18:00:31.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:meta s muse wants to be the voice of your app",
-    "aiSummary": "Meta 将 Muse 语音交互模型向开发者开放，可打造应用语音助手。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "语音",
-      "开发者"
     ]
   },
   {
@@ -1632,7 +1631,7 @@
     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
     "link": "https://news.ycombinator.com/item?id=50936177",
     "published": "2026-12-17T14:24:41Z",
-    "points": 775,
+    "points": 776,
     "comments": 322,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1724,22 +1723,6 @@
     "summaryStatus": "ai",
     "tags": [
       "GPU"
-    ]
-  },
-  {
-    "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-    "link": "https://sspai.com/post/120090",
-    "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
-    "published": "2026-12-17T06:16:18.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:淘宝开店两年多 我开始用 ai 打理自己的生意",
-    "aiSummary": "淘宝店主夫妻兼职开店第三年，开始用AI打理生意，从容应对经营困难。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -1847,8 +1830,8 @@
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "published": "2026-12-16T23:44:46Z",
-    "points": 2508,
-    "comments": 1088,
+    "points": 2509,
+    "comments": 1089,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1864,7 +1847,7 @@
     "title": "I don't want your Claude output",
     "link": "https://news.ycombinator.com/item?id=50927814",
     "published": "2026-12-16T23:28:40Z",
-    "points": 1911,
+    "points": 1912,
     "comments": 849,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -2007,5 +1990,21 @@
     "tags": [
       "行业动态"
     ]
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+    "published": "2026-12-16T13:30:00.000Z",
+    "source": "MIT Tech Review",
+    "sourceId": "techreview",
+    "lang": "en",
+    "id": "techreview:modernizing enterprise infrastructure for ai",
+    "category": "应用落地",
+    "tags": [
+      "企业"
+    ],
+    "aiSummary": "企业IT战略从云优先转向混合，重新评估关键工作负载。",
+    "summaryStatus": "ai"
   }
 ]
