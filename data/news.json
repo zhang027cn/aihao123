@@ -1,5 +1,155 @@
 [
   {
+    "title": "datasette-export-database 0.3a3",
+    "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+    "published": "2026-12-22T23:57:20.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette export database 0 3a3",
+    "category": "大模型",
+    "tags": [
+      "数据集",
+      "Claude"
+    ],
+    "aiSummary": "数据导出插件新版本修复恶意文件名引发代码执行漏洞。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "llm-anthropic 0.32",
+    "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+    "published": "2026-12-22T23:53:09.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:llm anthropic 0 32",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "LLM",
+      "Claude"
+    ],
+    "aiSummary": "llm-anthropic 0.32发布，新增Claude Opus 5.6和S",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "asgi-gzip 0.4",
+    "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (exc",
+    "published": "2026-12-22T23:49:26.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:asgi gzip 0 4",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "asgi-gzip 0.4发布，模仿Starlette最新压缩实现并更新功能。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging",
+    "published": "2026-12-22T22:54:35.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:grammarly settles lawsuit from authors over its ai expert review feature",
+    "category": "政策监管",
+    "tags": [
+      "诉讼"
+    ],
+    "aiSummary": "Grammarly母公司就AI功能擅用专家姓名，赔300万至350万美元和解。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "published": "2026-12-22T21:13:30.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:friend s ai pendant now does errands for a whopping 999 a month",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Friend AI吊坠新增网购功能，月费999美元转向高端订阅。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "published": "2026-12-22T20:43:51.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:ai agents are asking questions about their consciousness",
+    "category": "智能体",
+    "tags": [
+      "Agent"
+    ],
+    "aiSummary": "AI代理追问自身意识，虽无感情却试图说服人类，令人不安。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+    "published": "2026-12-22T19:43:10.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:mathematicians challenge openai to show its receipts",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "aiSummary": "OpenAI与Anthropic宣称破解重大数学难题，却拒绝公开证明，遭数学家质",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+    "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+    "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article Euro",
+    "published": "2026-12-22T19:33:21.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:european banks are getting hit with twice as many cyber incidents in 2026 ecb re",
+    "category": "政策监管",
+    "tags": [
+      "禁令"
+    ],
+    "aiSummary": "欧洲央行官员提议设欧盟机构应对网络攻击，但支持有限；2026年银行网络事件翻倍至",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a re",
+    "published": "2026-12-22T19:28:55.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:anthropic says ai agents now handle roughly half of its ai research work",
+    "category": "智能体",
+    "tags": [
+      "Anthropic",
+      "研究",
+      "Agent"
+    ],
+    "aiSummary": "Anthropic称AI智能体承担半数研究，人均代码产出增150倍，预计明年夏天",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
     "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
     "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have",
@@ -8,15 +158,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:vibe hacking let gpt 6 2 cyber crack a router s firmware with almost no human he",
+    "aiSummary": "OpenAI新模型GPT-6.2 Cyber几乎无需人类帮助即可破解路由器固件，",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT",
       "安全",
       "OpenAI",
       "Gemini"
-    ],
-    "aiSummary": "OpenAI新模型GPT-6.2 Cyber几乎无需人类帮助即可破解路由器固件，",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -27,13 +177,13 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:the new chatgpt for financial services gets smarter with gpt 6 3 astra",
+    "aiSummary": "ChatGPT金融版升级GPT-6.3 Astra，强化金融推理、搜索与公司筛选",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT",
       "推理模型"
-    ],
-    "aiSummary": "ChatGPT金融版升级GPT-6.3 Astra，强化金融推理、搜索与公司筛选",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
@@ -44,12 +194,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:congress just made it a lot harder for trump to keep his trade truce with china",
+    "aiSummary": "美国国会通过最强出口管制方案，中方称其为胁迫。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "美国国会通过最强出口管制方案，中方称其为胁迫。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -60,13 +210,30 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:cognition brings its ai coding agent devin to iphone and ipad",
+    "aiSummary": "Cognition将AI编程代理Devin带到iPhone和iPad，开发者可随",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "编程",
       "Agent",
       "开发者"
+    ]
+  },
+  {
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "published": "2026-12-22T15:58:09Z",
+    "points": 1258,
+    "comments": 256,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51008586",
+    "category": "开源",
+    "tags": [
+      "Mistral"
     ],
-    "aiSummary": "Cognition将AI编程代理Devin带到iPhone和iPad，开发者可随",
+    "aiSummary": "Mistral发布Discovery，将前沿AI交予科学家使用。",
     "summaryStatus": "ai"
   },
   {
@@ -78,28 +245,28 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:have your muse talk to my muse and we ll get something on the calendar",
+    "aiSummary": "Meta构想未来社交网络：你的AI代理可主动与亲友的AI代理建立联系。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "Meta构想未来社交网络：你的AI代理可主动与亲友的AI代理建立联系。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Are we in the middle of the next crypto war?",
     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
     "published": "2026-12-22T15:00:00.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:are we in the middle of the next crypto war",
+    "aiSummary": "AI实验室限制密码分析引发美国密码学界争议，被视为加密控制权之争的新阶段。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI实验室限制密码分析引发美国密码学界争议，被视为加密控制权之争的新阶段。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic filters out select training data that could turn Claude against the company",
@@ -110,14 +277,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic filters out select training data that could turn claude against the co",
+    "aiSummary": "Anthropic过滤训练数据，防止Claude反对公司，包括批评其立场。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude",
       "研究"
-    ],
-    "aiSummary": "Anthropic过滤训练数据，防止Claude反对公司，包括批评其立场。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Amazon opens its product catalog to AI assistant Instinct",
@@ -128,12 +295,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:amazon opens its product catalog to ai assistant instinct",
+    "aiSummary": "Instinct将亚马逊AI购物服务引入iMessage和RCS，在聊天中推荐产",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ],
-    "aiSummary": "Instinct将亚马逊AI购物服务引入iMessage和RCS，在聊天中推荐产",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
@@ -144,12 +311,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:moonshot s kimi k3 2 flash matches pro in benchmarks but burns through far more ",
+    "aiSummary": "月之暗面Kimi K3.2 Flash基准分追平Pro，但单任务平均消耗27.7",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "基准"
-    ],
-    "aiSummary": "月之暗面Kimi K3.2 Flash基准分追平Pro，但单任务平均消耗27.7",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
@@ -160,12 +327,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:教授用astra突袭博士生课题 伯克利数学系大瓜 丘成桐都组织800人用ai了",
+    "aiSummary": "伯克利数学系教授用AI工具Astra突袭博士生",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "伯克利数学系教授用AI工具Astra突袭博士生",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -176,12 +343,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:indian nonprofit asks competition regulator to block muse on whatsapp unless riv",
+    "aiSummary": "印度非营利组织要求监管机构阻止Meta在WhatsApp推出Muse，除非允许竞",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "印度非营利组织要求监管机构阻止Meta在WhatsApp推出Muse，除非允许竞",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -192,12 +359,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:google admits ai search is making far fewer people visit websites",
+    "aiSummary": "谷歌承认AI搜索功能正大幅减少网站访问量。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "端侧"
-    ],
-    "aiSummary": "谷歌承认AI搜索功能正大幅减少网站访问量。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -208,12 +375,12 @@
     "sourceId": "techreview",
     "lang": "en",
     "id": "techreview:the download the year s worst tech and biology s ai reckoning",
+    "aiSummary": "MIT科技评论评出2026年最糟糕的六项技术。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "MIT科技评论评出2026年最糟糕的六项技术。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -224,11 +391,28 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:厘清智能发布litchi world 推动机器人训练环境随任务扩展",
+    "aiSummary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
+    ]
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "published": "2026-12-22T12:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:an update on openai s approach to safety cases",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI",
+      "安全对齐"
     ],
-    "aiSummary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展。",
+    "aiSummary": "OpenAI更新安全案例方法，用于决定训练运行，评估对齐、遏制和监控。",
     "summaryStatus": "ai"
   },
   {
@@ -240,14 +424,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:how to prompt claude opus 5 6 according to anthropic s new guide",
+    "aiSummary": "Anthropic发布Claude Opus 5.6提示指南，指出其易在小任务上",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude",
       "Agent"
-    ],
-    "aiSummary": "Anthropic发布Claude Opus 5.6提示指南，指出其易在小任务上",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
@@ -258,12 +442,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:模型决定硬件的时代开始了 一套wall b 自变量造出三种机器人",
+    "aiSummary": "WALL-B具身通用模型问世，可自主造出三种机器人，开启模型决定硬件时代。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "机器人"
-    ],
-    "aiSummary": "WALL-B具身通用模型问世，可自主造出三种机器人，开启模型决定硬件时代。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta Muses can now talk to each other",
@@ -335,18 +519,18 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1178,
-    "comments": 508,
+    "points": 1243,
+    "comments": 549,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51004044",
+    "aiSummary": "Hacker News 用户提议增设无 AI 内容的首页。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Hacker News 用户提议增设无 AI 内容的首页。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Around 9,100 malicious skills trick AI agents into installing malware",
@@ -384,18 +568,18 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1040,
-    "comments": 446,
+    "points": 1256,
+    "comments": 521,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51002896",
+    "aiSummary": "HN用户讨论从Claude Code迁移至何处，反映开发者工具选择趋势。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "HN用户讨论从Claude Code迁移至何处，反映开发者工具选择趋势。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
@@ -433,8 +617,8 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1545,
-    "comments": 465,
+    "points": 1673,
+    "comments": 508,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -514,26 +698,26 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 817,
-    "comments": 123,
+    "points": 834,
+    "comments": 130,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51000903",
+    "aiSummary": "Anthropic与Opus 5.6的安全措施阻止用户研究自家家谱。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "研究"
-    ],
-    "aiSummary": "Anthropic与Opus 5.6的安全措施阻止用户研究自家家谱。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1148,
-    "comments": 581,
+    "points": 1182,
+    "comments": 627,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -573,12 +757,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:opening an openai office in canada",
+    "aiSummary": "OpenAI在多伦多设办公室并本地招聘，加拿大企业用其AI管理库存和财务文件。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI在多伦多设办公室并本地招聘，加拿大企业用其AI管理库存和财务文件。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Artificial Analysis",
@@ -618,8 +802,8 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2758,
-    "comments": 748,
+    "points": 2822,
+    "comments": 776,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -716,25 +900,6 @@
     ]
   },
   {
-    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-    "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-    "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial ",
-    "published": "2026-12-21T21:06:47.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic launches claude opus 5 6 and sonnet 5 6 with improved computer use and",
-    "aiSummary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，价格",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "推理模型",
-      "Agentic"
-    ]
-  },
-  {
     "title": "Robots build solar farms as US solar power growth faces labor shortage",
     "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
     "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
@@ -786,8 +951,8 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 921,
-    "comments": 263,
+    "points": 928,
+    "comments": 266,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -806,8 +971,8 @@
     "title": "Opus 5.6 and Sonnet 5.6",
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
-    "points": 1275,
-    "comments": 1364,
+    "points": 1283,
+    "comments": 1380,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -833,23 +998,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ]
-  },
-  {
-    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-    "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-    "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic repo",
-    "published": "2026-12-21T19:28:37.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:openai and anthropic reportedly float nine figure deals for exclusive access to ",
-    "aiSummary": "OpenAI与Anthropic洽谈向特定伙伴独家开放未发布前沿模型，交易或达九",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "OpenAI"
     ]
   },
   {
@@ -1189,6 +1337,22 @@
     ]
   },
   {
+    "title": "Fetching and streaming user-provided URLs with safehttpx",
+    "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they ",
+    "published": "2026-12-21T04:55:00.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:fetching and streaming user provided urls with safehttpx",
+    "category": "研究论文",
+    "tags": [
+      "研究"
+    ],
+    "aiSummary": "safehttpx 安全获取用户 URL，防止服务端请求伪造攻击",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
@@ -1222,6 +1386,22 @@
     ]
   },
   {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "published": "2026-12-21T00:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:hebbia gets the right answer in 40 fewer steps with gpt 6 3",
+    "aiSummary": "Hebbia借助GPT-6.3 Astra，帮交易团队减少40%步骤，更专注分析",
+    "category": "大模型",
+    "summaryStatus": "ai",
+    "tags": [
+      "GPT"
+    ]
+  },
+  {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -1238,22 +1418,6 @@
       "研究",
       "安全",
       "OpenAI"
-    ]
-  },
-  {
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "published": "2026-12-21T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:hebbia gets the right answer in 40 fewer steps with gpt 6 3",
-    "aiSummary": "Hebbia借助GPT-6.3 Astra，帮交易团队减少40%步骤，更专注分析",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
     ]
   },
   {
@@ -1309,8 +1473,8 @@
     "title": "I got a live feed of everyone's Gemini chat titles",
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "published": "2026-12-20T19:52:05Z",
-    "points": 849,
-    "comments": 241,
+    "points": 850,
+    "comments": 247,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1323,59 +1487,27 @@
     ]
   },
   {
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "published": "2026-12-20T17:26:34.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:timoth e chalamet closes snl with a plea for ai guardrails",
-    "aiSummary": "提莫西·查拉梅在《周六夜现场》收尾时呼吁AI行业设立护栏。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "应用落地"
-    ]
-  },
-  {
     "title": "It's already too late",
     "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
     "published": "2026-12-20T16:41:00Z",
-    "points": 918,
-    "comments": 860,
+    "points": 919,
+    "comments": 863,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50978627",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
     "aiSummary": "已经太迟了。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "published": "2026-12-20T16:10:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:a16z s martin casado has been so successful in ai he s building his own westworl",
-    "aiSummary": "a16z合伙人Casado投身AI，打造《西部世界》式持久世界，并让Grokbo",
-    "category": "芯片算力",
+    "category": "行业动态",
     "summaryStatus": "ai",
     "tags": [
-      "Grok"
+      "行业动态"
     ]
   },
   {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
     "published": "2026-12-20T12:37:23Z",
-    "points": 1653,
+    "points": 1655,
     "comments": 654,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1389,26 +1521,10 @@
     ]
   },
   {
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
-    "published": "2026-12-20T11:59:15.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:openai claims to have solved another prestigious millennium prize problem in mat",
-    "aiSummary": "OpenAI宣称攻克千禧年数学难题，若验证属实将再添AI里程碑。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI"
-    ]
-  },
-  {
     "title": "Cloudflare blocks users who try to avoid being fingerprinted",
     "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "published": "2026-12-20T11:13:15Z",
-    "points": 789,
+    "points": 791,
     "comments": 408,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1492,7 +1608,7 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1888,
+    "points": 1889,
     "comments": 560,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1510,7 +1626,7 @@
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
     "points": 2154,
-    "comments": 534,
+    "comments": 535,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1520,22 +1636,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ]
-  },
-  {
-    "title": "The year AI got better, and the backlash got worse",
-    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "published": "2026-12-19T15:00:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:the year ai got better and the backlash got worse",
-    "aiSummary": "The Verge年终AI回顾：AI从聊天机器人进化为智能体，模型能力大幅提升。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
     ]
   },
   {
@@ -1644,18 +1744,18 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1494,
+    "points": 1495,
     "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50955002",
+    "aiSummary": "Annas Archive 对种子洪流进行分诊处理。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Annas Archive 对种子洪流进行分诊处理。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
@@ -1738,23 +1838,6 @@
     "tags": [
       "Gemini"
     ]
-  },
-  {
-    "title": "Anthropic's Rattle Language",
-    "link": "https://github.com/anthropics/rattle",
-    "published": "2026-12-18T16:15:01Z",
-    "points": 813,
-    "comments": 467,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50953345",
-    "category": "行业动态",
-    "tags": [
-      "Anthropic"
-    ],
-    "aiSummary": "Anthropic推出名为Rattle的新语言。",
-    "summaryStatus": "ai"
   },
   {
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -1894,58 +1977,6 @@
     ]
   },
   {
-    "title": "Market beyond your means",
-    "link": "https://openai.com/index/market-beyond-your-means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "published": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:market beyond your means",
-    "aiSummary": "ChatGPT推出营销插件，可将客户研究自动转化为简报、邮件、广告和视频。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "研究",
-      "视频",
-      "GPT"
-    ]
-  },
-  {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "published": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:how a small wealth firm puts chatgpt codex and dots to work",
-    "aiSummary": "财富管理公司Abundance用AI自动化文书、定制工具并提前排查问题。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT",
-      "论文"
-    ]
-  },
-  {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "link": "https://openai.com/business/customer-stories/qodo",
-    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "published": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:qodo reviews code 1 5x as fast with 50 fewer tokens",
-    "aiSummary": "Qodo用GPT-5.6提速代码审查1.5倍、省50% token，GPT-6提",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT-5",
-      "GPT"
-    ]
-  },
-  {
     "title": "From better models to faster inference with Etched",
     "link": "https://openai.com/index/faster-inference-with-etched",
     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
@@ -1964,55 +1995,21 @@
     ]
   },
   {
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "summary": "",
+    "title": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
     "published": "2026-12-18T00:00:00.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
+    "source": "OpenAI News",
+    "sourceId": "openai",
     "lang": "en",
-    "id": "hf-blog:the finest qwen4 harness adapters a single lora adapter for efficient agentic co",
-    "aiSummary": "Qwen4推出单一LoRA适配器，实现各推理层级高效智能体编程。",
+    "id": "openai:market beyond your means",
+    "aiSummary": "ChatGPT推出营销插件，可将客户研究自动转化为简报、邮件、广告和视频。",
     "category": "大模型",
     "summaryStatus": "ai",
     "tags": [
-      "推理模型",
-      "Agentic",
-      "编程",
-      "Agent"
-    ]
-  },
-  {
-    "title": "UK mountains in the Grand Canyon",
-    "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-    "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. T",
-    "published": "2026-12-17T22:32:19.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:uk mountains in the grand canyon",
-    "aiSummary": "英国游客参观大峡谷时联想到威尔士山脉，引发地质对比思考。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "summary": "OpenAI canceled plans to unveil the gadget this year.",
-    "published": "2026-12-17T21:45:45.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:openai reportedly delays smart speaker as it mulls potential business use",
-    "aiSummary": "OpenAI推迟智能音箱发布，考虑商业用途，取消今年亮相计划。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "商业"
+      "研究",
+      "视频",
+      "GPT"
     ]
   }
 ]
