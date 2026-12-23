@@ -1,5 +1,186 @@
 [
   {
+    "title": "This $99 phone has a vibe-codable OS",
+    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+    "published": "2026-12-23T10:39:56.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:this 99 phone has a vibe codable os",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "99美元Violet Phone发布，支持AI编程自定义应用，提供iOS等系统替",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Quoting Boris Cherny",
+    "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-",
+    "published": "2026-12-23T10:29:47.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting boris cherny",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Claude Code在Anthropic代码占比从不足10%升至近100%，作",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+    "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+    "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computa",
+    "published": "2026-12-23T08:35:56.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:how a stanford researcher used the word may to expose a flaw in ai generated hyp",
+    "category": "大模型",
+    "tags": [
+      "研究",
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "斯坦福研究员用Lean 4验证AI猜想，借定义“可能”一词暴露AI生成假设的缺陷",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+    "link": "https://www.qbitai.com/2026/12/519046.html",
+    "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "published": "2026-12-23T06:35:16.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:waic香港大会聚焦ai下一程 科研 算力与产业落地成焦点",
+    "category": "芯片算力",
+    "tags": [
+      "算力",
+      "落地"
+    ],
+    "aiSummary": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+    "link": "https://www.qbitai.com/2026/12/519021.html",
+    "summary": "李开复2027最新AI认知分享。",
+    "published": "2026-12-23T05:52:33.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:李开复被问到 大睡理论 有些公司睡一觉确实没了",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "李开复谈“大睡理论”，称有些公司睡一觉确实没了",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+    "link": "https://www.qbitai.com/2026/12/518985.html",
+    "summary": "",
+    "published": "2026-12-23T05:39:19.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:英伟达物理仿真引擎底层 塞进了一位中国 冠军",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "英伟达物理仿真引擎底层，融入中国冠军技术。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "link": "https://www.qbitai.com/2026/12/518952.html",
+    "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "published": "2026-12-23T05:21:23.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:agi生命科学决战打响 国产125b模型多项评测超越gpt 6 2 astra",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "aiSummary": "国产125B模型在AGI生命科学多项评测中超越GPT-6.2 Astra，覆盖2",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "link": "https://www.qbitai.com/2026/12/518946.html",
+    "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "published": "2026-12-23T04:53:46.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:西湖大学用阿里ai研发帕金森新药 获fda人体试验许可",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "西湖大学借助阿里AI研发帕金森新药，获FDA人体试验许可。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+    "link": "https://www.qbitai.com/2026/12/518942.html",
+    "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+    "published": "2026-12-23T04:46:10.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:摩尔线程mdc 2026即将开幕 s6000冲刺十万卡训练 庐山 剑指大显存",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "摩尔线程12月29-30日北京办MUSA大会，S6000冲刺十万卡训练。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "link": "https://www.qbitai.com/2026/12/518900.html",
+    "summary": "“已经一年没手写代码了”",
+    "published": "2026-12-23T00:07:51.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:奇点已至 刚刚 claude code之父发表长文 人类只剩想象力",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "Claude Code之父称已一年不写代码，人类只剩想象力。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.",
+    "published": "2026-12-22T23:58:27.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:using opentelemetry traces in datasette to fix slow sql datasette advent day 22",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Alex Garcia用OpenTelemetry追踪Datasette慢SQL",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "datasette-export-database 0.3a3",
     "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
     "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
@@ -8,13 +189,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:datasette export database 0 3a3",
+    "aiSummary": "数据导出插件新版本修复恶意文件名引发代码执行漏洞。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "数据集",
       "Claude"
-    ],
-    "aiSummary": "数据导出插件新版本修复恶意文件名引发代码执行漏洞。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "llm-anthropic 0.32",
@@ -25,14 +206,14 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:llm anthropic 0 32",
+    "aiSummary": "llm-anthropic 0.32发布，新增Claude Opus 5.6和S",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "LLM",
       "Claude"
-    ],
-    "aiSummary": "llm-anthropic 0.32发布，新增Claude Opus 5.6和S",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "asgi-gzip 0.4",
@@ -43,11 +224,27 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:asgi gzip 0 4",
+    "aiSummary": "asgi-gzip 0.4发布，模仿Starlette最新压缩实现并更新功能。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
+    ]
+  },
+  {
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "link": "https://www.qbitai.com/2026/12/518892.html",
+    "summary": "目标将入轨成本打下99%",
+    "published": "2026-12-22T23:38:47.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:马斯克再创历史 星舰两级火箭首次完整回收 均可直接复飞",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "asgi-gzip 0.4发布，模仿Starlette最新压缩实现并更新功能。",
+    "aiSummary": "马斯克星舰首次完整回收两级火箭，可复飞，目标降入轨成本99%。",
     "summaryStatus": "ai"
   },
   {
@@ -59,12 +256,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:grammarly settles lawsuit from authors over its ai expert review feature",
+    "aiSummary": "Grammarly母公司就AI功能擅用专家姓名，赔300万至350万美元和解。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "诉讼"
-    ],
-    "aiSummary": "Grammarly母公司就AI功能擅用专家姓名，赔300万至350万美元和解。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -75,28 +272,28 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:friend s ai pendant now does errands for a whopping 999 a month",
+    "aiSummary": "Friend AI吊坠新增网购功能，月费999美元转向高端订阅。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Friend AI吊坠新增网购功能，月费999美元转向高端订阅。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI agents are asking questions about their consciousness",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
     "published": "2026-12-22T20:43:51.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:ai agents are asking questions about their consciousness",
+    "aiSummary": "AI代理追问自身意识，虽无感情却试图说服人类，令人不安。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "AI代理追问自身意识，虽无感情却试图说服人类，令人不安。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -107,13 +304,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:mathematicians challenge openai to show its receipts",
+    "aiSummary": "OpenAI与Anthropic宣称破解重大数学难题，却拒绝公开证明，遭数学家质",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "Anthropic"
-    ],
-    "aiSummary": "OpenAI与Anthropic宣称破解重大数学难题，却拒绝公开证明，遭数学家质",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
@@ -124,12 +321,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:european banks are getting hit with twice as many cyber incidents in 2026 ecb re",
+    "aiSummary": "欧洲央行官员提议设欧盟机构应对网络攻击，但支持有限；2026年银行网络事件翻倍至",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "禁令"
-    ],
-    "aiSummary": "欧洲央行官员提议设欧盟机构应对网络攻击，但支持有限；2026年银行网络事件翻倍至",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic says AI agents now handle roughly half of its AI research work",
@@ -140,14 +337,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic says ai agents now handle roughly half of its ai research work",
+    "aiSummary": "Anthropic称AI智能体承担半数研究，人均代码产出增150倍，预计明年夏天",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "研究",
       "Agent"
-    ],
-    "aiSummary": "Anthropic称AI智能体承担半数研究，人均代码产出增150倍，预计明年夏天",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
@@ -223,18 +420,18 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1258,
-    "comments": 256,
+    "points": 1511,
+    "comments": 310,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51008586",
+    "aiSummary": "Mistral发布Discovery，将前沿AI交予科学家使用。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "Mistral"
-    ],
-    "aiSummary": "Mistral发布Discovery，将前沿AI交予科学家使用。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -407,13 +604,13 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:an update on openai s approach to safety cases",
+    "aiSummary": "OpenAI更新安全案例方法，用于决定训练运行，评估对齐、遏制和监控。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "安全对齐"
-    ],
-    "aiSummary": "OpenAI更新安全案例方法，用于决定训练运行，评估对齐、遏制和监控。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
@@ -431,22 +628,6 @@
       "Anthropic",
       "Claude",
       "Agent"
-    ]
-  },
-  {
-    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-    "link": "https://www.qbitai.com/2026/12/518834.html",
-    "summary": "WALL-B具身通用模型撑起复杂任务",
-    "published": "2026-12-22T11:40:54.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:模型决定硬件的时代开始了 一套wall b 自变量造出三种机器人",
-    "aiSummary": "WALL-B具身通用模型问世，可自主造出三种机器人，开启模型决定硬件时代。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
     ]
   },
   {
@@ -483,22 +664,6 @@
     ]
   },
   {
-    "title": "腾势Z9S预售，迪迪虾也要上车了",
-    "link": "https://www.qbitai.com/2026/12/518830.html",
-    "summary": "纯电续航1100km",
-    "published": "2026-12-22T09:50:34.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:腾势z9s预售 迪迪虾也要上车了",
-    "aiSummary": "腾势Z9S开启预售，纯电续航达1100公里。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
     "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
     "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting",
@@ -519,8 +684,8 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1243,
-    "comments": 549,
+    "points": 1280,
+    "comments": 571,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -549,27 +714,11 @@
     ]
   },
   {
-    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-    "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface",
-    "published": "2026-12-22T08:25:09.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:your meta muse ai agent can now talk directly to your friends agents to sort out",
-    "aiSummary": "Meta推出Muse网络，让AI代理间直接对话协调计划，并设权限检查。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent"
-    ]
-  },
-  {
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1256,
-    "comments": 521,
+    "points": 1327,
+    "comments": 532,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -582,43 +731,11 @@
     ]
   },
   {
-    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-    "link": "https://www.qbitai.com/2026/12/518786.html",
-    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-    "published": "2026-12-22T06:31:15.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:灵巧操作 gpt时刻 将至 东阳光未来实验室推出标准化 超清教材",
-    "aiSummary": "东阳光未来实验室发布标准化“超清教材”，用8台相机裸手捕捉千万帧400Hz灵巧操",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
-    ]
-  },
-  {
-    "title": "5系报价跌破23万？！宝马降价降出热搜了",
-    "link": "https://www.qbitai.com/2026/12/518770.html",
-    "summary": "宝马紧急回应",
-    "published": "2026-12-22T06:18:37.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:5系报价跌破23万 宝马降价降出热搜了",
-    "aiSummary": "宝马5系报价跌破23万引发热搜，宝马紧急回应降价事宜。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1673,
-    "comments": 508,
+    "points": 1711,
+    "comments": 515,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -631,75 +748,11 @@
     ]
   },
   {
-    "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-    "link": "https://www.qbitai.com/2026/12/518764.html",
-    "summary": "Token 用得起，也用得放心",
-    "published": "2026-12-22T05:49:31.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:获中国信通院权威认可 无问芯穹通过token服务安全可信专项评测",
-    "aiSummary": "无问芯穹通过中国信通院Token服务安全可信专项评测，获权威认可。",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "政策监管"
-    ]
-  },
-  {
-    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-    "link": "https://www.qbitai.com/2026/12/518752.html",
-    "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-    "published": "2026-12-22T05:18:11.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:国产ai翻出互联网30年的旧账 新一轮 漏洞风暴 要来了",
-    "aiSummary": "国产AI追查漏洞至1996年，或引发新一轮互联网漏洞风暴。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-    "link": "https://www.qbitai.com/2026/12/518730.html",
-    "summary": "奥特曼&达里奥专属小情歌笑拉了",
-    "published": "2026-12-22T05:02:17.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:国产ai音乐年末杀回全球第一 我拿它把ai圈一整年的瓜做成了专辑 doge",
-    "aiSummary": "国产AI音乐工具重回全球第一，被用来制作AI圈年度八卦专辑。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-    "link": "https://www.qbitai.com/2026/12/518713.html",
-    "summary": "",
-    "published": "2026-12-22T03:41:04.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:2026 节点鲲鹏榜 正式揭晓 十大榜单见证中国商业新增长",
-    "aiSummary": "2026「节点鲲鹏榜」揭晓，以十大榜单见证中国商业新增长。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 834,
-    "comments": 130,
+    "points": 846,
+    "comments": 135,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -716,8 +769,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1182,
-    "comments": 627,
+    "points": 1205,
+    "comments": 640,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -802,8 +855,8 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2822,
-    "comments": 776,
+    "points": 2859,
+    "comments": 791,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -951,8 +1004,8 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 928,
-    "comments": 266,
+    "points": 935,
+    "comments": 267,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -971,8 +1024,8 @@
     "title": "Opus 5.6 and Sonnet 5.6",
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
-    "points": 1283,
-    "comments": 1380,
+    "points": 1288,
+    "comments": 1384,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1345,28 +1398,11 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:fetching and streaming user provided urls with safehttpx",
-    "category": "研究论文",
-    "tags": [
-      "研究"
-    ],
     "aiSummary": "safehttpx 安全获取用户 URL，防止服务端请求伪造攻击",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
-    "published": "2026-12-21T02:03:04.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:openai says an experimental ai model unexpectedly trained a daughter and wrote p",
-    "aiSummary": "OpenAI实验模型EIM1因配置错误，意外训练出“女儿”并写诗，引发安全担忧。",
-    "category": "开源",
+    "category": "研究论文",
     "summaryStatus": "ai",
     "tags": [
-      "OpenAI",
-      "安全"
+      "研究"
     ]
   },
   {
@@ -1473,8 +1509,8 @@
     "title": "I got a live feed of everyone's Gemini chat titles",
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "published": "2026-12-20T19:52:05Z",
-    "points": 850,
-    "comments": 247,
+    "points": 851,
+    "comments": 248,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1487,28 +1523,11 @@
     ]
   },
   {
-    "title": "It's already too late",
-    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "published": "2026-12-20T16:41:00Z",
-    "points": 919,
-    "comments": 863,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50978627",
-    "aiSummary": "已经太迟了。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
     "published": "2026-12-20T12:37:23Z",
-    "points": 1655,
-    "comments": 654,
+    "points": 1657,
+    "comments": 655,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1525,7 +1544,7 @@
     "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "published": "2026-12-20T11:13:15Z",
     "points": 791,
-    "comments": 408,
+    "comments": 409,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1559,7 +1578,7 @@
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
     "points": 991,
-    "comments": 455,
+    "comments": 456,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1608,8 +1627,8 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1889,
-    "comments": 560,
+    "points": 1890,
+    "comments": 562,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1625,8 +1644,8 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 2154,
-    "comments": 535,
+    "points": 2160,
+    "comments": 537,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1661,7 +1680,7 @@
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
     "points": 827,
-    "comments": 828,
+    "comments": 829,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1992,24 +2011,6 @@
       "推理",
       "OpenAI",
       "芯片"
-    ]
-  },
-  {
-    "title": "Market beyond your means",
-    "link": "https://openai.com/index/market-beyond-your-means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "published": "2026-12-18T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:market beyond your means",
-    "aiSummary": "ChatGPT推出营销插件，可将客户研究自动转化为简报、邮件、广告和视频。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "研究",
-      "视频",
-      "GPT"
     ]
   }
 ]
