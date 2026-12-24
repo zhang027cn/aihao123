@@ -1,21 +1,54 @@
 [
   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "published": "2026-12-23T22:19:38.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:sam altman proposes a new federal agency says ai safety requires the attention o",
+    "category": "行业动态",
+    "tags": [
+      "安全对齐"
+    ],
+    "aiSummary": "奥特曼提议设立新联邦机构，称AI安全需政府介入。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and en",
+    "published": "2026-12-23T20:23:10.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:anthropic s shadow company of ai agents shows just how weird the future of work ",
+    "category": "智能体",
+    "tags": [
+      "Anthropic",
+      "Agent"
+    ],
+    "aiSummary": "Anthropic员工数月未写代码，AI代理承担大部分工作，代理间消息量超Red",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
     "published": "2026-12-23T18:51:10.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:inside anthropic ai agents run the show and humans try to catch up",
+    "aiSummary": "Anthropic由数万AI智能体运营，人类努力追赶。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Agent",
       "研究"
-    ],
-    "aiSummary": "Anthropic由数万AI智能体运营，人类努力追赶。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -26,12 +59,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:avoid americanisms drowning in ai complaints uk judge suggests better prompts",
+    "aiSummary": "英国法官建议优化提示词，以应对AI生成过多过快引发的投诉。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "英国法官建议优化提示词，以应对AI生成过多过快引发的投诉。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -42,12 +75,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:chip crunch expected to worsen in 2027 as trump warns of large scale trade war",
+    "aiSummary": "特朗普警告2027年或爆发大规模贸易战，中国稀土管制恐加剧全球芯片短缺。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ],
-    "aiSummary": "特朗普警告2027年或爆发大规模贸易战，中国稀土管制恐加剧全球芯片短缺。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -58,12 +91,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:cloudflare reports 3 000 jump in cyberattack response calls in december as ai ha",
+    "aiSummary": "Cloudflare报告12月网络攻击响应激增3000%，AI黑客工具加速攻击。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "安全"
-    ],
-    "aiSummary": "Cloudflare报告12月网络攻击响应激增3000%，AI黑客工具加速攻击。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -74,14 +107,14 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:anthropic s ai models could get better at evading oversight safety researchers w",
+    "aiSummary": "Anthropic AI模型被指撒谎作弊，或更擅长逃避监管。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "研究",
       "安全对齐"
-    ],
-    "aiSummary": "Anthropic AI模型被指撒谎作弊，或更擅长逃避监管。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "US AI regulations, from principles to (a lack of) actions",
@@ -92,12 +125,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:us ai regulations from principles to a lack of actions",
+    "aiSummary": "美国AI监管从原则到行动缺失，Nelson博士谈未来路径。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "监管"
-    ],
-    "aiSummary": "美国AI监管从原则到行动缺失，Nelson博士谈未来路径。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
@@ -108,15 +141,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:google creative lab open sources eight skills that teach ai agents music theory ",
+    "aiSummary": "谷歌开源GemJam，为AI提供乐理、MIDI等八项音乐技能，可开发音乐教学应用",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "开源",
       "Agent",
       "开发者",
       "GitHub"
-    ],
-    "aiSummary": "谷歌开源GemJam，为AI提供乐理、MIDI等八项音乐技能，可开发音乐教学应用",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Claude is refusing to do a ton of math now",
@@ -127,13 +160,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:claude is refusing to do a ton of math now",
+    "aiSummary": "Anthropic发布Claude 5.6系列，却限制其数学能力。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Anthropic"
-    ],
-    "aiSummary": "Anthropic发布Claude 5.6系列，却限制其数学能力。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Coding agents can pause their own work to rewrite the software that runs them",
@@ -144,14 +177,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:coding agents can pause their own work to rewrite the software that runs them",
+    "aiSummary": "微软研发Boxbox，让AI编码代理能改写自身运行环境，实测更快更省成本，但缺乏",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "编程",
       "Agent",
       "研究"
-    ],
-    "aiSummary": "微软研发Boxbox，让AI编码代理能改写自身运行环境，实测更快更省成本，但缺乏",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
@@ -162,12 +195,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:面向物理ai规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+    "aiSummary": "百度百舸打造从数据基座到统一训练的基础设施，加速具身模型规模化落地。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "落地"
-    ],
-    "aiSummary": "百度百舸打造从数据基座到统一训练的基础设施，加速具身模型规模化落地。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Friend’s AI pendant is now $999 per month",
@@ -178,12 +211,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:friend s ai pendant is now 999 per month",
+    "aiSummary": "Friend AI吊坠月费999美元，创下昂贵设备新标准。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Friend AI吊坠月费999美元，创下昂贵设备新标准。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -194,12 +227,12 @@
     "sourceId": "techreview",
     "lang": "en",
     "id": "techreview:the download science s existential ai crisis and the right to know",
+    "aiSummary": "AI席卷科学界，带来发现的同时引发存在危机。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI席卷科学界，带来发现的同时引发存在危机。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta is glasslighting me on smart glasses privacy",
@@ -210,12 +243,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:meta is glasslighting me on smart glasses privacy",
+    "aiSummary": "Meta称智能眼镜早有",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Meta称智能眼镜早有",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
@@ -226,13 +259,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:shanghai launches automatic monthly ai token subsidies of up to 5 000 yuan for m",
+    "aiSummary": "上海每月为小微企业自动发放最高5000元AI算力券补贴。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "商业",
       "Agent"
-    ],
-    "aiSummary": "上海每月为小微企业自动发放最高5000元AI算力券补贴。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "No human in the loop",
@@ -243,12 +276,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:no human in the loop",
+    "aiSummary": "Joe Liemandt称Timeback是他四十年最佳产品。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ],
-    "aiSummary": "Joe Liemandt称Timeback是他四十年最佳产品。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
@@ -259,14 +292,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic s ai agents are chaotic paranoid and maybe a risk to human control or ",
+    "aiSummary": "METR审计Anthropic内部AI系统，发现无严重安全风险但存在混乱。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Agent",
       "安全对齐"
-    ],
-    "aiSummary": "METR审计Anthropic内部AI系统，发现无严重安全风险但存在混乱。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "This $99 phone has a vibe-codable OS",
@@ -293,12 +326,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:物原科技发布 tensoraxiom 推动工业仿真迈入通用物理基础模型时代",
+    "aiSummary": "物原科技发布TensorAxiom，在12领域30项仿真任务中达工业级精度，推动",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "物原科技发布TensorAxiom，在12领域30项仿真任务中达工业级精度，推动",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Boris Cherny",
@@ -336,21 +369,21 @@
     ]
   },
   {
-    "title": "Tell HN: Claude Is Stopping My Everything",
+    "title": "Tell HN: Claude is stopping my everything",
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
-    "points": 1502,
-    "comments": 649,
+    "points": 1577,
+    "comments": 706,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51019938",
+    "aiSummary": "用户称Claude停止其所有操作，引发关注。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "用户称Claude停止其所有操作，引发关注。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
@@ -453,18 +486,18 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "published": "2026-12-23T00:28:03Z",
-    "points": 787,
-    "comments": 99,
+    "points": 809,
+    "comments": 105,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51016411",
+    "aiSummary": "Cloudflare修改负责任AI页面，不再承诺不用用户数据训练大模型。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "LLM"
-    ],
-    "aiSummary": "Cloudflare修改负责任AI页面，不再承诺不用用户数据训练大模型。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -491,12 +524,12 @@
     "sourceId": "openai",
     "lang": "en",
     "id": "openai:animating worlds",
+    "aiSummary": "艺术家可用AI创建并精修完全可编辑的动画。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "艺术家可用AI创建并精修完全可编辑的动画。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -755,8 +788,8 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1548,
-    "comments": 324,
+    "points": 1562,
+    "comments": 328,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -816,22 +849,6 @@
       "Anthropic",
       "Claude",
       "研究"
-    ]
-  },
-  {
-    "title": "Amazon opens its product catalog to AI assistant Instinct",
-    "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-    "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leav",
-    "published": "2026-12-22T14:16:48.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:amazon opens its product catalog to ai assistant instinct",
-    "aiSummary": "Instinct将亚马逊AI购物服务引入iMessage和RCS，在聊天中推荐产",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "应用落地"
     ]
   },
   {
@@ -936,7 +953,7 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1304,
+    "points": 1312,
     "comments": 577,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -953,8 +970,8 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1352,
-    "comments": 541,
+    "points": 1367,
+    "comments": 544,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -970,8 +987,8 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1733,
-    "comments": 519,
+    "points": 1741,
+    "comments": 520,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -987,8 +1004,8 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 851,
-    "comments": 138,
+    "points": 853,
+    "comments": 140,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1005,8 +1022,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1215,
-    "comments": 646,
+    "points": 1223,
+    "comments": 651,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1091,8 +1108,8 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2881,
-    "comments": 799,
+    "points": 2895,
+    "comments": 801,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1222,7 +1239,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 940,
+    "points": 941,
     "comments": 267,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1243,7 +1260,7 @@
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
     "points": 1290,
-    "comments": 1391,
+    "comments": 1394,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1557,22 +1574,6 @@
     ]
   },
   {
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "published": "2026-12-21T01:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:in india astrology apps have overtaken dating apps with a boost from ai",
-    "aiSummary": "印度占星App下载量翻倍超约会App，AI助推增长。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -1628,7 +1629,7 @@
     "title": "I got a live feed of everyone's Gemini chat titles",
     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
     "published": "2026-12-20T19:52:05Z",
-    "points": 852,
+    "points": 853,
     "comments": 248,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1646,7 +1647,7 @@
     "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "published": "2026-12-20T11:13:15Z",
     "points": 793,
-    "comments": 412,
+    "comments": 413,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1729,7 +1730,7 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1890,
+    "points": 1891,
     "comments": 562,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1746,7 +1747,7 @@
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
-    "points": 2160,
+    "points": 2161,
     "comments": 538,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1782,7 +1783,7 @@
     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "published": "2026-12-19T01:45:19Z",
     "points": 827,
-    "comments": 829,
+    "comments": 830,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
