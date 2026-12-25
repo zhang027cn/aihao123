@@ -1,5 +1,120 @@
 [
   {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "published": "2026-12-25T12:00:00.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:jensen huang and the dark side of the founder myth",
+    "category": "芯片算力",
+    "tags": [
+      "英伟达"
+    ],
+    "aiSummary": "黄仁勋重掌英伟达遭质疑，创始人神话暗藏风险。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , ",
+    "published": "2026-12-25T11:31:54.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:how i build and release datasette plugins datasette advent day 25",
+    "category": "大模型",
+    "tags": [
+      "数据集",
+      "Claude",
+      "GitHub"
+    ],
+    "aiSummary": "作者分享用模板、GitHub Actions及Claude Code构建发布Da",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "link": "https://www.qbitai.com/2026/12/519501.html",
+    "summary": "",
+    "published": "2026-12-25T07:33:54.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:腾讯云联合minimax完成20余项沙箱优化 为大模型强化学习提速",
+    "category": "大模型",
+    "tags": [
+      "大模型"
+    ],
+    "aiSummary": "腾讯云联合MiniMax完成20余项沙箱优化，加速大模型强化学习。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "link": "https://www.qbitai.com/2026/12/519486.html",
+    "summary": "Adam之父也差点丢饭碗",
+    "published": "2026-12-25T07:27:55.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:卡帕西遭hermes主创怒怼 anthropic被曝限制员工参与开放ai研究",
+    "category": "研究论文",
+    "tags": [
+      "Anthropic"
+    ],
+    "aiSummary": "Anthropic被曝限制员工参与开放AI研究，卡帕西遭怒怼，Adam之父险丢饭",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+    "link": "https://www.qbitai.com/2026/12/519467.html",
+    "summary": "脏数据清洗、网页开发一句话搞定",
+    "published": "2026-12-25T07:24:56.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:谁也没想到 最懂中国企业安全的数字员工 竟被中国联通搞出来了",
+    "category": "政策监管",
+    "tags": [
+      "政策监管"
+    ],
+    "aiSummary": "中国联通推出懂企业安全的数字员工，一句话即可完成脏数据清洗与网页开发。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "罕见，马斯克刚收购了一家德国公司",
+    "link": "https://www.qbitai.com/2026/12/519455.html",
+    "summary": "“需要制造制造机器的机器”",
+    "published": "2026-12-25T06:46:15.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:罕见 马斯克刚收购了一家德国公司",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "马斯克收购德国公司，旨在制造制造机器的机器。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "link": "https://www.qbitai.com/2026/12/519436.html",
+    "summary": "模型、MCP、Agent三大网关合一",
+    "published": "2026-12-25T06:04:38.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:腾讯云ai网关新版本发布 云原生服务治理能力延伸至agent时代",
+    "category": "智能体",
+    "tags": [
+      "Agent",
+      "MCP"
+    ],
+    "aiSummary": "腾讯云发布AI网关新版本，整合模型、MCP与Agent三大网关，治理能力延伸至A",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
     "link": "https://www.qbitai.com/2026/12/519396.html",
     "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
@@ -8,14 +123,14 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:范式智能phanthymotus接入4b端侧planner phai e1 官方称无网环境可逼近gpt 6 3 astra级机器人规划",
+    "aiSummary": "范式智能开源端侧机器人规划模型Phai-E1，称无网下可逼近GPT-6.3 As",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "机器人",
       "GPT",
       "开源"
-    ],
-    "aiSummary": "范式智能开源端侧机器人规划模型Phai-E1，称无网下可逼近GPT-6.3 As",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
@@ -26,12 +141,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:语音coding爽飞 豆包输入法超进化 免跳转 支持中英混打 工位 气声 也能识别",
+    "aiSummary": "豆包输入法升级，语音免跳转、中英混打，还能识别方言和低音量。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "编程"
-    ],
-    "aiSummary": "豆包输入法升级，语音免跳转、中英混打，还能识别方言和低音量。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
@@ -42,14 +157,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:openai曝光ai婚礼内幕 写中文情书 办仙侠婚礼 首席科学家也去搂席了",
+    "aiSummary": "OpenAI曝光AI婚礼内幕，17个Agent自主完成结婚养娃。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "Agent"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "fetch failed",
-    "aiSummary": "OpenAI曝光AI婚礼内幕，17个Agent自主完成结婚养娃。"
+    ]
   },
   {
     "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
@@ -60,14 +174,14 @@
     "sourceId": "sspai",
     "lang": "zh",
     "id": "sspai:派早报 腾讯混元发布 hy4 1 flash 模型等",
+    "aiSummary": "智谱开源GLM-5.4模型，OpenAI升级ChatGPT与Codex声音生成能",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI",
       "GPT",
       "开源"
-    ],
-    "aiSummary": "智谱开源GLM-5.4模型，OpenAI升级ChatGPT与Codex声音生成能",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -138,23 +252,6 @@
     ]
   },
   {
-    "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-    "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-    "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's c",
-    "published": "2026-12-24T15:01:33.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:how claude code s creator boris cherny changed the way he works with his own too",
-    "aiSummary": "Claude Code创始人Boris Cherny转向云端自动模式，让Clau",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude",
-      "Anthropic"
-    ]
-  },
-  {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
@@ -205,29 +302,11 @@
     ]
   },
   {
-    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-    "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-    "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article",
-    "published": "2026-12-24T11:46:27.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:gemini helium for cyber is google s latest ai model for cyber defense",
-    "aiSummary": "谷歌发布Gemini Helium网络防御模型，协调子代理，以半成本达到近Neo",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini",
-      "安全",
-      "Agent"
-    ]
-  },
-  {
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1153,
-    "comments": 710,
+    "points": 1245,
+    "comments": 743,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -237,24 +316,6 @@
     "summaryStatus": "ai",
     "tags": [
       "英伟达"
-    ]
-  },
-  {
-    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-    "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-    "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that in",
-    "published": "2026-12-24T11:23:16.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic requires claude grant applicants to waive claims over similar independ",
-    "aiSummary": "Anthropic资助项目要求申请者放弃对相似独立研究的索赔权。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "研究",
-      "Claude"
     ]
   },
   {
@@ -308,22 +369,6 @@
     ]
   },
   {
-    "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-    "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-    "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how s",
-    "published": "2026-12-24T09:55:58.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:openai is pushing for a federal agency to oversee the world s most powerful ai",
-    "aiSummary": "OpenAI CEO呼吁设立联邦机构监管最强AI，要求企业证明模型安全。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI"
-    ]
-  },
-  {
     "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
     "link": "https://www.qbitai.com/2026/12/519324.html",
     "summary": "亮出中国版“AI联合科学家”",
@@ -337,123 +382,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-    "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-    "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, ",
-    "published": "2026-12-24T09:45:30.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:mathematicians call for boycott of anthropic researcher over millions spent on s",
-    "aiSummary": "数学家联名抵制Anthropic研究员，因其千万行混淆代码的“证明”被指不可信。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "研究"
-    ]
-  },
-  {
-    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-    "link": "https://www.qbitai.com/2026/12/519301.html",
-    "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-    "published": "2026-12-24T09:07:01.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:ai4s卷起主观能动性 北大系团队推出科研personal agent fili 一路从论文追踪干到实验台",
-    "aiSummary": "北大系团队推出科研Agent Fili，开源RSI4S-Bench实测其递归自我",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agent",
-      "开源"
-    ]
-  },
-  {
-    "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-    "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-    "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The articl",
-    "published": "2026-12-24T08:50:06.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:chatgpt and codex now turn text prompts into layered stereo audio tracks",
-    "aiSummary": "ChatGPT与Codex新增立体声生成功能，可为视频游戏动画制作音效、配乐及语",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT",
-      "视频",
-      "语音"
-    ]
-  },
-  {
-    "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-    "link": "https://www.qbitai.com/2026/12/519293.html",
-    "summary": "售价20万元一台",
-    "published": "2026-12-24T08:09:12.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:马斯克改写robotaxi游戏规则 特斯拉cybercab开启个人车主交付",
-    "aiSummary": "特斯拉Cybercab开启个人车主交付，马斯克改写Robotaxi规则，售价20",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
-    ]
-  },
-  {
-    "title": "Claude Code之父自曝已告别命令行",
-    "link": "https://www.qbitai.com/2026/12/519147.html",
-    "summary": "95%任务在云端运行",
-    "published": "2026-12-24T07:39:15.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:claude code之父自曝已告别命令行",
-    "aiSummary": "Claude Code之父透露95%任务已迁移至云端运行",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
-    ]
-  },
-  {
-    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-    "link": "https://www.qbitai.com/2026/12/519232.html",
-    "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-    "published": "2026-12-24T06:59:29.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:openai算法专家具身创业 突破对齐范式 2个月实现跨本体泛化",
-    "aiSummary": "OpenAI算法专家创业，将大模型强化学习用于机器人，2个月实现跨本体泛化。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "机器人"
-    ]
-  },
-  {
-    "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-    "link": "https://www.qbitai.com/2026/12/519214.html",
-    "summary": "",
-    "published": "2026-12-24T06:45:06.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:谷歌亲自复盘gemini上桌之路 拿到大结果我们做对了什么",
-    "aiSummary": "谷歌复盘Gem",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini"
     ]
   },
   {
@@ -523,28 +451,11 @@
     ]
   },
   {
-    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and en",
-    "published": "2026-12-23T20:23:10.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic s shadow company of ai agents shows just how weird the future of work ",
-    "aiSummary": "Anthropic员工数月未写代码，AI代理承担大部分工作，代理间消息量超Red",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Agent"
-    ]
-  },
-  {
     "title": "Open-source AI backers are organizing for a Washington fight",
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
-    "points": 1320,
-    "comments": 454,
+    "points": 1797,
+    "comments": 630,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -673,25 +584,6 @@
     ]
   },
   {
-    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-    "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-    "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't",
-    "published": "2026-12-23T15:45:06.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:google creative lab open sources eight skills that teach ai agents music theory ",
-    "aiSummary": "谷歌开源GemJam，为AI提供乐理、MIDI等八项音乐技能，可开发音乐教学应用",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源",
-      "Agent",
-      "开发者",
-      "GitHub"
-    ]
-  },
-  {
     "title": "Claude is refusing to do a ton of math now",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
@@ -706,24 +598,6 @@
     "tags": [
       "Claude",
       "Anthropic"
-    ]
-  },
-  {
-    "title": "Coding agents can pause their own work to rewrite the software that runs them",
-    "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-    "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The arti",
-    "published": "2026-12-23T15:06:09.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:coding agents can pause their own work to rewrite the software that runs them",
-    "aiSummary": "微软研发Boxbox，让AI编码代理能改写自身运行环境，实测更快更省成本，但缺乏",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "编程",
-      "Agent",
-      "研究"
     ]
   },
   {
@@ -775,23 +649,6 @@
     ]
   },
   {
-    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-    "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-    "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use",
-    "published": "2026-12-23T12:10:16.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:shanghai launches automatic monthly ai token subsidies of up to 5 000 yuan for m",
-    "aiSummary": "上海每月为小微企业自动发放最高5000元AI算力券补贴。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "商业",
-      "Agent"
-    ]
-  },
-  {
     "title": "No human in the loop",
     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
@@ -805,22 +662,6 @@
     "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ]
-  },
-  {
-    "title": "This $99 phone has a vibe-codable OS",
-    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
-    "published": "2026-12-23T10:39:56.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:this 99 phone has a vibe codable os",
-    "aiSummary": "99美元Violet Phone发布，支持AI编程自定义应用，提供iOS等系统替",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -844,8 +685,8 @@
     "title": "Tell HN: Claude is stopping my everything",
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
-    "points": 1634,
-    "comments": 737,
+    "points": 1642,
+    "comments": 738,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -861,7 +702,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "published": "2026-12-23T00:28:03Z",
-    "points": 837,
+    "points": 839,
     "comments": 114,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1063,7 +904,7 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1583,
+    "points": 1589,
     "comments": 335,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1178,7 +1019,7 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1325,
+    "points": 1326,
     "comments": 586,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1195,8 +1036,8 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1395,
-    "comments": 557,
+    "points": 1408,
+    "comments": 559,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1212,8 +1053,8 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1761,
-    "comments": 523,
+    "points": 1764,
+    "comments": 524,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1247,8 +1088,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1236,
-    "comments": 659,
+    "points": 1239,
+    "comments": 661,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1316,7 +1157,7 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2907,
+    "points": 2913,
     "comments": 812,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1497,22 +1338,6 @@
     ]
   },
   {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
-    "published": "2026-12-21T19:26:41.000Z",
-    "source": "MIT Tech Review",
-    "sourceId": "techreview",
-    "lang": "en",
-    "id": "techreview:why biologists sense an ai reckoning ahead",
-    "aiSummary": "Anthropic发布超250条科学猜想，引发生物学家对AI冲击的担忧。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic"
-    ]
-  },
-  {
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
@@ -1615,18 +1440,18 @@
     "title": "Getting Started with Open Models",
     "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "published": "2026-12-21T14:59:51Z",
-    "points": 897,
-    "comments": 128,
+    "points": 1296,
+    "comments": 172,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50991550",
+    "aiSummary": "介绍开放模型入门指南，帮助用户快速上手。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "介绍开放模型入门指南，帮助用户快速上手。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Introducing OpenAI Voyager",
@@ -1797,6 +1622,23 @@
     ]
   },
   {
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "published": "2026-12-20T11:13:15Z",
+    "points": 793,
+    "comments": 417,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50975635",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Cloudflare封禁试图规避浏览器指纹识别的用户。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
@@ -1818,7 +1660,7 @@
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
     "points": 992,
-    "comments": 460,
+    "comments": 461,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1885,7 +1727,7 @@
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
     "points": 2163,
-    "comments": 543,
+    "comments": 545,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -2000,20 +1842,170 @@
     ]
   },
   {
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "link": "https://project-elyx.github.io/ATor/",
-    "published": "2026-12-18T18:06:01Z",
-    "points": 1501,
-    "comments": 397,
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+    "published": "2026-12-18T17:59:32.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:drone swarm talks like dolphins to hide military comms while hunting subs",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "欧洲采购Greyshark无人机，用于保护海底电缆并探测水雷。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "ijson-pyodide 3.6.0.post1",
+    "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = ",
+    "published": "2026-12-18T17:30:39.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:ijson pyodide 3 6 0 post1",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "ijson-pyodide 3.6.0.post1 发布，为流式 JSON 解析",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+    "published": "2026-12-18T17:00:22.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:anthropic wants to solve biology it needs scientists help",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Anthropic设1亿美元计划，资助科学家验证Claude的生物学猜想。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+    "published": "2026-12-18T16:33:45.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:gemini helium is available today replacing the month old gemini 4 hydrogen",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "aiSummary": "谷歌发布Gemini Helium，取代4 Hydrogen，性能更强且更省to",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Gemini Helium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "published": "2026-12-18T16:33:12Z",
+    "points": 829,
+    "comments": 674,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
-    "id": "hn:50955002",
-    "aiSummary": "Annas Archive 对种子洪流进行分诊处理。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
+    "id": "hn:50953587",
+    "category": "大模型",
     "tags": [
-      "行业动态"
-    ]
+      "Gemini"
+    ],
+    "aiSummary": "谷歌发布Gemini Helium，具体细节暂未公布。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "published": "2026-12-18T16:00:00.000Z",
+    "source": "Google AI Blog",
+    "sourceId": "google-ai",
+    "lang": "en",
+    "id": "google-ai:google s 2026 year in review research breakthroughs for the agentic era",
+    "category": "智能体",
+    "tags": [
+      "研究",
+      "Agentic",
+      "Agent"
+    ],
+    "aiSummary": "谷歌发布2026年度回顾，聚焦代理时代研究突破，变革工作与创造方式。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "datasette-unsafe-root-for-all 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root sess",
+    "published": "2026-12-18T15:33:37.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:datasette unsafe root for all 0 1a0",
+    "category": "开源",
+    "tags": [
+      "数据集"
+    ],
+    "aiSummary": "Datasette 新插件让所有请求以 root 身份登录，方便本地开发。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "published": "2026-12-18T11:30:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:staying in the loop measuring human oversight of agent mediated ai research",
+    "category": "智能体",
+    "tags": [
+      "研究",
+      "Agent",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI追踪Codex设计实验的决策，衡量人类对AI研究的监督程度。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Quoting Hang Xu",
+    "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the",
+    "published": "2026-12-18T08:03:51.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting hang xu",
+    "category": "应用落地",
+    "tags": [
+      "应用落地"
+    ],
+    "aiSummary": "AI设计工具先广后精，设计师角色从构建转向决策。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "published": "2026-12-18T08:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:how we built intelligent ui in chatgpt",
+    "category": "大模型",
+    "tags": [
+      "GPT",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI用新响应格式与服务端编译器构建ChatGPT智能UI。",
+    "summaryStatus": "ai"
   }
 ]

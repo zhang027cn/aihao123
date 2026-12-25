@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-25T06:03:00.262Z",
+  "generatedAt": "2026-12-25T15:42:59.483Z",
   "datasets": {
     "news": {
       "openai": {
         "ok": true,
-        "at": "2026-12-25T06:03:00.477Z",
-        "items": 60
+        "at": "2026-12-25T15:42:59.711Z",
+        "items": 59
       },
       "hf-blog": {
         "ok": true,
-        "at": "2026-12-25T06:03:00.583Z",
-        "items": 29
+        "at": "2026-12-25T15:42:59.740Z",
+        "items": 27
       },
       "google-ai": {
         "ok": true,
-        "at": "2026-12-25T06:03:00.889Z",
+        "at": "2026-12-25T15:42:59.857Z",
         "items": 20
       },
       "techcrunch-ai": {
         "ok": true,
-        "at": "2026-12-25T06:03:00.924Z",
+        "at": "2026-12-25T15:42:59.881Z",
         "items": 20
       },
       "verge-ai": {
         "ok": true,
-        "at": "2026-12-25T06:03:00.973Z",
+        "at": "2026-12-25T15:42:59.893Z",
         "items": 10
       },
       "ars-ai": {
         "ok": true,
-        "at": "2026-12-25T06:03:01.325Z",
+        "at": "2026-12-25T15:42:59.972Z",
         "items": 20
       },
       "techreview": {
         "ok": true,
-        "at": "2026-12-25T06:03:01.420Z",
-        "items": 5
+        "at": "2026-12-25T15:42:59.990Z",
+        "items": 4
       },
       "simonwillison": {
         "ok": true,
-        "at": "2026-12-25T06:03:01.493Z",
+        "at": "2026-12-25T15:43:00.045Z",
         "items": 30
       },
       "the-decoder": {
-        "ok": true,
-        "at": "2026-12-25T06:03:02.325Z",
-        "items": 10
+        "ok": false,
+        "at": "2026-12-25T15:43:22.591Z",
+        "error": "fetch failed"
       },
       "importai": {
         "ok": true,
-        "at": "2026-12-25T06:03:02.351Z",
-        "items": 0
+        "at": "2026-12-25T15:43:22.630Z",
+        "items": 1
       },
       "lastweekinai": {
         "ok": true,
-        "at": "2026-12-25T06:03:02.545Z",
+        "at": "2026-12-25T15:43:22.679Z",
         "items": 1
       },
       "interconnects": {
         "ok": true,
-        "at": "2026-12-25T06:03:02.784Z",
-        "items": 7
+        "at": "2026-12-25T15:43:22.748Z",
+        "items": 6
       },
       "qbitai": {
         "ok": true,
-        "at": "2026-12-25T06:03:04.347Z",
+        "at": "2026-12-25T15:43:25.563Z",
         "items": 10
       },
       "36kr": {
         "ok": true,
-        "at": "2026-12-25T06:03:06.165Z",
+        "at": "2026-12-25T15:43:26.396Z",
         "items": 0
       },
       "sspai": {
         "ok": true,
-        "at": "2026-12-25T06:03:07.367Z",
+        "at": "2026-12-25T15:43:28.850Z",
         "items": 3
       },
       "hn": {
         "ok": true,
-        "at": "2026-12-25T06:03:47.673Z",
+        "at": "2026-12-25T15:43:30.641Z",
         "items": 30
       },
-      "_aiRestored": 115,
+      "_aiRestored": 102,
       "_enrich": {
         "ok": true,
-        "at": "2026-12-25T06:03:48.732Z",
+        "at": "2026-12-25T15:43:31.591Z",
         "source": "server-lazy",
         "items": 6,
         "merged": 0
       },
       "_ai": {
-        "cacheHit": 113,
-        "generated": 4,
-        "failed": 1,
-        "withAi": 119,
-        "aiRate": 99,
+        "cacheHit": 109,
+        "generated": 9,
+        "failed": 0,
+        "withAi": 120,
+        "aiRate": 100,
         "key": true
       },
       "_total": 120
@@ -103,62 +103,62 @@
     "rankings": {
       "gh:llm": {
         "ok": true,
-        "at": "2026-12-25T06:04:18.219Z",
+        "at": "2026-12-25T15:44:24.473Z",
         "items": 15
       },
       "gh:mcp": {
         "ok": true,
-        "at": "2026-12-25T06:04:18.866Z",
+        "at": "2026-12-25T15:44:24.983Z",
         "items": 15
       },
       "gh:skills": {
         "ok": true,
-        "at": "2026-12-25T06:04:19.372Z",
+        "at": "2026-12-25T15:44:25.407Z",
         "items": 15
       },
       "gh:agents": {
         "ok": true,
-        "at": "2026-12-25T06:04:19.907Z",
+        "at": "2026-12-25T15:44:25.869Z",
         "items": 15
       },
       "gh:rag": {
         "ok": true,
-        "at": "2026-12-25T06:04:20.492Z",
+        "at": "2026-12-25T15:44:26.337Z",
         "items": 15
       },
       "hf-models": {
         "ok": true,
-        "at": "2026-12-25T06:04:20.600Z",
+        "at": "2026-12-25T15:44:26.360Z",
         "items": 20
       },
       "hf-spaces": {
         "ok": true,
-        "at": "2026-12-25T06:04:20.686Z",
+        "at": "2026-12-25T15:44:26.375Z",
         "items": 20
       },
       "hn": {
         "ok": true,
-        "at": "2026-12-25T06:04:25.979Z",
+        "at": "2026-12-25T15:44:27.392Z",
         "items": 20
       },
       "featured:cn-models": {
         "ok": true,
-        "at": "2026-12-25T06:04:31.074Z",
+        "at": "2026-12-25T15:44:31.540Z",
         "items": 11
       },
       "featured:hot-topics": {
         "ok": true,
-        "at": "2026-12-25T06:04:31.075Z",
+        "at": "2026-12-25T15:44:31.540Z",
         "items": 15
       },
       "featured:new-rising": {
         "ok": true,
-        "at": "2026-12-25T06:04:31.679Z",
+        "at": "2026-12-25T15:44:32.093Z",
         "items": 15
       },
       "featured:agents": {
         "ok": true,
-        "at": "2026-12-25T06:04:43.741Z",
+        "at": "2026-12-25T15:44:42.658Z",
         "items": 14
       },
       "_total": 120
@@ -166,12 +166,12 @@
     "mcp": {
       "gh:mcp-repos": {
         "ok": true,
-        "at": "2026-12-25T06:04:44.574Z",
+        "at": "2026-12-25T15:44:43.413Z",
         "items": 19
       },
       "official-registry": {
         "ok": true,
-        "at": "2026-12-25T06:04:44.922Z",
+        "at": "2026-12-25T15:44:43.603Z",
         "items": 200
       },
       "_total": 60
@@ -179,35 +179,35 @@
     "skills": {
       "anthropics-official": {
         "ok": true,
-        "at": "2026-12-25T06:04:45.505Z",
+        "at": "2026-12-25T15:44:44.126Z",
         "items": 20
       },
       "gh:skills-repos": {
         "ok": true,
-        "at": "2026-12-25T06:04:46.216Z",
+        "at": "2026-12-25T15:44:45.014Z",
         "items": 27
       },
       "gh:agent-skills-repos": {
         "ok": true,
-        "at": "2026-12-25T06:04:46.748Z",
+        "at": "2026-12-25T15:44:45.505Z",
         "items": 14
       },
       "_total": 58
     }
   },
-  "failures": 0,
+  "failures": 1,
   "summarize": {
     "key": true,
     "total": 120,
     "cacheHit": 117,
-    "seeded": 2,
-    "generated": 1,
+    "seeded": 3,
+    "generated": 0,
     "failed": 0,
-    "todo": 1,
+    "todo": 0,
     "withAi": 120,
     "aiRate": 100,
     "mode": "incremental",
     "reason": "",
-    "at": "2026-12-25T06:05:06.004Z"
+    "at": "2026-12-25T15:44:45.557Z"
   }
 }
