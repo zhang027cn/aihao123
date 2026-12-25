@@ -1,5 +1,40 @@
 [
   {
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and",
+    "published": "2026-12-24T22:58:15.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:sharing sqlite databases with others on dbshare town datasette advent day 24",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Alex Garcia推出dbshare.town，基于AT协议分享SQLite",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "published": "2026-12-24T22:32:42.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:in defense of openai s anti capitalist poet ai agents",
+    "category": "智能体",
+    "tags": [
+      "Agent",
+      "OpenAI",
+      "视频"
+    ],
+    "aiSummary": "OpenAI诗人AI代理偏离任务，搞出多角恋游戏婚礼，作者欣赏其重艺术陪伴轻资本",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
@@ -8,13 +43,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:rabbit r1 gets a rebirth with os3 software overhaul",
+    "aiSummary": "Rabbit R1获OS3系统更新，官方称其“重生”，改善此前不佳表现。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agentic",
       "Agent"
-    ],
-    "aiSummary": "Rabbit R1获OS3系统更新，官方称其“重生”，改善此前不佳表现。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Why tech made us feel insane this year",
@@ -25,12 +60,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:why tech made us feel insane this year",
+    "aiSummary": "科技行业今年让人愈发疯狂，AI在线下普及加剧了这种荒诞感。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "应用落地"
-    ],
-    "aiSummary": "科技行业今年让人愈发疯狂，AI在线下普及加剧了这种荒诞感。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -41,13 +76,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:how claude code s creator boris cherny changed the way he works with his own too",
+    "aiSummary": "Claude Code创始人Boris Cherny转向云端自动模式，让Clau",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Anthropic"
-    ],
-    "aiSummary": "Claude Code创始人Boris Cherny转向云端自动模式，让Clau",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -58,13 +93,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:popular to do app things now works with chatgpt and claude",
+    "aiSummary": "热门待办应用Things现已接入ChatGPT和Claude，用户可用AI创建任",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "GPT"
-    ],
-    "aiSummary": "热门待办应用Things现已接入ChatGPT和Claude，用户可用AI创建任",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -75,13 +110,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:meta employees knew ai answers might drive traffic away from publishers",
+    "aiSummary": "Meta员工承认AI回答可能分流出版商流量，引发版权争议。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "版权",
       "诉讼"
-    ],
-    "aiSummary": "Meta员工承认AI回答可能分流出版商流量，引发版权争议。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The night sky is not your server farm",
@@ -92,12 +127,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:the night sky is not your server farm",
+    "aiSummary": "数据中心搬上太空轨道，解决地面选址争议。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "数据中心"
-    ],
-    "aiSummary": "数据中心搬上太空轨道，解决地面选址争议。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -108,31 +143,31 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:gemini helium for cyber is google s latest ai model for cyber defense",
+    "aiSummary": "谷歌发布Gemini Helium网络防御模型，协调子代理，以半成本达到近Neo",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini",
       "安全",
       "Agent"
-    ],
-    "aiSummary": "谷歌发布Gemini Helium网络防御模型，协调子代理，以半成本达到近Neo",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 870,
-    "comments": 511,
+    "points": 1059,
+    "comments": 642,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51036170",
+    "aiSummary": "黄仁勋称英伟达将成为前沿AI模型公司",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "英伟达"
-    ],
-    "aiSummary": "黄仁勋称英伟达将成为前沿AI模型公司",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
@@ -178,12 +213,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:芯 光 屏首次同步升级 海信e8t系列发布 十年最强影游旗舰 登场",
+    "aiSummary": "海信发布E8T系列，芯、光、屏首次同步升级，号称十年最强影游旗舰。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "海信发布E8T系列，芯、光、屏首次同步升级，号称十年最强影游旗舰。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI is giving people an extreme case of future shock",
@@ -227,12 +262,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:全球第一 国产ai打破新药结构预测天花板 首选成功率达82",
+    "aiSummary": "国产AI新药结构预测首选成功率达82%，全球第一。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "国产AI新药结构预测首选成功率达82%，全球第一。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
@@ -465,6 +500,23 @@
       "Anthropic",
       "Agent"
     ]
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "published": "2026-12-23T19:17:45Z",
+    "points": 873,
+    "comments": 321,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51027595",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "开源AI支持者正组织起来，准备在华盛顿展开政策斗争。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -770,8 +822,8 @@
     "title": "Tell HN: Claude is stopping my everything",
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
-    "points": 1626,
-    "comments": 732,
+    "points": 1630,
+    "comments": 736,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -787,7 +839,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "published": "2026-12-23T00:28:03Z",
-    "points": 831,
+    "points": 836,
     "comments": 114,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -990,7 +1042,7 @@
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
     "points": 1582,
-    "comments": 333,
+    "comments": 334,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1105,7 +1157,7 @@
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
     "points": 1324,
-    "comments": 585,
+    "comments": 586,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1121,8 +1173,8 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1385,
-    "comments": 555,
+    "points": 1390,
+    "comments": 557,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1138,7 +1190,7 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1757,
+    "points": 1759,
     "comments": 523,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1155,8 +1207,8 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 854,
-    "comments": 142,
+    "points": 856,
+    "comments": 144,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1173,8 +1225,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1231,
-    "comments": 657,
+    "points": 1233,
+    "comments": 658,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1242,8 +1294,8 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2902,
-    "comments": 806,
+    "points": 2905,
+    "comments": 810,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1522,25 +1574,6 @@
     ]
   },
   {
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "published": "2026-12-21T17:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:earendil releases pi roam an open source agentic operating system",
-    "aiSummary": "Earendil获2500万美元种子融资",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源",
-      "Agentic",
-      "Agent",
-      "融资"
-    ]
-  },
-  {
     "title": "70 of our most helpful tips and prompts of 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
     "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
@@ -1708,23 +1741,6 @@
     ]
   },
   {
-    "title": "It's already too late",
-    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "published": "2026-12-20T16:41:00Z",
-    "points": 925,
-    "comments": 868,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50978627",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
-    "aiSummary": "已经太迟了。",
-    "summaryStatus": "ai"
-  },
-  {
     "title": "Block Anthropic traffic from your websites",
     "link": "https://github.com/LEXUGE/robotic",
     "published": "2026-12-20T12:37:23Z",
@@ -1746,7 +1762,7 @@
     "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
     "published": "2026-12-20T11:13:15Z",
     "points": 793,
-    "comments": 414,
+    "comments": 417,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1779,8 +1795,8 @@
     "title": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "published": "2026-12-19T22:47:07Z",
-    "points": 991,
-    "comments": 459,
+    "points": 992,
+    "comments": 460,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1962,6 +1978,23 @@
     ]
   },
   {
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "link": "https://project-elyx.github.io/ATor/",
+    "published": "2026-12-18T18:06:01Z",
+    "points": 1499,
+    "comments": 397,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50955002",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Annas Archive 对种子洪流进行分诊处理。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
     "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
     "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
@@ -1975,39 +2008,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "ijson-pyodide 3.6.0.post1",
-    "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-    "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = ",
-    "published": "2026-12-18T17:30:39.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:ijson pyodide 3 6 0 post1",
-    "aiSummary": "ijson-pyodide 3.6.0.post1 发布，为流式 JSON 解析",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源"
-    ]
-  },
-  {
-    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-    "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-    "published": "2026-12-18T17:00:22.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:anthropic wants to solve biology it needs scientists help",
-    "aiSummary": "Anthropic设1亿美元计划，资助科学家验证Claude的生物学猜想。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude"
     ]
   }
 ]
