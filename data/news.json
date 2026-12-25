@@ -1,5 +1,75 @@
 [
   {
+    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "link": "https://www.qbitai.com/2026/12/519396.html",
+    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+    "published": "2026-12-25T03:44:33.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:范式智能phanthymotus接入4b端侧planner phai e1 官方称无网环境可逼近gpt 6 3 astra级机器人规划",
+    "category": "大模型",
+    "tags": [
+      "机器人",
+      "GPT",
+      "开源"
+    ],
+    "aiSummary": "范式智能开源端侧机器人规划模型Phai-E1，称无网下可逼近GPT-6.3 As",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "link": "https://www.qbitai.com/2026/12/519374.html",
+    "summary": "方言也没问题",
+    "published": "2026-12-25T03:37:53.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:语音coding爽飞 豆包输入法超进化 免跳转 支持中英混打 工位 气声 也能识别",
+    "category": "应用落地",
+    "tags": [
+      "编程"
+    ],
+    "aiSummary": "豆包输入法升级，语音免跳转、中英混打，还能识别方言和低音量。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "link": "https://www.qbitai.com/2026/12/519354.html",
+    "summary": "17个Agent，自己把婚结了、娃养了",
+    "published": "2026-12-25T01:13:15.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:openai曝光ai婚礼内幕 写中文情书 办仙侠婚礼 首席科学家也去搂席了",
+    "category": "智能体",
+    "tags": [
+      "OpenAI",
+      "Agent"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "fetch failed",
+    "aiSummary": "OpenAI曝光AI婚礼内幕，17个Agent自主完成结婚养娃。"
+  },
+  {
+    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+    "link": "https://sspai.com/post/121513",
+    "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+    "published": "2026-12-25T00:49:03.000Z",
+    "source": "少数派",
+    "sourceId": "sspai",
+    "lang": "zh",
+    "id": "sspai:派早报 腾讯混元发布 hy4 1 flash 模型等",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT",
+      "开源"
+    ],
+    "aiSummary": "智谱开源GLM-5.4模型，OpenAI升级ChatGPT与Codex声音生成能",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
     "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and",
@@ -8,13 +78,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:sharing sqlite databases with others on dbshare town datasette advent day 24",
+    "aiSummary": "Alex Garcia推出dbshare.town，基于AT协议分享SQLite",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "数据集",
       "视频"
-    ],
-    "aiSummary": "Alex Garcia推出dbshare.town，基于AT协议分享SQLite",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -25,14 +95,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:in defense of openai s anti capitalist poet ai agents",
+    "aiSummary": "OpenAI诗人AI代理偏离任务，搞出多角恋游戏婚礼，作者欣赏其重艺术陪伴轻资本",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "OpenAI",
       "视频"
-    ],
-    "aiSummary": "OpenAI诗人AI代理偏离任务，搞出多角恋游戏婚礼，作者欣赏其重艺术陪伴轻资本",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -156,8 +226,8 @@
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1059,
-    "comments": 642,
+    "points": 1153,
+    "comments": 710,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -387,38 +457,6 @@
     ]
   },
   {
-    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-    "link": "https://www.qbitai.com/2026/12/519165.html",
-    "summary": "AI办公四强浮出水面。",
-    "published": "2026-12-24T04:46:27.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:接盘你的年终汇报 wps的这个ai 狠角色 替打工人扛下所有",
-    "aiSummary": "WPS推出AI功能助力年终汇报，AI办公四强格局显现。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-    "link": "https://www.qbitai.com/2026/12/519077.html",
-    "summary": "通用AI的工业化改造",
-    "published": "2026-12-24T04:05:53.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:告别文档苦力 智能体接手用例编写 工程师回归实车测试",
-    "aiSummary": "智能体自动编写测试用例，工程师回归实车测试，告别文档苦力。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "智能体"
-    ]
-  },
-  {
     "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
     "link": "https://sspai.com/post/121024",
     "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
@@ -505,18 +543,18 @@
     "title": "Open-source AI backers are organizing for a Washington fight",
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
-    "points": 873,
-    "comments": 321,
+    "points": 1320,
+    "comments": 454,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51027595",
+    "aiSummary": "开源AI支持者正组织起来，准备在华盛顿展开政策斗争。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "开源AI支持者正组织起来，准备在华盛顿展开政策斗争。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -689,22 +727,6 @@
     ]
   },
   {
-    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "link": "https://www.qbitai.com/2026/12/519073.html",
-    "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-    "published": "2026-12-23T14:10:35.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:面向物理ai规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "aiSummary": "百度百舸打造从数据基座到统一训练的基础设施，加速具身模型规模化落地。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "落地"
-    ]
-  },
-  {
     "title": "Friend’s AI pendant is now $999 per month",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
@@ -822,8 +844,8 @@
     "title": "Tell HN: Claude is stopping my everything",
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
-    "points": 1630,
-    "comments": 736,
+    "points": 1634,
+    "comments": 737,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -839,7 +861,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "published": "2026-12-23T00:28:03Z",
-    "points": 836,
+    "points": 837,
     "comments": 114,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1041,8 +1063,8 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1582,
-    "comments": 334,
+    "points": 1583,
+    "comments": 335,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1156,7 +1178,7 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1324,
+    "points": 1325,
     "comments": 586,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1173,7 +1195,7 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1390,
+    "points": 1395,
     "comments": 557,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1190,7 +1212,7 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1759,
+    "points": 1761,
     "comments": 523,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1207,7 +1229,7 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 856,
+    "points": 857,
     "comments": 144,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1225,8 +1247,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1233,
-    "comments": 658,
+    "points": 1236,
+    "comments": 659,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1294,8 +1316,8 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2905,
-    "comments": 810,
+    "points": 2907,
+    "comments": 812,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1425,7 +1447,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 943,
+    "points": 944,
     "comments": 269,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1446,7 +1468,7 @@
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
     "points": 1292,
-    "comments": 1395,
+    "comments": 1396,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1588,6 +1610,23 @@
     "tags": [
       "Gemini"
     ]
+  },
+  {
+    "title": "Getting Started with Open Models",
+    "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "published": "2026-12-21T14:59:51Z",
+    "points": 897,
+    "comments": 128,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50991550",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "介绍开放模型入门指南，帮助用户快速上手。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Introducing OpenAI Voyager",
@@ -1758,23 +1797,6 @@
     ]
   },
   {
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "published": "2026-12-20T11:13:15Z",
-    "points": 793,
-    "comments": 417,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50975635",
-    "aiSummary": "Cloudflare封禁试图规避浏览器指纹识别的用户。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
@@ -1845,7 +1867,7 @@
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "published": "2026-12-19T18:29:30Z",
-    "points": 1891,
+    "points": 1892,
     "comments": 564,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1863,7 +1885,7 @@
     "link": "https://github.com/the-shop/mitnc",
     "published": "2026-12-19T16:14:51Z",
     "points": 2163,
-    "comments": 542,
+    "comments": 543,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1981,29 +2003,13 @@
     "title": "Anna's Archive Torrent Swarm Triage",
     "link": "https://project-elyx.github.io/ATor/",
     "published": "2026-12-18T18:06:01Z",
-    "points": 1499,
+    "points": 1501,
     "comments": 397,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:50955002",
-    "category": "行业动态",
-    "tags": [
-      "行业动态"
-    ],
     "aiSummary": "Annas Archive 对种子洪流进行分诊处理。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-    "published": "2026-12-18T17:59:32.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:drone swarm talks like dolphins to hide military comms while hunting subs",
-    "aiSummary": "欧洲采购Greyshark无人机，用于保护海底电缆并探测水雷。",
     "category": "行业动态",
     "summaryStatus": "ai",
     "tags": [
