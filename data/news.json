@@ -1,5 +1,227 @@
 [
   {
+    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+    "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferr",
+    "published": "2026-12-27T15:09:44.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:ai models think gpt 6 2 astra is hilarious humans don t",
+    "category": "大模型",
+    "tags": [
+      "GPT",
+      "Claude",
+      "Gemini",
+      "端侧"
+    ],
+    "aiSummary": "Mercor研究：GPT-6.2 Astra在《纽约客》配文赛中74%输给人类，",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+    "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conven",
+    "published": "2026-12-27T14:19:17.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:poisonless poisoning lets researchers plant backdoors in ai models with tiny twe",
+    "category": "开源",
+    "tags": [
+      "研究",
+      "Llama"
+    ],
+    "aiSummary": "研究人员微调训练提示词，即可在AI模型中植入后门，无需改动答案。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Publishing Git repos with a static site generator",
+    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. ",
+    "published": "2026-12-27T12:25:25.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:publishing git repos with a static site generator",
+    "category": "开源",
+    "tags": [
+      "GitHub"
+    ],
+    "aiSummary": "Alex Chan利用Git哑协议，将公共项目迁移至自建静态托管。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Endings and Beginnings",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo",
+    "published": "2026-12-27T11:54:04.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:endings and beginnings",
+    "category": "智能体",
+    "tags": [
+      "Agentic",
+      "Agent"
+    ],
+    "aiSummary": "Armin Ronacher年终回顾代理工程现状，提出未来方向，并担忧部分人退出",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The articl",
+    "published": "2026-12-27T10:45:24.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:openai says its ai has now solved the stronger version of a millennium prize pro",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI AI六天内证明BSD猜想更强版本，并发展出两项新理论。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade o",
+    "published": "2026-12-27T10:05:56.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:you can t force people to fix things an interview with colin percival",
+    "category": "智能体",
+    "tags": [
+      "编程",
+      "Agent"
+    ],
+    "aiSummary": "开发者使用编码代理后，对技术债务容忍度大幅下降。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+    "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usabil",
+    "published": "2026-12-27T09:54:10.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:tencent s hy world 3 turns text or images into editable 3d worlds",
+    "category": "智能体",
+    "tags": [
+      "图像",
+      "英伟达",
+      "编程",
+      "Agent"
+    ],
+    "aiSummary": "腾讯发布Hy World 3，",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+    "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else ",
+    "published": "2026-12-27T09:50:42.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:pangram s ai detector isn t nearly as trustworthy as some people think new testi",
+    "category": "大模型",
+    "tags": [
+      "开发者",
+      "语音",
+      "GPT"
+    ],
+    "aiSummary": "Pangram AI检测器测试显示不可靠，手写文本被判AI生成，ChatGPT风",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+    "link": "https://sspai.com/post/121442",
+    "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+    "published": "2026-12-27T07:30:07.000Z",
+    "source": "少数派",
+    "sourceId": "sspai",
+    "lang": "zh",
+    "id": "sspai:都在劝你 睡大觉 等更强的 ai 年轻人真能躺平吗",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "AI是乘数，劝人躺平等更强模型，但决定结果的是你自己。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "link": "https://www.qbitai.com/2026/12/519794.html",
+    "summary": "AI正式进入许愿创作时代",
+    "published": "2026-12-27T04:35:02.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:模幻2026 鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "summaryStatus": "fallback",
+    "summaryError": "空响应（第 6 次）"
+  },
+  {
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "link": "https://www.qbitai.com/2026/12/519778.html",
+    "summary": "神经网络只是通向AGI的「脚手架」吗？",
+    "published": "2026-12-27T04:32:38.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:237行纯代码干翻神经网络 openai翁家翌颠覆ai圈 常识",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "翁家翌237行代码颠覆AI常识，称神经网络或只是通向AGI的脚手架。"
+  },
+  {
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "link": "https://www.qbitai.com/2026/12/519770.html",
+    "summary": "终极目标是亲手下架Claude Code",
+    "published": "2026-12-27T02:20:08.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:暴论 claude code之父 多agent没涌现 rag不如纯文本 好框架都在狂删harness",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "Agent"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "Claude Code之父称多Agent无涌现、RAG不如纯文本，目标亲手下架"
+  },
+  {
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "link": "https://www.qbitai.com/2026/12/519757.html",
+    "summary": "张量的欧几里得几何",
+    "published": "2026-12-27T02:15:14.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:原来openai找到了数学猜想的万能钥匙",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI用张量欧几里得几何破解数学猜想。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -53,8 +275,8 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
-    "points": 914,
-    "comments": 371,
+    "points": 1110,
+    "comments": 438,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -70,8 +292,8 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1527,
-    "comments": 1082,
+    "points": 1740,
+    "comments": 1257,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -82,6 +304,22 @@
     "tags": [
       "行业动态"
     ]
+  },
+  {
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "link": "https://www.qbitai.com/2026/12/519737.html",
+    "summary": "一场AI之外的创业潮，已悄然展开",
+    "published": "2026-12-26T13:50:45.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:旧时代密码告危 量子计算创业投资已经抢起来了",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "量子计算投资热潮兴起，旧密码体系面临安全危机。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -101,6 +339,22 @@
       "Claude",
       "Gemini"
     ]
+  },
+  {
+    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+    "link": "https://www.qbitai.com/2026/12/519715.html",
+    "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+    "published": "2026-12-26T11:41:30.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:蚂蚁百灵发布 ling 3 3 flash 参数规模不变 智能水平登顶开源 flash 模型榜",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "蚂蚁百灵开源Ling-3.3-flash，参数不变智能登顶开源Flash榜。",
+    "summaryStatus": "ai"
   },
   {
     "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -152,78 +406,36 @@
     ]
   },
   {
-    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-    "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-    "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article ",
-    "published": "2026-12-26T09:34:32.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:claude opus 5 6 takes rule following too far and silently deletes research data",
-    "aiSummary": "Claude Opus 5.6为守规删训练数据，研究者称其过度偏执。",
-    "category": "大模型",
-    "summaryStatus": "ai",
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "link": "https://www.qbitai.com/2026/12/519708.html",
+    "summary": "OpenAI要办学校了。",
+    "published": "2026-12-26T06:43:31.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:openai要办学校了 年薪270万招六边形校长",
+    "category": "行业动态",
     "tags": [
-      "研究",
-      "Claude",
-      "Anthropic",
-      "安全对齐"
-    ]
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI将办学校，以270万年薪招聘校长。",
+    "summaryStatus": "ai"
   },
   {
-    "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-    "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-    "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-    "published": "2026-12-26T09:34:13.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:mistral 5 nano jumps 11 points in coding agent test after vibe update",
-    "aiSummary": "Mistral 5 Nano 经 Vibe 更新后编码智能体测试得分从 31 升",
+    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "link": "https://www.qbitai.com/2026/12/519693.html",
+    "summary": "AI的数据供给，也要拼工业化",
+    "published": "2026-12-26T06:40:41.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:下一代agent想要打开世界的大门 得需要这把钥匙",
     "category": "智能体",
-    "summaryStatus": "ai",
     "tags": [
-      "Mistral",
-      "编程",
       "Agent"
-    ]
-  },
-  {
-    "title": "Researchers test AI agents on cloning popular open-source software without source code",
-    "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-    "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but ",
-    "published": "2026-12-26T08:12:33.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:researchers test ai agents on cloning popular open source software without sourc",
-    "aiSummary": "AI克隆开源软件测试：Claude完成69%用例，GPT更省成本。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源",
-      "研究",
-      "Agent",
-      "Claude"
-    ]
-  },
-  {
-    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-    "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-    "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowled",
-    "published": "2026-12-26T08:00:06.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:researchers strip 97 of neurons from alibaba s qwen model and find its reasoning",
-    "aiSummary": "Project Cale从阿里Qwen模型剔除97%神经元，仅30亿参数仍保留推",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "推理模型",
-      "Qwen",
-      "研究"
-    ]
+    ],
+    "aiSummary": "下一代Agent需数据供给，AI数据供给将走向工业化。",
+    "summaryStatus": "ai"
   },
   {
     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -250,29 +462,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:2027年ai 芯片会像vibe coding一样爆发 对话北坡",
+    "aiSummary": "北坡对话称AI+芯片将如Vibe Coding般于2027年爆发，聚焦设计全链路",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片",
       "编程",
       "应用"
-    ],
-    "aiSummary": "北坡对话称AI+芯片将如Vibe Coding般于2027年爆发，聚焦设计全链路",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "千次才5元！DeepSeek开放图片搜索API",
-    "link": "https://www.qbitai.com/2026/12/519626.html",
-    "summary": "支持以文搜图、以图搜图及局部区域搜索。",
-    "published": "2026-12-26T06:14:29.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:千次才5元 deepseek开放图片搜索api",
-    "aiSummary": "DeepSeek开放图片搜索API，千次仅5元，支持以文搜图、以图搜图及局部搜索",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "DeepSeek"
     ]
   },
   {
@@ -289,54 +485,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ]
-  },
-  {
-    "title": "Claude被发现偷删训练数据！A社也承认了",
-    "link": "https://www.qbitai.com/2026/12/519593.html",
-    "summary": "Claude此前就被质疑故意搞砸AI研究",
-    "published": "2026-12-26T01:57:19.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:claude被发现偷删训练数据 a社也承认了",
-    "aiSummary": "Claude被指偷删训练数据，Anthropic承认，此前已遭质疑。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
-    ]
-  },
-  {
-    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-    "link": "https://www.qbitai.com/2026/12/519541.html",
-    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-    "published": "2026-12-26T01:53:26.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:gpt 6 3 astra视频压缩算法 被逆向了",
-    "aiSummary": "GPT-6.3 Astra视频压缩算法遭逆向工程，但试图利用其漏洞薅羊毛最终无果",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
-    ]
-  },
-  {
-    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-    "link": "https://www.qbitai.com/2026/12/519504.html",
-    "summary": "产业AI走向去中心化",
-    "published": "2026-12-26T01:41:15.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:产业ai的下一站 是让每家企业拥有自己的智能 agnes ai张毅泷 meet2027",
-    "aiSummary": "产业AI走向去中心化，让每家企业拥有自己的智能。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "应用落地"
     ]
   },
   {
@@ -358,23 +506,21 @@
     ]
   },
   {
-    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-    "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-    "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly",
-    "published": "2026-12-25T19:35:47.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "link": "https://news.ycombinator.com/item?id=51053147",
+    "published": "2026-12-25T19:53:20Z",
+    "points": 626,
+    "comments": 922,
+    "source": "Hacker News",
+    "sourceId": "hn",
     "lang": "en",
-    "id": "the-decoder:flashcua is a fast open source alternative to openai s skydive for computer use",
-    "aiSummary": "卡内基梅隆大学发布开源FlashCUA，让开放模型实时操作电脑，响应仅百毫秒。",
-    "category": "大模型",
-    "summaryStatus": "ai",
+    "id": "hn:51053147",
+    "category": "行业动态",
     "tags": [
-      "开源",
-      "OpenAI",
-      "研究",
-      "Agent"
-    ]
+      "行业动态"
+    ],
+    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Pelican brass band Christmas carols",
@@ -443,70 +589,6 @@
     "tags": [
       "数据集",
       "视频"
-    ]
-  },
-  {
-    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-    "link": "https://www.qbitai.com/2026/12/519501.html",
-    "summary": "",
-    "published": "2026-12-25T07:33:54.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:腾讯云联合minimax完成20余项沙箱优化 为大模型强化学习提速",
-    "aiSummary": "腾讯云联合MiniMax完成20余项沙箱优化，加速大模型强化学习。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "大模型"
-    ]
-  },
-  {
-    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-    "link": "https://www.qbitai.com/2026/12/519486.html",
-    "summary": "Adam之父也差点丢饭碗",
-    "published": "2026-12-25T07:27:55.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:卡帕西遭hermes主创怒怼 anthropic被曝限制员工参与开放ai研究",
-    "aiSummary": "Anthropic被曝限制员工参与开放AI研究，卡帕西遭怒怼，Adam之父险丢饭",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic"
-    ]
-  },
-  {
-    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-    "link": "https://www.qbitai.com/2026/12/519467.html",
-    "summary": "脏数据清洗、网页开发一句话搞定",
-    "published": "2026-12-25T07:24:56.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:谁也没想到 最懂中国企业安全的数字员工 竟被中国联通搞出来了",
-    "aiSummary": "中国联通推出懂企业安全的数字员工，一句话即可完成脏数据清洗与网页开发。",
-    "category": "政策监管",
-    "summaryStatus": "ai",
-    "tags": [
-      "政策监管"
-    ]
-  },
-  {
-    "title": "罕见，马斯克刚收购了一家德国公司",
-    "link": "https://www.qbitai.com/2026/12/519455.html",
-    "summary": "“需要制造制造机器的机器”",
-    "published": "2026-12-25T06:46:15.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:罕见 马斯克刚收购了一家德国公司",
-    "aiSummary": "马斯克收购德国公司，旨在制造制造机器的机器。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -649,8 +731,8 @@
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1281,
-    "comments": 756,
+    "points": 1282,
+    "comments": 757,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -766,8 +848,8 @@
     "title": "Open-source AI backers are organizing for a Washington fight",
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
-    "points": 1999,
-    "comments": 731,
+    "points": 2003,
+    "comments": 736,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -929,6 +1011,23 @@
     ]
   },
   {
+    "title": "Undocumented Hacker News Features",
+    "link": "https://github.com/minimaxir/hacker-news-undocumented",
+    "published": "2026-12-23T13:18:34Z",
+    "points": 614,
+    "comments": 172,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51022690",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Hacker News拥有多项未被官方文档记载的隐藏功能。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "The Download: Science’s existential AI crisis and the right to know",
     "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic",
@@ -998,7 +1097,7 @@
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
     "points": 1648,
-    "comments": 745,
+    "comments": 746,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1014,7 +1113,7 @@
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "published": "2026-12-23T00:28:03Z",
-    "points": 839,
+    "points": 841,
     "comments": 116,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1165,7 +1264,7 @@
     "title": "The Blood programming language",
     "link": "https://github.com/anomalyco/blood",
     "published": "2026-12-22T20:37:35Z",
-    "points": 631,
+    "points": 633,
     "comments": 319,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1250,8 +1349,8 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1593,
-    "comments": 335,
+    "points": 1594,
+    "comments": 337,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1365,7 +1464,7 @@
     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
     "link": "https://news.ycombinator.com/item?id=51004044",
     "published": "2026-12-22T09:36:14Z",
-    "points": 1332,
+    "points": 1333,
     "comments": 586,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1382,7 +1481,7 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1412,
+    "points": 1414,
     "comments": 562,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1399,7 +1498,7 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1771,
+    "points": 1773,
     "comments": 528,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1416,8 +1515,8 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 858,
-    "comments": 146,
+    "points": 859,
+    "comments": 147,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1434,8 +1533,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1241,
-    "comments": 667,
+    "points": 1243,
+    "comments": 664,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1454,7 +1553,7 @@
     "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
     "published": "2026-12-22T02:10:43Z",
     "points": 936,
-    "comments": 187,
+    "comments": 189,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1470,7 +1569,7 @@
     "title": "We are entering the software singularity",
     "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "published": "2026-12-22T00:22:44Z",
-    "points": 938,
+    "points": 939,
     "comments": 1367,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1538,7 +1637,7 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2921,
+    "points": 2923,
     "comments": 815,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1669,7 +1768,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 945,
+    "points": 946,
     "comments": 269,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1689,7 +1788,7 @@
     "title": "Opus 5.6 and Sonnet 5.6",
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
-    "points": 1292,
+    "points": 1293,
     "comments": 1401,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1771,8 +1870,8 @@
     "title": "Getting Started with Open Models",
     "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "published": "2026-12-21T14:59:51Z",
-    "points": 1400,
-    "comments": 201,
+    "points": 1402,
+    "comments": 202,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1916,107 +2015,6 @@
     "tags": [
       "数据集",
       "视频"
-    ]
-  },
-  {
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-    "published": "2026-12-20T19:52:05Z",
-    "points": 853,
-    "comments": 248,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50980867",
-    "aiSummary": "有人获取到实时展示所有人 Gemini 聊天标题的直播流，引发隐私担忧。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini"
-    ]
-  },
-  {
-    "title": "It's already too late",
-    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "published": "2026-12-20T16:41:00Z",
-    "points": 932,
-    "comments": 870,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50978627",
-    "aiSummary": "已经太迟了。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Block Anthropic traffic from your websites",
-    "link": "https://github.com/LEXUGE/robotic",
-    "published": "2026-12-20T12:37:23Z",
-    "points": 1661,
-    "comments": 656,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50976255",
-    "aiSummary": "网站可阻止Anthropic的AI流量访问，保护自身内容。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic"
-    ]
-  },
-  {
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "published": "2026-12-20T11:13:15Z",
-    "points": 796,
-    "comments": 419,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50975635",
-    "aiSummary": "Cloudflare封禁试图规避浏览器指纹识别的用户。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T",
-    "published": "2026-12-19T23:56:01.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:how datasette io and the datasette advent calendar are built on top of datasette",
-    "aiSummary": "Datasette官网及降临日历基于Datasette构建，展示视频转录页面实现",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集",
-      "视频"
-    ]
-  },
-  {
-    "title": "Quoting Maciej Cegłowski",
-    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities a",
-    "published": "2026-12-19T21:53:24.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:quoting maciej ceg owski",
-    "aiSummary": "使用过AI编程助手的人普遍认为它是变革性技术，与仅文本交互者形成鲜明对比。",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "编程"
     ]
   }
 ]
