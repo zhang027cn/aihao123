@@ -5,8 +5,8 @@
     "fullName": "browser-use/browser-use",
     "url": "https://github.com/browser-use/browser-use",
     "description": "Stealth browser infrastructure for AI agents.",
-    "stars": 124432,
-    "forks": 13988,
+    "stars": 124448,
+    "forks": 13993,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-26T16:58:17Z",
@@ -21,7 +21,7 @@
       "cdp",
       "cloud-browser"
     ],
-    "heat": 97246,
+    "heat": 81258,
     "source": "github",
     "official": false,
     "deploy": "stdio",
@@ -42,8 +42,8 @@
     "fullName": "unclecode/crawl4ai",
     "url": "https://github.com/unclecode/crawl4ai",
     "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-    "stars": 89463,
-    "forks": 9403,
+    "stars": 89469,
+    "forks": 9405,
     "license": "Apache-2.0",
     "openSource": true,
     "pushedAt": "2026-12-25T15:59:14Z",
@@ -58,7 +58,7 @@
       "markdown",
       "mcp"
     ],
-    "heat": 38552,
+    "heat": 34779,
     "source": "github",
     "official": false,
     "deploy": "stdio",
@@ -205,11 +205,11 @@
     "fullName": "morluto/rea",
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 511717,
-    "forks": 121539,
+    "stars": 511913,
+    "forks": 121567,
     "license": "MIT",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:40:35Z",
+    "pushedAt": "2026-12-27T05:42:51Z",
     "archived": false,
     "topics": [
       "agent-skills",
@@ -221,7 +221,7 @@
       "cpp",
       "dsh-plugin"
     ],
-    "heat": 511622,
+    "heat": 511621,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -232,8 +232,8 @@
     "fullName": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 329736,
-    "forks": 48040,
+    "stars": 329869,
+    "forks": 48066,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-23T12:51:01Z",
@@ -248,7 +248,7 @@
       "mcp",
       "productivity"
     ],
-    "heat": 74077,
+    "heat": 70137,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -259,8 +259,8 @@
     "fullName": "Graphify-Labs/graphify",
     "url": "https://github.com/Graphify-Labs/graphify",
     "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-    "stars": 165264,
-    "forks": 15982,
+    "stars": 165333,
+    "forks": 15992,
     "license": "Apache-2.0",
     "openSource": true,
     "pushedAt": "2026-12-26T19:17:04Z",
@@ -275,7 +275,7 @@
       "codex",
       "cursor"
     ],
-    "heat": 139677,
+    "heat": 115203,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -286,8 +286,8 @@
     "fullName": "farion1231/cc-switch",
     "url": "https://github.com/farion1231/cc-switch",
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-    "stars": 164253,
-    "forks": 10645,
+    "stars": 164300,
+    "forks": 10646,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-26T14:30:26Z",
@@ -302,7 +302,7 @@
       "grokbuild",
       "hermes"
     ],
-    "heat": 118832,
+    "heat": 100539,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -313,7 +313,7 @@
     "fullName": "Snailclimb/JavaGuide",
     "url": "https://github.com/Snailclimb/JavaGuide",
     "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-    "stars": 159994,
+    "stars": 159992,
     "forks": 46034,
     "license": "Apache-2.0",
     "openSource": true,
@@ -329,7 +329,7 @@
       "mcp",
       "mysql"
     ],
-    "heat": 104873,
+    "heat": 90007,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -340,8 +340,8 @@
     "fullName": "Panniantong/Agent-Reach",
     "url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 125097,
-    "forks": 11358,
+    "stars": 125399,
+    "forks": 11375,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-24T13:38:02Z",
@@ -356,7 +356,7 @@
       "cli",
       "cursor"
     ],
-    "heat": 36593,
+    "heat": 34163,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -367,11 +367,11 @@
     "fullName": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 124583,
-    "forks": 20801,
+    "stars": 124629,
+    "forks": 20806,
     "license": "MIT",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:40:44Z",
+    "pushedAt": "2026-12-27T05:40:47Z",
     "archived": false,
     "topics": [
       "acpx",
@@ -383,7 +383,7 @@
       "ai-governance",
       "ai-tools"
     ],
-    "heat": 124573,
+    "heat": 124379,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -394,11 +394,11 @@
     "fullName": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 114424,
-    "forks": 10910,
+    "stars": 114532,
+    "forks": 10932,
     "license": "Apache-2.0",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:40:40Z",
+    "pushedAt": "2026-12-27T05:23:44Z",
     "archived": false,
     "topics": [
       "agent-skills",
@@ -410,7 +410,7 @@
       "claude-code",
       "ffmpeg"
     ],
-    "heat": 114409,
+    "heat": 112968,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -421,8 +421,8 @@
     "fullName": "D4Vinci/Scrapling",
     "url": "https://github.com/D4Vinci/Scrapling",
     "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-    "stars": 110656,
-    "forks": 11684,
+    "stars": 110686,
+    "forks": 11685,
     "license": "BSD-3-Clause",
     "openSource": true,
     "pushedAt": "2026-12-26T16:04:24Z",
@@ -437,7 +437,7 @@
       "data",
       "data-extraction"
     ],
-    "heat": 84023,
+    "heat": 70548,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -448,11 +448,11 @@
     "fullName": "ruvnet/RuView",
     "url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "stars": 110512,
-    "forks": 14219,
+    "stars": 110527,
+    "forks": 14222,
     "license": "MIT",
     "openSource": true,
-    "pushedAt": "2026-12-26T18:09:54Z",
+    "pushedAt": "2026-12-27T00:23:48Z",
     "archived": false,
     "topics": [
       "claude",
@@ -464,7 +464,7 @@
       "iot",
       "mcp"
     ],
-    "heat": 89860,
+    "heat": 90438,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -475,8 +475,8 @@
     "fullName": "punkpeye/awesome-mcp-servers",
     "url": "https://github.com/punkpeye/awesome-mcp-servers",
     "description": "A collection of MCP servers.",
-    "stars": 99613,
-    "forks": 23966,
+    "stars": 99627,
+    "forks": 23987,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-23T01:38:15Z",
@@ -485,7 +485,7 @@
       "ai",
       "mcp"
     ],
-    "heat": 20253,
+    "heat": 19269,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -496,11 +496,11 @@
     "fullName": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude ",
-    "stars": 96739,
-    "forks": 15492,
+    "stars": 96794,
+    "forks": 15505,
     "license": "MIT",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:35:55Z",
+    "pushedAt": "2026-12-27T01:47:04Z",
     "archived": false,
     "topics": [
       "a2a",
@@ -512,7 +512,7 @@
       "cline",
       "codex"
     ],
-    "heat": 96409,
+    "heat": 83134,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -523,11 +523,11 @@
     "fullName": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": 96240,
-    "forks": 14738,
+    "stars": 96249,
+    "forks": 14740,
     "license": "AGPL-3.0",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:31:06Z",
+    "pushedAt": "2026-12-27T04:39:29Z",
     "archived": false,
     "topics": [
       "agent",
@@ -539,7 +539,7 @@
       "mcp-server",
       "monitoring"
     ],
-    "heat": 95593,
+    "heat": 92142,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -550,11 +550,11 @@
     "fullName": "career-ops-hq/career-ops",
     "url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps inte",
-    "stars": 90834,
-    "forks": 16402,
+    "stars": 90866,
+    "forks": 16407,
     "license": "MIT",
     "openSource": true,
-    "pushedAt": "2026-12-26T23:39:05Z",
+    "pushedAt": "2026-12-27T02:32:51Z",
     "archived": false,
     "topics": [
       "agent-skills",
@@ -566,7 +566,7 @@
       "claude-code-plugin",
       "claude-plugin"
     ],
-    "heat": 90723,
+    "heat": 80234,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -577,8 +577,8 @@
     "fullName": "ruvnet/ruflo",
     "url": "https://github.com/ruvnet/ruflo",
     "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and nativ",
-    "stars": 85347,
-    "forks": 10024,
+    "stars": 85366,
+    "forks": 10028,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-26T07:27:56Z",
@@ -593,7 +593,7 @@
       "claude",
       "claude-code"
     ],
-    "heat": 50934,
+    "heat": 44286,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -604,8 +604,8 @@
     "fullName": "rohitg00/ai-engineering-from-scratch",
     "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-    "stars": 84325,
-    "forks": 15256,
+    "stars": 84343,
+    "forks": 15258,
     "license": "MIT",
     "openSource": true,
     "pushedAt": "2026-12-26T14:36:32Z",
@@ -620,7 +620,7 @@
       "course",
       "deep-learning"
     ],
-    "heat": 61194,
+    "heat": 51746,
     "source": "github",
     "official": false,
     "deploy": "stdio"
@@ -631,7 +631,7 @@
     "fullName": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-    "stars": 82635,
+    "stars": 82642,
     "forks": 6574,
     "license": "Apache-2.0",
     "openSource": true,
@@ -647,7 +647,7 @@
       "context-window",
       "cursor"
     ],
-    "heat": 77650,
+    "heat": 62790,
     "source": "github",
     "official": false,
     "deploy": "stdio"
