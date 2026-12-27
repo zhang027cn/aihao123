@@ -1,5 +1,55 @@
 [
   {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "published": "2026-12-27T19:32:22.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:google says it s adding guardrails to prevent gemini from weakening cryptography",
+    "category": "大模型",
+    "tags": [
+      "Gemini",
+      "安全对齐"
+    ],
+    "aiSummary": "谷歌为Gemini添加护栏，防止其削弱加密技术。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+    "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant enc",
+    "published": "2026-12-27T18:35:03.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:google deepmind rolls out new safeguards to stop gemini from helping break encry",
+    "category": "大模型",
+    "tags": [
+      "Gemini",
+      "政策"
+    ],
+    "aiSummary": "谷歌Deepmind为Gemini新模型",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "published": "2026-12-27T17:00:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:asia pacific ends 2026 on high cyber alert",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "亚太2026年末网络警戒升级，疑AI攻击中国支付业，多起数据泄露危及数百万人。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
     "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
     "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferr",
@@ -8,15 +58,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:ai models think gpt 6 2 astra is hilarious humans don t",
+    "aiSummary": "Mercor研究：GPT-6.2 Astra在《纽约客》配文赛中74%输给人类，",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT",
       "Claude",
       "Gemini",
       "端侧"
-    ],
-    "aiSummary": "Mercor研究：GPT-6.2 Astra在《纽约客》配文赛中74%输给人类，",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
@@ -27,13 +77,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:poisonless poisoning lets researchers plant backdoors in ai models with tiny twe",
+    "aiSummary": "研究人员微调训练提示词，即可在AI模型中植入后门，无需改动答案。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "研究",
       "Llama"
-    ],
-    "aiSummary": "研究人员微调训练提示词，即可在AI模型中植入后门，无需改动答案。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Publishing Git repos with a static site generator",
@@ -44,12 +94,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:publishing git repos with a static site generator",
+    "aiSummary": "Alex Chan利用Git哑协议，将公共项目迁移至自建静态托管。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "GitHub"
-    ],
-    "aiSummary": "Alex Chan利用Git哑协议，将公共项目迁移至自建静态托管。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Endings and Beginnings",
@@ -60,13 +110,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:endings and beginnings",
+    "aiSummary": "Armin Ronacher年终回顾代理工程现状，提出未来方向，并担忧部分人退出",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agentic",
       "Agent"
-    ],
-    "aiSummary": "Armin Ronacher年终回顾代理工程现状，提出未来方向，并担忧部分人退出",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -77,12 +127,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:openai says its ai has now solved the stronger version of a millennium prize pro",
+    "aiSummary": "OpenAI AI六天内证明BSD猜想更强版本，并发展出两项新理论。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI AI六天内证明BSD猜想更强版本，并发展出两项新理论。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -93,13 +143,13 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:you can t force people to fix things an interview with colin percival",
+    "aiSummary": "开发者使用编码代理后，对技术债务容忍度大幅下降。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "编程",
       "Agent"
-    ],
-    "aiSummary": "开发者使用编码代理后，对技术债务容忍度大幅下降。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
@@ -110,15 +160,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:tencent s hy world 3 turns text or images into editable 3d worlds",
+    "aiSummary": "腾讯发布Hy World 3，",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "图像",
       "英伟达",
       "编程",
       "Agent"
-    ],
-    "aiSummary": "腾讯发布Hy World 3，",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
@@ -129,14 +179,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:pangram s ai detector isn t nearly as trustworthy as some people think new testi",
+    "aiSummary": "Pangram AI检测器测试显示不可靠，手写文本被判AI生成，ChatGPT风",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "开发者",
       "语音",
       "GPT"
-    ],
-    "aiSummary": "Pangram AI检测器测试显示不可靠，手写文本被判AI生成，ChatGPT风",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
@@ -147,12 +197,12 @@
     "sourceId": "sspai",
     "lang": "zh",
     "id": "sspai:都在劝你 睡大觉 等更强的 ai 年轻人真能躺平吗",
+    "aiSummary": "AI是乘数，劝人躺平等更强模型，但决定结果的是你自己。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI是乘数，劝人躺平等更强模型，但决定结果的是你自己。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -179,13 +229,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:237行纯代码干翻神经网络 openai翁家翌颠覆ai圈 常识",
+    "aiSummary": "翁家翌237行代码颠覆AI常识，称神经网络或只是通向AGI的脚手架。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "翁家翌237行代码颠覆AI常识，称神经网络或只是通向AGI的脚手架。"
+    ]
   },
   {
     "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
@@ -196,14 +245,13 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:暴论 claude code之父 多agent没涌现 rag不如纯文本 好框架都在狂删harness",
+    "aiSummary": "Claude Code之父称多Agent无涌现、RAG不如纯文本，目标亲手下架",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "Agent"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Claude Code之父称多Agent无涌现、RAG不如纯文本，目标亲手下架"
+    ]
   },
   {
     "title": "原来OpenAI找到了数学猜想的万能钥匙！",
@@ -214,12 +262,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:原来openai找到了数学猜想的万能钥匙",
+    "aiSummary": "OpenAI用张量欧几里得几何破解数学猜想。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI用张量欧几里得几何破解数学猜想。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -275,8 +323,8 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
-    "points": 1110,
-    "comments": 438,
+    "points": 1155,
+    "comments": 453,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -289,11 +337,28 @@
     ]
   },
   {
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "published": "2026-12-26T15:33:02Z",
+    "points": 616,
+    "comments": 321,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51062162",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "使用Opus 5.6时，建议用其他提供商检查项目和技能。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1740,
-    "comments": 1257,
+    "points": 1792,
+    "comments": 1295,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -314,12 +379,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:旧时代密码告危 量子计算创业投资已经抢起来了",
+    "aiSummary": "量子计算投资热潮兴起，旧密码体系面临安全危机。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "量子计算投资热潮兴起，旧密码体系面临安全危机。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -349,12 +414,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:蚂蚁百灵发布 ling 3 3 flash 参数规模不变 智能水平登顶开源 flash 模型榜",
+    "aiSummary": "蚂蚁百灵开源Ling-3.3-flash，参数不变智能登顶开源Flash榜。",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "蚂蚁百灵开源Ling-3.3-flash，参数不变智能登顶开源Flash榜。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
@@ -390,22 +455,6 @@
     ]
   },
   {
-    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-    "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-    "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-    "published": "2026-12-26T09:48:43.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:tencent claims hy4 1 flash nearly matches deepseek on office work for far less",
-    "aiSummary": "腾讯发布Hy4.1 Flash开源模型，办公任务接近Deepseek且成本更低。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "DeepSeek"
-    ]
-  },
-  {
     "title": "OpenAI要办学校了，年薪270万招六边形校长",
     "link": "https://www.qbitai.com/2026/12/519708.html",
     "summary": "OpenAI要办学校了。",
@@ -414,12 +463,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:openai要办学校了 年薪270万招六边形校长",
+    "aiSummary": "OpenAI将办学校，以270万年薪招聘校长。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "OpenAI将办学校，以270万年薪招聘校长。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
@@ -430,12 +479,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:下一代agent想要打开世界的大门 得需要这把钥匙",
+    "aiSummary": "下一代Agent需数据供给，AI数据供给将走向工业化。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "下一代Agent需数据供给，AI数据供给将走向工业化。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -509,18 +558,18 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
-    "points": 626,
-    "comments": 922,
+    "points": 634,
+    "comments": 930,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51053147",
+    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Pelican brass band Christmas carols",
@@ -731,7 +780,7 @@
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1282,
+    "points": 1284,
     "comments": 757,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1011,21 +1060,38 @@
     ]
   },
   {
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "published": "2026-12-23T13:19:20Z",
+    "points": 604,
+    "comments": 190,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51022703",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "Claude 5.6取消保证JSON输出，失败时仍收费。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Undocumented Hacker News Features",
     "link": "https://github.com/minimaxir/hacker-news-undocumented",
     "published": "2026-12-23T13:18:34Z",
-    "points": 614,
+    "points": 615,
     "comments": 172,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51022690",
+    "aiSummary": "Hacker News拥有多项未被官方文档记载的隐藏功能。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Hacker News拥有多项未被官方文档记载的隐藏功能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -1096,7 +1162,7 @@
     "title": "Tell HN: Claude is stopping my everything",
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
-    "points": 1648,
+    "points": 1649,
     "comments": 746,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1264,7 +1330,7 @@
     "title": "The Blood programming language",
     "link": "https://github.com/anomalyco/blood",
     "published": "2026-12-22T20:37:35Z",
-    "points": 633,
+    "points": 634,
     "comments": 319,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1481,7 +1547,7 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1414,
+    "points": 1416,
     "comments": 562,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1499,7 +1565,7 @@
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
     "points": 1773,
-    "comments": 528,
+    "comments": 530,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1515,7 +1581,7 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 859,
+    "points": 860,
     "comments": 147,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1549,28 +1615,11 @@
     ]
   },
   {
-    "title": "Kimi K3.2 Flash",
-    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "published": "2026-12-22T02:10:43Z",
-    "points": 936,
-    "comments": 189,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51000756",
-    "aiSummary": "Kimi发布新模型K3.2 Flash，具体信息待进一步披露。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "We are entering the software singularity",
     "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "published": "2026-12-22T00:22:44Z",
-    "points": 939,
-    "comments": 1367,
+    "points": 940,
+    "comments": 1368,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1637,7 +1686,7 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2923,
+    "points": 2924,
     "comments": 815,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1749,27 +1798,11 @@
     ]
   },
   {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "published": "2026-12-21T20:14:47.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:google blames editorial lapse for deleted blog post on ai search and traffic dec",
-    "aiSummary": "谷歌称删除AI搜索致流量下降的博客系编辑失误，措辞过宽。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
     "points": 946,
-    "comments": 269,
+    "comments": 270,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1789,7 +1822,7 @@
     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "published": "2026-12-21T19:36:02Z",
     "points": 1293,
-    "comments": 1401,
+    "comments": 1402,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1799,22 +1832,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "summary": "Pricing will remain the same for both models.",
-    "published": "2026-12-21T19:30:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:anthropic releases new sonnet and opus models with enhanced 3d skills",
-    "aiSummary": "Anthropic发布新Sonnet与Opus模型，增强3D能力，价格保持不变。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic"
     ]
   },
   {
@@ -1870,8 +1887,8 @@
     "title": "Getting Started with Open Models",
     "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "published": "2026-12-21T14:59:51Z",
-    "points": 1402,
-    "comments": 202,
+    "points": 1404,
+    "comments": 203,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1966,6 +1983,23 @@
     ]
   },
   {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "published": "2026-12-21T00:41:17Z",
+    "points": 606,
+    "comments": 223,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:50983657",
+    "category": "政策监管",
+    "tags": [
+      "Anthropic"
+    ],
+    "aiSummary": "Anthropic提出AI护栏应受法律强制并靠密码学验证。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -1979,42 +2013,6 @@
     "summaryStatus": "ai",
     "tags": [
       "GPT"
-    ]
-  },
-  {
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "published": "2026-12-21T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:introducing gpt 6 2 cyber and cyber critical models in daybreak",
-    "aiSummary": "OpenAI发布GPT-6.2 Cyber网络安全模型，用于漏洞研究与二进制逆向",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT",
-      "研究",
-      "安全",
-      "OpenAI"
-    ]
-  },
-  {
-    "title": "The Web Component (Datasette Advent Day 20)",
-    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-    "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
-    "published": "2026-12-20T22:50:17.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:the web component datasette advent day 20",
-    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集",
-      "视频"
     ]
   }
 ]
