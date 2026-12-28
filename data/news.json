@@ -1,5 +1,39 @@
 [
   {
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "published": "2026-12-28T02:32:15Z",
+    "points": 815,
+    "comments": 222,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51080837",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Anthropic工程师确认在",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "published": "2026-12-27T22:15:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:trump warns republicans that chip export bill would make attack on taiwan inevit",
+    "category": "芯片算力",
+    "tags": [
+      "芯片"
+    ],
+    "aiSummary": "特朗普警告共和党，芯片出口法案或致对台攻击不可避免、引发三战。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
@@ -8,13 +42,13 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:google says it s adding guardrails to prevent gemini from weakening cryptography",
+    "aiSummary": "谷歌为Gemini添加护栏，防止其削弱加密技术。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini",
       "安全对齐"
-    ],
-    "aiSummary": "谷歌为Gemini添加护栏，防止其削弱加密技术。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
@@ -25,13 +59,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:google deepmind rolls out new safeguards to stop gemini from helping break encry",
+    "aiSummary": "谷歌Deepmind为Gemini新模型",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini",
       "政策"
-    ],
-    "aiSummary": "谷歌Deepmind为Gemini新模型",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -42,12 +76,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:asia pacific ends 2026 on high cyber alert",
+    "aiSummary": "亚太2026年末网络警戒升级，疑AI攻击中国支付业，多起数据泄露危及数百万人。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "亚太2026年末网络警戒升级，疑AI攻击中国支付业，多起数据泄露危及数百万人。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -217,8 +251,8 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "AI进入许愿创作时代，鹈鹕一年内从四肢乱飞到拍公路大片。",
+    "summaryStatus": "ai"
   },
   {
     "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
@@ -323,8 +357,8 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
-    "points": 1155,
-    "comments": 453,
+    "points": 1179,
+    "comments": 467,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -340,25 +374,25 @@
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "published": "2026-12-26T15:33:02Z",
-    "points": 616,
-    "comments": 321,
+    "points": 626,
+    "comments": 331,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51062162",
+    "aiSummary": "使用Opus 5.6时，建议用其他提供商检查项目和技能。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "使用Opus 5.6时，建议用其他提供商检查项目和技能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1792,
-    "comments": 1295,
+    "points": 1846,
+    "comments": 1328,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -558,8 +592,8 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
-    "points": 634,
-    "comments": 930,
+    "points": 639,
+    "comments": 938,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -780,8 +814,8 @@
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1284,
-    "comments": 757,
+    "points": 1285,
+    "comments": 758,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -828,40 +862,6 @@
     ]
   },
   {
-    "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-    "link": "https://sspai.com/post/121024",
-    "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
-    "published": "2026-12-24T03:08:02.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:震惊瘫坐之余 我们如何思考 ai 神迹",
-    "aiSummary": "AI神迹引发震惊，文章探讨如何保持内心平和。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-    "link": "https://sspai.com/post/121384",
-    "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-    "published": "2026-12-24T00:33:12.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:派早报 spacex 实现一次性回收星舰两级箭体 两款 gpt 5 6 即将退役等",
-    "aiSummary": "SpaceX实现星舰两级回收，GPT-5.6将退役，AV2编码器开源。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT-5",
-      "GPT",
-      "开源"
-    ]
-  },
-  {
     "title": "Datasette Edit (Datasette Advent Day 23)",
     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
     "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with",
@@ -897,8 +897,8 @@
     "title": "Open-source AI backers are organizing for a Washington fight",
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
-    "points": 2003,
-    "comments": 736,
+    "points": 2006,
+    "comments": 737,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1063,18 +1063,18 @@
     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
     "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
     "published": "2026-12-23T13:19:20Z",
-    "points": 604,
+    "points": 605,
     "comments": 190,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51022703",
+    "aiSummary": "Claude 5.6取消保证JSON输出，失败时仍收费。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "Claude 5.6取消保证JSON输出，失败时仍收费。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Undocumented Hacker News Features",
@@ -1163,7 +1163,7 @@
     "link": "https://news.ycombinator.com/item?id=51019938",
     "published": "2026-12-23T08:07:08Z",
     "points": 1649,
-    "comments": 746,
+    "comments": 747,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1330,8 +1330,8 @@
     "title": "The Blood programming language",
     "link": "https://github.com/anomalyco/blood",
     "published": "2026-12-22T20:37:35Z",
-    "points": 634,
-    "comments": 319,
+    "points": 635,
+    "comments": 321,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1364,7 +1364,7 @@
     "title": "Claude Opus 5.6 requires data retention by default",
     "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
     "published": "2026-12-22T17:21:32Z",
-    "points": 670,
+    "points": 671,
     "comments": 288,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1415,7 +1415,7 @@
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "link": "https://mistral.ai/news/mistral-discovery/",
     "published": "2026-12-22T15:58:09Z",
-    "points": 1594,
+    "points": 1595,
     "comments": 337,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1547,8 +1547,8 @@
     "title": "Ask HN: Where did you move to from Claude Code",
     "link": "https://news.ycombinator.com/item?id=51002896",
     "published": "2026-12-22T07:21:28Z",
-    "points": 1416,
-    "comments": 562,
+    "points": 1417,
+    "comments": 564,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1564,7 +1564,7 @@
     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
-    "points": 1773,
+    "points": 1774,
     "comments": 530,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1581,7 +1581,7 @@
     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
     "link": "https://news.ycombinator.com/item?id=51000903",
     "published": "2026-12-22T02:25:42Z",
-    "points": 860,
+    "points": 861,
     "comments": 147,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1599,8 +1599,8 @@
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
     "published": "2026-12-22T02:18:16Z",
-    "points": 1243,
-    "comments": 664,
+    "points": 1244,
+    "comments": 665,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1615,10 +1615,27 @@
     ]
   },
   {
+    "title": "Kimi K3.2 Flash",
+    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "published": "2026-12-22T02:10:43Z",
+    "points": 937,
+    "comments": 189,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51000756",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Kimi发布新模型K3.2 Flash，具体信息待进一步披露。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "We are entering the software singularity",
     "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "published": "2026-12-22T00:22:44Z",
-    "points": 940,
+    "points": 941,
     "comments": 1368,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1686,7 +1703,7 @@
     "title": "“I can't give you that tokenizer”",
     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "published": "2026-12-21T23:34:20Z",
-    "points": 2924,
+    "points": 2926,
     "comments": 815,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1729,24 +1746,6 @@
     "summaryStatus": "ai",
     "tags": [
       "开发者"
-    ]
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "published": "2026-12-21T21:35:40.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:openai is loosening restrictions on its models for cybersecurity pros",
-    "aiSummary": "OpenAI发布新网络安全模型，帮助企业更快修补系统。",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全",
-      "OpenAI",
-      "企业"
     ]
   },
   {
@@ -1801,7 +1800,7 @@
     "title": "Upload your agent logs to accelerate open-source LLM research",
     "link": "https://commontraces.org/",
     "published": "2026-12-21T19:52:37Z",
-    "points": 946,
+    "points": 947,
     "comments": 270,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1887,8 +1886,8 @@
     "title": "Getting Started with Open Models",
     "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "published": "2026-12-21T14:59:51Z",
-    "points": 1404,
-    "comments": 203,
+    "points": 1405,
+    "comments": 204,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1983,23 +1982,6 @@
     ]
   },
   {
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "published": "2026-12-21T00:41:17Z",
-    "points": 606,
-    "comments": 223,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50983657",
-    "category": "政策监管",
-    "tags": [
-      "Anthropic"
-    ],
-    "aiSummary": "Anthropic提出AI护栏应受法律强制并靠密码学验证。",
-    "summaryStatus": "ai"
-  },
-  {
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -2014,5 +1996,24 @@
     "tags": [
       "GPT"
     ]
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "published": "2026-12-21T00:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:introducing gpt 6 2 cyber and cyber critical models in daybreak",
+    "category": "大模型",
+    "tags": [
+      "GPT",
+      "研究",
+      "安全",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI发布GPT-6.2 Cyber网络安全模型，用于漏洞研究与二进制逆向",
+    "summaryStatus": "ai"
   }
 ]
