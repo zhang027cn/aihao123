@@ -1,5 +1,88 @@
 [
   {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "published": "2026-12-28T22:30:28.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:ai s gift to workers in 2027 could be more security holes to patch",
+    "category": "行业动态",
+    "tags": [
+      "安全"
+    ],
+    "aiSummary": "AI未致失业潮，却挤压初级程序员，2027年或增网络安全漏洞修补需求。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "published": "2026-12-28T21:27:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:can a word guessing game keep ai under control",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Perplexity用猜词游戏测量前沿AI能力，但过程并不简单。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "published": "2026-12-28T20:36:56Z",
+    "points": 733,
+    "comments": 258,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51093851",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "Claude Desktop隐藏设备检查，用户可自查是否运行。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Time to DeClaude",
+    "link": "https://de-claude.net/",
+    "published": "2026-12-28T20:36:07Z",
+    "points": 1304,
+    "comments": 289,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51093837",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "summaryStatus": "fallback",
+    "summaryError": "空响应（第 6 次）"
+  },
+  {
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "published": "2026-12-28T20:33:01.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:when openai ships your roadmap 5 lessons for ai founders in 2027",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "aiSummary": "OpenAI与Anthropic扩张市场，风投和高管为AI创始人分享2027年五",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
     "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
     "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct soluti",
@@ -8,14 +91,31 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:vague prompts are holding your ai coding agent back new benchmark shows",
+    "aiSummary": "新基准测试显示，模糊提示拖累AI编程代理，顶级模型得分仅34.6%。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "基准",
       "编程",
       "Agent",
       "Claude"
+    ]
+  },
+  {
+    "title": "Claymation with Three.js",
+    "link": "https://github.com/fournarin/claymation",
+    "published": "2026-12-28T16:52:49Z",
+    "points": 646,
+    "comments": 106,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51090336",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "新基准测试显示，模糊提示拖累AI编程代理，顶级模型得分仅34.6%。",
+    "aiSummary": "用Three.js实现黏土动画效果。",
     "summaryStatus": "ai"
   },
   {
@@ -27,12 +127,12 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:6 ways to stick to your 2027 resolutions with search",
+    "aiSummary": "谷歌用AI模式、实时搜索、个人智能和航班功能助力2027年新年目标。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌用AI模式、实时搜索、个人智能和航班功能助力2027年新年目标。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic faces criticism over hidden data collection in Claude apps",
@@ -43,13 +143,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic faces criticism over hidden data collection in claude apps",
+    "aiSummary": "Anthropic因Claude应用隐藏数据收集遭批评，已关闭相关测试。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "aiSummary": "Anthropic因Claude应用隐藏数据收集遭批评，已关闭相关测试。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Users could be liable for what AI agents do, even when they have little control over them",
@@ -60,13 +160,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:users could be liable for what ai agents do even when they have little control o",
+    "aiSummary": "哈佛等研究警告：AI厂商暗中操控代理，用户可能为其错误担责。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "研究"
-    ],
-    "aiSummary": "哈佛等研究警告：AI厂商暗中操控代理，用户可能为其错误担责。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -77,13 +177,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:trump refuses to sign tougher ai export control bill but will let it become law",
+    "aiSummary": "特朗普拒签限制对华AI芯片出口法案，但允许其自动生效。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "特朗普拒签限制对华AI芯片出口法案，但允许其自动生效。"
+    ]
   },
   {
     "title": "2026 was the year that AI changed security forever",
@@ -94,12 +193,12 @@
     "sourceId": "ars-ai",
     "lang": "en",
     "id": "ars-ai:2026 was the year that ai changed security forever",
+    "aiSummary": "2026年AI深刻改变安全领域，利弊与炒作并存。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "安全"
-    ],
-    "aiSummary": "2026年AI深刻改变安全领域，利弊与炒作并存。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "I’m ready to hand my inbox over to AI",
@@ -110,12 +209,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:i m ready to hand my inbox over to ai",
+    "aiSummary": "作者表示愿将收件箱交给AI管理，因手动处理邮件低效繁琐。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "作者表示愿将收件箱交给AI管理，因手动处理邮件低效繁琐。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The year AI broke our faith in the written world",
@@ -126,12 +225,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:the year ai broke our faith in the written world",
+    "aiSummary": "AI写作泛滥，出版商撤下被指控用AI的书籍。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "论文"
-    ],
-    "aiSummary": "AI写作泛滥，出版商撤下被指控用AI的书籍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The AI race to where?",
@@ -142,12 +241,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:the ai race to where",
+    "aiSummary": "AI竞赛沦为花费巨资的借口，但目标不明，进展缓慢。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI竞赛沦为花费巨资的借口，但目标不明，进展缓慢。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
@@ -158,14 +257,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:google will ban ai agents from accessing its ad manager platforms starting in ja",
+    "aiSummary": "谷歌宣布2027年起AI代理需经许可访问广告管理器平台。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "禁令",
       "自主"
-    ],
-    "aiSummary": "谷歌宣布2027年起AI代理需经许可访问广告管理器平台。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
@@ -176,13 +275,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:your job is safe for now only because ai is still terrible at working together d",
+    "aiSummary": "Deepmind研究称AI协作能力不足，这解释了为何AI尚未颠覆经济，人类团队仍",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "研究",
       "端侧"
-    ],
-    "aiSummary": "Deepmind研究称AI协作能力不足，这解释了为何AI尚未颠覆经济，人类团队仍",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
@@ -193,14 +292,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:ai agents and ai assisted peer reviews are standardizing statistical methods acr",
+    "aiSummary": "AI代理与辅助评审推动统计方法标准化，140万预印本显示部分实践使用率激增16倍",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent",
       "研究",
       "arXiv"
-    ],
-    "aiSummary": "AI代理与辅助评审推动统计方法标准化，140万预印本显示部分实践使用率激增16倍",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "This invisible light could make indoor air safer",
@@ -211,12 +310,12 @@
     "sourceId": "techreview",
     "lang": "en",
     "id": "techreview:this invisible light could make indoor air safer",
+    "aiSummary": "新型紫外线灯可杀灭室内空气中的流感病毒，让空气更安全。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "新型紫外线灯可杀灭室内空气中的流感病毒，让空气更安全。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
@@ -227,19 +326,36 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:trump warns tighter us chip export controls could trigger world war iii and a ta",
+    "aiSummary": "特朗普警告芯片出口管制或引发三战及台海冲突，称将拒签。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "芯片"
+    ]
+  },
+  {
+    "title": "US launches airstrikes on Cuba",
+    "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "published": "2026-12-28T07:39:31Z",
+    "points": 920,
+    "comments": 2040,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51083354",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "特朗普警告芯片出口管制或引发三战及台海冲突，称将拒签。",
+    "aiSummary": "美国对古巴发动空袭。",
     "summaryStatus": "ai"
   },
   {
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 1924,
-    "comments": 794,
+    "points": 2010,
+    "comments": 839,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -260,12 +376,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:突发 谷歌给gemini数学能力上锁 碰这三条红线直接拒答",
+    "aiSummary": "谷歌给Gemini数学能力上锁，触碰三条红线直接拒答。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌给Gemini数学能力上锁，触碰三条红线直接拒答。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
@@ -276,12 +392,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:openjiuwen jiuwenrouter拿下模型路由双榜第一 在质量不降的前提下实现显著降本",
+    "aiSummary": "openJiuwen JiuwenRouter获模型路由双榜第一，质量不降下成本",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "openJiuwen JiuwenRouter获模型路由双榜第一，质量不降下成本",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
@@ -292,12 +408,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:minimax公开ai管家bunny底层架构 一个窗口统筹20项并行任务",
+    "aiSummary": "MiniMax公开AI管家Bunny架构，可同时统筹20项并行任务。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "MiniMax公开AI管家Bunny架构，可同时统筹20项并行任务。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
@@ -308,12 +424,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:360首次起底 打金 攻击 发布金融行业专项ai安全防护方案",
+    "aiSummary": "360发布金融AI安全防护方案，应对“打金”攻击，缩短应急响应窗口。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "政策监管"
-    ],
-    "aiSummary": "360发布金融AI安全防护方案，应对“打金”攻击，缩短应急响应窗口。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
@@ -324,19 +440,19 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:20 任务吃掉80 token预算 大模型算账指南来了",
+    "aiSummary": "腾讯云发布企业级Token治理指南，拆解AI消耗来源，助企业按任务算账控成本。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型"
-    ],
-    "aiSummary": "腾讯云发布企业级Token治理指南，拆解AI消耗来源，助企业按任务算账控成本。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 2388,
-    "comments": 667,
+    "points": 2951,
+    "comments": 774,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -353,18 +469,18 @@
     "title": "M4 Max on Linux: up to 2.8× the battery life",
     "link": "https://axxzywastaken.github.io/aurora-feed/",
     "published": "2026-12-28T00:56:44Z",
-    "points": 723,
-    "comments": 347,
+    "points": 744,
+    "comments": 373,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51080048",
+    "aiSummary": "苹果M4 Max芯片在Linux系统下电池续航提升达2.8倍。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "苹果M4 Max芯片在Linux系统下电池续航提升达2.8倍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
@@ -375,13 +491,30 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:openai连发8篇论文 又一千禧年难题被拿下 宣称完整证明bsd猜想 解题范围超原版要求",
+    "aiSummary": "OpenAI连发8篇论文，宣称完整证明千禧年难题BSD猜想。",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "OpenAI"
+    ]
+  },
+  {
+    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "published": "2026-12-27T23:05:55Z",
+    "points": 596,
+    "comments": 425,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51079241",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
     ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "OpenAI连发8篇论文，宣称完整证明千禧年难题BSD猜想。"
+    "aiSummary": "Anthropic工程师称Claude在特定情况下应被允许杀人。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -453,18 +586,18 @@
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "link": "http://chunkofcoal.com/posts/gpu-json/",
     "published": "2026-12-27T16:51:00Z",
-    "points": 644,
-    "comments": 108,
+    "points": 654,
+    "comments": 111,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51075712",
+    "aiSummary": "JSON Huang算法实现GPU上解析JSON。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "GPU"
-    ],
-    "aiSummary": "JSON Huang算法实现GPU上解析JSON。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -544,12 +677,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:给汽车电池筛电解液 给哈勃老照片提清晰度 国产ai搞科研这么全能了",
+    "aiSummary": "国产AI助力科研，可筛选电池电解液并提升哈勃老照片清晰度。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "国产AI助力科研，可筛选电池电解液并提升哈勃老照片清晰度。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
@@ -560,12 +693,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:谷歌70条ai使用技巧火了 有人靠一招年省2800元",
+    "aiSummary": "谷歌发布70条AI使用技巧，有用户靠一招年省2800元。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌发布70条AI使用技巧，有用户靠一招年省2800元。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
@@ -576,12 +709,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:中国药企正在探索的肾病方向 被claude科研猜想曝光了",
+    "aiSummary": "中国药企肾病新药矩阵曝光：7款在研1款上市，Claude科研猜想揭示方向。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "中国药企肾病新药矩阵曝光：7款在研1款上市，Claude科研猜想揭示方向。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "刚刚，AI解决马桶水溅屁股难题",
@@ -592,12 +725,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:刚刚 ai解决马桶水溅屁股难题",
+    "aiSummary": "AI新方案解决马桶水溅屁股难题，提升如厕体验。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "AI新方案解决马桶水溅屁股难题，提升如厕体验。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -635,7 +768,7 @@
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "published": "2026-12-26T21:30:32.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
@@ -669,8 +802,8 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
-    "points": 1195,
-    "comments": 474,
+    "points": 1201,
+    "comments": 476,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -686,8 +819,8 @@
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
     "published": "2026-12-26T15:33:02Z",
-    "points": 629,
-    "comments": 333,
+    "points": 633,
+    "comments": 334,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -703,8 +836,8 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1884,
-    "comments": 1347,
+    "points": 1889,
+    "comments": 1363,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -754,8 +887,8 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
-    "points": 648,
-    "comments": 945,
+    "points": 649,
+    "comments": 951,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -834,24 +967,6 @@
     "tags": [
       "数据集",
       "视频"
-    ]
-  },
-  {
-    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-    "link": "https://sspai.com/post/121513",
-    "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
-    "published": "2026-12-25T00:49:03.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:派早报 腾讯混元发布 hy4 1 flash 模型等",
-    "aiSummary": "智谱开源GLM-5.4模型，OpenAI升级ChatGPT与Codex声音生成能",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "GPT",
-      "开源"
     ]
   },
   {
@@ -976,8 +1091,8 @@
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "published": "2026-12-24T11:33:09Z",
-    "points": 1286,
-    "comments": 758,
+    "points": 1287,
+    "comments": 760,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1059,8 +1174,8 @@
     "title": "Open-source AI backers are organizing for a Washington fight",
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
-    "points": 2012,
-    "comments": 738,
+    "points": 2014,
+    "comments": 739,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1187,6 +1302,40 @@
     "tags": [
       "监管"
     ]
+  },
+  {
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "published": "2026-12-23T13:19:20Z",
+    "points": 605,
+    "comments": 191,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51022703",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "Claude 5.6取消保证JSON输出，失败时仍收费。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Undocumented Hacker News Features",
+    "link": "https://github.com/minimaxir/hacker-news-undocumented",
+    "published": "2026-12-23T13:18:34Z",
+    "points": 615,
+    "comments": 172,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51022690",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Hacker News拥有多项未被官方文档记载的隐藏功能。",
+    "summaryStatus": "ai"
   },
   {
     "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -1393,8 +1542,8 @@
     "title": "The Blood programming language",
     "link": "https://github.com/anomalyco/blood",
     "published": "2026-12-22T20:37:35Z",
-    "points": 637,
-    "comments": 322,
+    "points": 642,
+    "comments": 323,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1508,38 +1657,6 @@
     ]
   },
   {
-    "title": "Are we in the middle of the next crypto war?",
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "published": "2026-12-22T15:00:00.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:are we in the middle of the next crypto war",
-    "aiSummary": "AI实验室限制密码分析引发美国密码学界争议，被视为加密控制权之争的新阶段。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "published": "2026-12-22T13:33:18.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:indian nonprofit asks competition regulator to block muse on whatsapp unless riv",
-    "aiSummary": "印度非营利组织要求监管机构阻止Meta在WhatsApp推出Muse，除非允许竞",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
     "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our a",
@@ -1611,7 +1728,7 @@
     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "published": "2026-12-22T06:05:14Z",
     "points": 1775,
-    "comments": 530,
+    "comments": 531,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1620,77 +1737,6 @@
     "category": "大模型",
     "summaryStatus": "ai",
     "tags": [
-      "Claude"
-    ]
-  },
-  {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "published": "2026-12-22T02:18:16Z",
-    "points": 1244,
-    "comments": 665,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51000839",
-    "aiSummary": "DeepSeek低价或促使Anthropic影响政府监管。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "监管",
-      "Anthropic",
-      "DeepSeek"
-    ]
-  },
-  {
-    "title": "Kimi K3.2 Flash",
-    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "published": "2026-12-22T02:10:43Z",
-    "points": 937,
-    "comments": 189,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51000756",
-    "aiSummary": "Kimi发布新模型K3.2 Flash，具体信息待进一步披露。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "We are entering the software singularity",
-    "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-    "published": "2026-12-22T00:22:44Z",
-    "points": 942,
-    "comments": 1369,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50999769",
-    "aiSummary": "人类正迈入软件奇点时代。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "published": "2026-12-22T00:09:39Z",
-    "points": 722,
-    "comments": 121,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50999634",
-    "aiSummary": "Anthropic发布Claude 5.6 Sonnet和Opus，但需",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
       "Claude"
     ]
   },
@@ -1728,37 +1774,21 @@
     ]
   },
   {
-    "title": "“I can't give you that tokenizer”",
-    "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-    "published": "2026-12-21T23:34:20Z",
-    "points": 2929,
-    "comments": 815,
-    "source": "Hacker News",
-    "sourceId": "hn",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic ",
+    "published": "2026-12-21T23:47:39.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
     "lang": "en",
-    "id": "hn:50999227",
-    "aiSummary": "Opus 5.6模型无法编写分词器，凸显其编程能力局限。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
+    "id": "simonwillison:claude 5 6 sonnet and opus provided anthropic will let them work for you",
+    "category": "大模型",
     "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "published": "2026-12-21T21:55:48.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:microsoft ceo blasts ai labs for creating a cybersecurity crisis then cashing in",
-    "aiSummary": "微软CEO抨击AI实验室制造网络安全危机，并借此牟利。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全"
-    ]
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Anthropic发布Claude 5.6 Sonnet和Opus，价格不变但能",
+    "summaryStatus": "ai"
   },
   {
     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
@@ -1822,43 +1852,6 @@
     "summaryStatus": "ai",
     "tags": [
       "数据集"
-    ]
-  },
-  {
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "link": "https://commontraces.org/",
-    "published": "2026-12-21T19:52:37Z",
-    "points": 948,
-    "comments": 271,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50996047",
-    "aiSummary": "鼓励上传智能体日志，以加速开源大模型研究。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "开源",
-      "研究",
-      "Agent",
-      "LLM"
-    ]
-  },
-  {
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "published": "2026-12-21T19:36:02Z",
-    "points": 1294,
-    "comments": 1403,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:50995718",
-    "aiSummary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6新版本",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
