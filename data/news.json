@@ -1,5 +1,88 @@
 [
   {
+    "title": "Jarvis",
+    "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+    "published": "2026-12-30T01:28:11.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:jarvis",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "语音",
+      "LLM"
+    ],
+    "aiSummary": "用OpenAI Skydive语音控制3D打印，口头描述物体即可建模并发送打印，",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Quoting Amos Wenger",
+    "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. ",
+    "published": "2026-12-30T01:19:23.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting amos wenger",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Amos Wenger称享受手写代码，如同年轻时争论索引方式。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "published": "2026-12-30T00:02:26.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:meta has been selling a sunny story about ai but in private its chief ai officer",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Meta 公开宣扬AI乐观，但其首席AI官私下描绘不同景象。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "published": "2026-12-29T23:23:56.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:we dug we pestered we published our favorite scoops of 2026",
+    "category": "智能体",
+    "tags": [
+      "自主",
+      "安全"
+    ],
+    "aiSummary": "某科技媒体评选出2026年度最受欢迎独家报道，涵盖AI、网络安全等领域",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
+    "published": "2026-12-29T22:44:41.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:meta s ai chief called humans stupid and predicted a post ai society where human",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Meta AI主管称人类愚蠢，预测未来AI社会人类将无需工作。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "2026 Interconnects year in review",
     "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
     "summary": "Four years writing every week about AI.",
@@ -8,12 +91,12 @@
     "sourceId": "interconnects",
     "lang": "en",
     "id": "interconnects:2026 interconnects year in review",
+    "aiSummary": "连续四年每周撰写AI评论，发布2026年度回顾。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "连续四年每周撰写AI评论，发布2026年度回顾。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Datasette video advent calendar retrospective",
@@ -24,30 +107,30 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:datasette video advent calendar retrospective",
+    "aiSummary": "Datasette作者发布25个短视频回顾2026年新增功能，其中22个由本人录",
     "category": "研究论文",
+    "summaryStatus": "ai",
     "tags": [
       "数据集",
       "视频"
-    ],
-    "aiSummary": "Datasette作者发布25个短视频回顾2026年新增功能，其中22个由本人录",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
     "published": "2026-12-29T20:15:00.000Z",
     "source": "TechCrunch AI",
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:xpeng ceo says humanoid robots could become more profitable than its cars",
+    "aiSummary": "小鹏CEO称人形机器人业务三到四年内利润有望超过汽车业务。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "机器人",
       "商业"
-    ],
-    "aiSummary": "小鹏CEO称人形机器人业务三到四年内利润有望超过汽车业务。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
@@ -58,12 +141,29 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:someone may have proved part of the grand unified theory of mathematics with ai",
+    "aiSummary": "匿名者用AI辅助证明朗兰兹纲领部分，代码达1800万行，疑为Anthropic数",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "GitHub"
+    ]
+  },
+  {
+    "title": "Why Anthropic is a bad company",
+    "link": "https://osano.ai/words/anthropic-is-evil",
+    "published": "2026-12-29T18:35:08Z",
+    "points": 676,
+    "comments": 308,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51107845",
+    "category": "行业动态",
+    "tags": [
+      "Anthropic"
     ],
-    "aiSummary": "匿名者用AI辅助证明朗兰兹纲领部分，代码达1800万行，疑为Anthropic数",
+    "aiSummary": "Anthropic被指为不良企业，引发行业讨论。",
     "summaryStatus": "ai"
   },
   {
@@ -75,12 +175,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:hacker steals code from two of google s gemini ai models",
+    "aiSummary": "黑客利用员工凭证漏洞，窃取谷歌Gemini 4两款模型代码。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "黑客利用员工凭证漏洞，窃取谷歌Gemini 4两款模型代码。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -91,14 +191,14 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:nvidia s biggest startup bets since 2023 from ai labs to robots",
+    "aiSummary": "英伟达自2023年起投资超百家AI初创，涵盖实验室与机器人领域。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "英伟达",
       "机器人",
       "半导体"
-    ],
-    "aiSummary": "英伟达自2023年起投资超百家AI初创，涵盖实验室与机器人领域。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -109,12 +209,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:ai will get cheaper to use and pricier to build in 2027",
+    "aiSummary": "2027年AI使用更便宜、建设更贵，投资者聚焦基础设施整合与定价压力。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "2027年AI使用更便宜、建设更贵，投资者聚焦基础设施整合与定价压力。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "60 of our biggest announcements in 2026",
@@ -125,12 +225,12 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:60 of our biggest announcements in 2026",
+    "aiSummary": "谷歌公布2026年60项AI发布计划，涵盖Gemini 4、Omni及Pixel",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ],
-    "aiSummary": "谷歌公布2026年60项AI发布计划，涵盖Gemini 4、Omni及Pixel",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "The latest AI news we announced in December 2026",
@@ -141,46 +241,46 @@
     "sourceId": "google-ai",
     "lang": "en",
     "id": "google-ai:the latest ai news we announced in december 2026",
+    "aiSummary": "谷歌发布2026年12月最新AI更新。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "谷歌发布2026年12月最新AI更新。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "published": "2026-12-29T14:26:54Z",
-    "points": 864,
-    "comments": 386,
+    "points": 931,
+    "comments": 413,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51104148",
+    "aiSummary": "用户觉得与Claude对话需律师在场，暗示AI交互引发法律顾虑。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "用户觉得与Claude对话需律师在场，暗示AI交互引发法律顾虑。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "published": "2026-12-29T14:16:35Z",
-    "points": 1386,
-    "comments": 720,
+    "points": 1621,
+    "comments": 808,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51104011",
+    "aiSummary": "测试环境发生未授权数据外泄事件。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "测试环境发生未授权数据外泄事件。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
@@ -191,13 +291,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic apologizes for secretly collecting claude users device data and says i",
+    "aiSummary": "Anthropic就秘密收集Claude用户设备数据道歉并承诺删除。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "aiSummary": "Anthropic就秘密收集Claude用户设备数据道歉并承诺删除。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "PlayStation has been training AI on your personal data for months",
@@ -208,12 +308,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:playstation has been training ai on your personal data for months",
+    "aiSummary": "索尼数月来用PlayStation用户个人数据训练AI，上周才通知用户。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "索尼数月来用PlayStation用户个人数据训练AI，上周才通知用户。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -224,12 +324,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:claude s office suite is a logical step toward workplace slopification",
+    "aiSummary": "Claude推出办公套件，或加剧职场低质内容泛滥。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "Claude推出办公套件，或加剧职场低质内容泛滥。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "A guide to Congress’ big plans for Big Tech",
@@ -240,47 +340,47 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:a guide to congress big plans for big tech",
+    "aiSummary": "民主党拟于1月3日推进大型科技与AI监管计划。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "监管"
-    ],
-    "aiSummary": "民主党拟于1月3日推进大型科技与AI监管计划。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "published": "2026-12-29T11:37:46Z",
-    "points": 678,
-    "comments": 379,
+    "points": 704,
+    "comments": 405,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51102198",
+    "aiSummary": "索尼更新PlayStation隐私政策，新增不可退出的AI规则。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "政策"
-    ],
-    "aiSummary": "索尼更新PlayStation隐私政策，新增不可退出的AI规则。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "published": "2026-12-29T11:12:53Z",
-    "points": 619,
-    "comments": 238,
+    "points": 642,
+    "comments": 254,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51101985",
+    "aiSummary": "Anthropic移除Claude静默扫描用户设备的功能。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "aiSummary": "Anthropic移除Claude静默扫描用户设备的功能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
@@ -358,7 +458,7 @@
   {
     "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
     "link": "https://sspai.com/post/121846",
-    "summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文",
+    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
     "published": "2026-12-29T09:03:00.000Z",
     "source": "少数派",
     "sourceId": "sspai",
@@ -441,8 +541,8 @@
     "title": "Removing a fraud prevention test from Claude",
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "published": "2026-12-29T01:18:53Z",
-    "points": 1082,
-    "comments": 754,
+    "points": 1093,
+    "comments": 766,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -490,8 +590,8 @@
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "link": "https://github.com/LayoutXML/Umber-Finch-check",
     "published": "2026-12-28T20:36:56Z",
-    "points": 1125,
-    "comments": 382,
+    "points": 1132,
+    "comments": 385,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -507,8 +607,8 @@
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "published": "2026-12-28T20:36:07Z",
-    "points": 2015,
-    "comments": 515,
+    "points": 2031,
+    "comments": 518,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -518,7 +618,7 @@
       "Claude"
     ],
     "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "summaryError": "空响应（第 6 次）"
   },
   {
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -541,8 +641,8 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 864,
-    "comments": 411,
+    "points": 878,
+    "comments": 415,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -577,8 +677,8 @@
     "title": "Claymation with Three.js",
     "link": "https://github.com/fournarin/claymation",
     "published": "2026-12-28T16:52:49Z",
-    "points": 948,
-    "comments": 156,
+    "points": 954,
+    "comments": 158,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -788,8 +888,8 @@
     "title": "US launches airstrikes on Cuba",
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
-    "points": 1143,
-    "comments": 2334,
+    "points": 1150,
+    "comments": 2379,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -805,8 +905,8 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2099,
-    "comments": 874,
+    "points": 2113,
+    "comments": 879,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -816,7 +916,7 @@
       "行业动态"
     ],
     "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "summaryError": "空响应（第 6 次）"
   },
   {
     "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -870,8 +970,8 @@
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3062,
-    "comments": 807,
+    "points": 3073,
+    "comments": 810,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -888,7 +988,7 @@
     "title": "M4 Max on Linux: up to 2.8× the battery life",
     "link": "https://axxzywastaken.github.io/aurora-feed/",
     "published": "2026-12-28T00:56:44Z",
-    "points": 764,
+    "points": 766,
     "comments": 377,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -905,8 +1005,8 @@
     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "published": "2026-12-27T23:05:55Z",
-    "points": 628,
-    "comments": 444,
+    "points": 631,
+    "comments": 446,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -972,8 +1072,8 @@
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "link": "http://chunkofcoal.com/posts/gpu-json/",
     "published": "2026-12-27T16:51:00Z",
-    "points": 669,
-    "comments": 113,
+    "points": 673,
+    "comments": 115,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1036,20 +1136,21 @@
     ]
   },
   {
-    "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-    "link": "https://sspai.com/post/121442",
-    "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
-    "published": "2026-12-27T07:30:07.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:都在劝你 睡大觉 等更强的 ai 年轻人真能躺平吗",
-    "aiSummary": "AI是乘数，劝人躺平等更强模型，但决定结果的是你自己。",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "published": "2026-12-27T09:16:39Z",
+    "points": 580,
+    "comments": 280,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51072023",
     "category": "行业动态",
-    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
+    ],
+    "aiSummary": "日本年度词汇“gyurareru”指因AI失业。",
+    "summaryStatus": "ai"
   },
   {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -1088,7 +1189,7 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
-    "points": 1205,
+    "points": 1207,
     "comments": 476,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1122,8 +1223,8 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1900,
-    "comments": 1373,
+    "points": 1902,
+    "comments": 1377,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1173,18 +1274,18 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
-    "points": 653,
-    "comments": 955,
+    "points": 655,
+    "comments": 956,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51053147",
+    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Pelican brass band Christmas carols",
@@ -1291,23 +1392,6 @@
     ]
   },
   {
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
-    "published": "2026-12-24T18:00:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:rabbit r1 gets a rebirth with os3 software overhaul",
-    "aiSummary": "Rabbit R1获OS3系统更新，官方称其“重生”，改善此前不佳表现。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agentic",
-      "Agent"
-    ]
-  },
-  {
     "title": "Why tech made us feel insane this year",
     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -1411,7 +1495,7 @@
     "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "published": "2026-12-23T19:17:45Z",
     "points": 2014,
-    "comments": 744,
+    "comments": 745,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1487,22 +1571,6 @@
     "summaryStatus": "ai",
     "tags": [
       "芯片"
-    ]
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "published": "2026-12-23T16:43:29.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:cloudflare reports 3 000 jump in cyberattack response calls in december as ai ha",
-    "aiSummary": "Cloudflare报告12月网络攻击响应激增3000%，AI黑客工具加速攻击。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全"
     ]
   },
   {
@@ -1606,23 +1674,6 @@
     ]
   },
   {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "link": "https://news.ycombinator.com/item?id=51016411",
-    "published": "2026-12-23T00:28:03Z",
-    "points": 841,
-    "comments": 116,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51016411",
-    "aiSummary": "Cloudflare修改负责任AI页面，不再承诺不用用户数据训练大模型。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "LLM"
-    ]
-  },
-  {
     "title": "Animating worlds",
     "link": "https://openai.com/index/animating-worlds",
     "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -1722,22 +1773,6 @@
     "summaryStatus": "ai",
     "tags": [
       "开源"
-    ]
-  },
-  {
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "published": "2026-12-22T21:13:30.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:friend s ai pendant now does errands for a whopping 999 a month",
-    "aiSummary": "Friend AI吊坠新增网购功能，月费999美元转向高端订阅。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -1968,38 +2003,6 @@
     "tags": [
       "OpenAI",
       "研究"
-    ]
-  },
-  {
-    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-    "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-    "published": "2026-12-21T12:00:51.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:the answer is no what comes next after americans voted against data centers",
-    "aiSummary": "美国人投票反对数据中心，2027年AI发展面临重大变数。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据中心"
-    ]
-  },
-  {
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "published": "2026-12-21T06:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:gpt ada helps physicists make progress on decades old problems",
-    "aiSummary": "物理学家借助GPT-Ada建模加速宇宙，并更接近实时模拟标准模型。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
     ]
   }
 ]
