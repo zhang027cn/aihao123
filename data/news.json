@@ -1,5 +1,125 @@
 [
   {
+    "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+    "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of p",
+    "published": "2026-12-31T13:59:56.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:frontier radar 6 thinking in the age of its technological reproducibility",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "空响应（第 6 次）",
+    "aiSummary": "Anthropic数学家Levent Alpöge用Claude证明黎曼猜想，称"
+  },
+  {
+    "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+    "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+    "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader que",
+    "published": "2026-12-31T13:31:12.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:claude made a biology problem more complicated than it needed to be critics say",
+    "category": "大模型",
+    "tags": [
+      "Claude",
+      "研究",
+      "融资"
+    ],
+    "aiSummary": "AI Claude被批把生物学问题复杂化，忽略约束，用可疑类比。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+    "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from ",
+    "published": "2026-12-31T12:33:29.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:changing one word flips ai detector pangram s verdict from 100 percent ai to ful",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "替换一词让AI检测器Pangram判定从全AI变全人类，CEO称改进中但系统仍不",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "2026’s biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans ",
+    "published": "2026-12-31T12:00:00.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:2026 s biggest power play",
+    "category": "芯片算力",
+    "tags": [
+      "数据中心"
+    ],
+    "aiSummary": "Meta新AI数据中心年耗电量为新奥尔良三倍，当地拟建三座燃气电厂应对。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+    "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+    "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if ",
+    "published": "2026-12-31T11:07:55.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:anthropic fends off hackers as ceo dario amodei pledges to make security its top",
+    "category": "应用落地",
+    "tags": [
+      "Anthropic",
+      "安全",
+      "端侧",
+      "开发者"
+    ],
+    "aiSummary": "Anthropic CEO承诺安全为最高优先，调派优秀开发者加强防御。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+    "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+    "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematic",
+    "published": "2026-12-31T09:55:57.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:washington s latest encryption warning names the algorithms companies should rep",
+    "category": "行业动态",
+    "tags": [
+      "量子"
+    ],
+    "aiSummary": "美国五机构点名优先替换的脆弱加密算法，推动后量子密码迁移。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "published": "2026-12-31T08:50:46Z",
+    "points": 1006,
+    "comments": 376,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51130170",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "Claude筛选信标证据，相关技术细节未披露。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
     "link": "https://www.qbitai.com/2026/12/520277.html",
     "summary": "",
@@ -8,12 +128,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:200 任务零样本泛化 89倍效率硬刚gpt ada 具身模型 支楞 起来了",
+    "aiSummary": "具身模型实现200+任务零样本泛化，效率较GPT-Ada提升89倍。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT"
-    ],
-    "aiSummary": "具身模型实现200+任务零样本泛化，效率较GPT-Ada提升89倍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
@@ -24,13 +144,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:威云创达day 0支持sand ai新一代模型magi 2本地部署 加速ai视频创作技术落地",
+    "aiSummary": "威云创达Day 0支持Sand.ai MAGI-2本地部署，加速AI视频创作落地",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "落地"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "fetch failed",
-    "aiSummary": "威云创达Day 0支持Sand.ai MAGI-2本地部署，加速AI视频创作落地"
+    ]
   },
   {
     "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
@@ -45,26 +164,92 @@
     "tags": [
       "Qwen"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "fetch failed"
+    "aiSummary": "阿里巴巴推出Qwen系列新款模型，deepin 27正式版发布，Pixel将移除",
+    "summaryStatus": "lazy"
+  },
+  {
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag error",
+    "published": "2026-12-30T18:17:47.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:medical journal nejm ai makes ai checks a standard part of peer review",
+    "category": "行业动态",
+    "tags": [
+      "医疗"
+    ],
+    "aiSummary": "NEJM AI 2027年起将AI辅助编辑检查纳入同行评审，以应对审稿人短缺。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hun",
+    "published": "2026-12-30T17:35:15.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:elon musk s spacexsi reportedly trained grok on claude s answers",
+    "category": "大模型",
+    "tags": [
+      "Grok",
+      "Claude",
+      "Anthropic"
+    ],
+    "aiSummary": "SpaceX被曝秘密用Anthropic的Claude训练Grok，遭断供后仍用",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "When AI agents call, South Korea says it's OK to hang up",
+    "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up",
+    "published": "2026-12-30T16:38:56.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:when ai agents call south korea says it s ok to hang up",
+    "category": "智能体",
+    "tags": [
+      "Agent"
+    ],
+    "aiSummary": "韩国允许政府雇员挂断AI电话，相关应用用户激增50倍。",
+    "summaryStatus": "ai"
   },
   {
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "published": "2026-12-30T16:38:29Z",
-    "points": 907,
-    "comments": 192,
+    "points": 1100,
+    "comments": 233,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51120884",
+    "aiSummary": "大语言模型工作原理的直观可视化指南发布。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "LLM"
+    ]
+  },
+  {
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "published": "2026-12-30T16:34:35Z",
+    "points": 664,
+    "comments": 184,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51120843",
+    "category": "智能体",
+    "tags": [
+      "Agent"
     ],
-    "summaryStatus": "ai",
-    "summaryError": "fetch failed",
-    "aiSummary": "大语言模型工作原理的直观可视化指南发布。"
+    "aiSummary": "Shrooms.md为AI代理提供娱乐性“药物”功能。",
+    "summaryStatus": "ai"
   },
   {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -81,6 +266,22 @@
     "tags": [
       "Gemini"
     ]
+  },
+  {
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even he",
+    "published": "2026-12-30T14:46:24.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:bytedance launches seedworld a programmable world model for creating interactive",
+    "category": "行业动态",
+    "tags": [
+      "语音"
+    ],
+    "aiSummary": "字节跳动发布SeedWorld可编程世界模型，生成带物理与声音的4D交互世界。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -113,6 +314,23 @@
     "tags": [
       "行业动态"
     ]
+  },
+  {
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-",
+    "published": "2026-12-30T13:26:54.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:alibaba says qwen image 3 5 can preserve image details through hundreds of edits",
+    "category": "大模型",
+    "tags": [
+      "图像",
+      "Qwen"
+    ],
+    "aiSummary": "阿里巴巴发布Qwen-Image-3.5，支持数百次编辑保留细节、融合10张参考",
+    "summaryStatus": "ai"
   },
   {
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -295,8 +513,8 @@
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "published": "2026-12-30T04:39:27Z",
-    "points": 1388,
-    "comments": 588,
+    "points": 1412,
+    "comments": 604,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -445,8 +663,8 @@
     "title": "Why Anthropic is a bad company",
     "link": "https://osano.ai/words/anthropic-is-evil",
     "published": "2026-12-29T18:35:08Z",
-    "points": 780,
-    "comments": 364,
+    "points": 788,
+    "comments": 368,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -480,8 +698,8 @@
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
     "link": "https://github.com/simeronAI/marlin",
     "published": "2026-12-29T15:45:09Z",
-    "points": 597,
-    "comments": 161,
+    "points": 599,
+    "comments": 165,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -545,8 +763,8 @@
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "published": "2026-12-29T14:26:54Z",
-    "points": 1028,
-    "comments": 450,
+    "points": 1040,
+    "comments": 452,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -562,8 +780,8 @@
     "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "published": "2026-12-29T14:16:35Z",
-    "points": 1765,
-    "comments": 874,
+    "points": 1776,
+    "comments": 879,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -627,7 +845,7 @@
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "published": "2026-12-29T11:37:46Z",
-    "points": 722,
+    "points": 725,
     "comments": 423,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -644,7 +862,7 @@
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "published": "2026-12-29T11:12:53Z",
-    "points": 662,
+    "points": 665,
     "comments": 265,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -694,8 +912,8 @@
     "title": "Removing a fraud prevention test from Claude",
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "published": "2026-12-29T01:18:53Z",
-    "points": 1126,
-    "comments": 785,
+    "points": 1128,
+    "comments": 790,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -740,27 +958,10 @@
     ]
   },
   {
-    "title": "Fraude – Anthropic Wall of Shame",
-    "link": "https://edison-land.github.io/fraude/?lang=en",
-    "published": "2026-12-28T20:39:57Z",
-    "points": 535,
-    "comments": 119,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51093899",
-    "aiSummary": "Anthropic设立耻辱墙，曝光AI领域欺诈行为。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic"
-    ]
-  },
-  {
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "link": "https://github.com/LayoutXML/Umber-Finch-check",
     "published": "2026-12-28T20:36:56Z",
-    "points": 1151,
+    "points": 1156,
     "comments": 395,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -777,7 +978,7 @@
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "published": "2026-12-28T20:36:07Z",
-    "points": 2069,
+    "points": 2074,
     "comments": 526,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -811,8 +1012,8 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 904,
-    "comments": 430,
+    "points": 908,
+    "comments": 431,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -828,7 +1029,7 @@
     "title": "Claymation with Three.js",
     "link": "https://github.com/fournarin/claymation",
     "published": "2026-12-28T16:52:49Z",
-    "points": 960,
+    "points": 963,
     "comments": 159,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -855,22 +1056,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-    "published": "2026-12-28T15:13:10.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:trump refuses to sign tougher ai export control bill but will let it become law",
-    "aiSummary": "特朗普拒签限制对华AI芯片出口法案，但允许其自动生效。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "芯片"
     ]
   },
   {
@@ -909,8 +1094,8 @@
     "title": "US launches airstrikes on Cuba",
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
-    "points": 1156,
-    "comments": 2410,
+    "points": 1157,
+    "comments": 2425,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -926,8 +1111,8 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2124,
-    "comments": 885,
+    "points": 2129,
+    "comments": 887,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -943,7 +1128,7 @@
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3087,
+    "points": 3091,
     "comments": 813,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -978,7 +1163,7 @@
     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "published": "2026-12-27T23:05:55Z",
-    "points": 632,
+    "points": 634,
     "comments": 450,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1113,7 +1298,7 @@
     "link": "https://www.nippon.com/en/articles/-/58275",
     "published": "2026-12-27T09:16:39Z",
     "points": 580,
-    "comments": 280,
+    "comments": 282,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1196,8 +1381,8 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1910,
-    "comments": 1383,
+    "points": 1914,
+    "comments": 1384,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1247,7 +1432,7 @@
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
-    "points": 655,
+    "points": 656,
     "comments": 960,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1365,23 +1550,6 @@
     ]
   },
   {
-    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-    "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "published": "2026-12-24T15:42:51Z",
-    "points": 558,
-    "comments": 250,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51039008",
-    "aiSummary": "ARM黑苹果实现AMD RDNA3显卡Metal驱动支持。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPU"
-    ]
-  },
-  {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
@@ -1396,23 +1564,6 @@
     "tags": [
       "Claude",
       "GPT"
-    ]
-  },
-  {
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "published": "2026-12-24T11:33:09Z",
-    "points": 1288,
-    "comments": 760,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51036170",
-    "aiSummary": "黄仁勋称英伟达将成为前沿AI模型公司",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "英伟达"
     ]
   },
   {
@@ -1845,155 +1996,5 @@
       "Agentic",
       "Agent"
     ]
-  },
-  {
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "published": "2026-12-21T16:00:00.000Z",
-    "source": "Google AI Blog",
-    "sourceId": "google-ai",
-    "lang": "en",
-    "id": "google-ai:70 of our most helpful tips and prompts of 2026",
-    "category": "大模型",
-    "tags": [
-      "Gemini"
-    ],
-    "aiSummary": "谷歌分享2026年70条Gemini等AI产品实用提示与指令",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Introducing OpenAI Voyager",
-    "link": "https://openai.com/index/voyager",
-    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "published": "2026-12-21T14:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:introducing openai voyager",
-    "category": "研究论文",
-    "tags": [
-      "OpenAI",
-      "研究"
-    ],
-    "aiSummary": "OpenAI推Voyager，助企业与研究者获AI新能力，攻克难题。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-    "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-    "published": "2026-12-21T12:00:51.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:the answer is no what comes next after americans voted against data centers",
-    "category": "芯片算力",
-    "tags": [
-      "数据中心"
-    ],
-    "aiSummary": "美国人投票反对数据中心，2027年AI发展面临重大变数。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "published": "2026-12-21T06:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:gpt ada helps physicists make progress on decades old problems",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "aiSummary": "物理学家借助GPT-Ada建模加速宇宙，并更接近实时模拟标准模型。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "The next generation of game development",
-    "link": "https://openai.com/index/next-generation-game-development",
-    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "published": "2026-12-21T05:44:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:the next generation of game development",
-    "category": "大模型",
-    "tags": [
-      "OpenAI",
-      "GPT"
-    ],
-    "aiSummary": "OpenAI用GPT-Ada两周开发两款游戏，展示下一代游戏开发。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Fetching and streaming user-provided URLs with safehttpx",
-    "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-    "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they ",
-    "published": "2026-12-21T04:55:00.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:fetching and streaming user provided urls with safehttpx",
-    "category": "研究论文",
-    "tags": [
-      "研究"
-    ],
-    "aiSummary": "safehttpx 安全获取用户 URL，防止服务端请求伪造攻击",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "published": "2026-12-21T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:hebbia gets the right answer in 40 fewer steps with gpt 6 3",
-    "category": "大模型",
-    "tags": [
-      "GPT"
-    ],
-    "aiSummary": "Hebbia借助GPT-6.3 Astra，帮交易团队减少40%步骤，更专注分析",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "published": "2026-12-21T00:00:00.000Z",
-    "source": "OpenAI News",
-    "sourceId": "openai",
-    "lang": "en",
-    "id": "openai:introducing gpt 6 2 cyber and cyber critical models in daybreak",
-    "category": "大模型",
-    "tags": [
-      "GPT",
-      "研究",
-      "安全",
-      "OpenAI"
-    ],
-    "aiSummary": "OpenAI发布GPT-6.2 Cyber网络安全模型，用于漏洞研究与二进制逆向",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "The Web Component (Datasette Advent Day 20)",
-    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-    "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
-    "published": "2026-12-20T22:50:17.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:the web component datasette advent day 20",
-    "category": "研究论文",
-    "tags": [
-      "数据集",
-      "视频"
-    ],
-    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
-    "summaryStatus": "ai"
   }
 ]
