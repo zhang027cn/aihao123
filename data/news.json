@@ -1,53 +1,70 @@
 [
   {
-    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-    "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag error",
-    "published": "2026-12-30T18:17:47.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:medical journal nejm ai makes ai checks a standard part of peer review",
-    "category": "行业动态",
-    "tags": [
-      "医疗"
-    ],
-    "aiSummary": "NEJM AI 2027年起将AI辅助编辑检查纳入同行评审，以应对审稿人短缺。",
-    "summaryStatus": "ai"
-  },
-  {
-    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-    "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hun",
-    "published": "2026-12-30T17:35:15.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:elon musk s spacexsi reportedly trained grok on claude s answers",
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "link": "https://www.qbitai.com/2026/12/520277.html",
+    "summary": "",
+    "published": "2026-12-31T03:41:23.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:200 任务零样本泛化 89倍效率硬刚gpt ada 具身模型 支楞 起来了",
     "category": "大模型",
     "tags": [
-      "Grok",
-      "Claude",
-      "Anthropic"
+      "GPT"
     ],
-    "aiSummary": "SpaceX被曝秘密用Anthropic的Claude训练Grok，遭断供后仍用",
+    "aiSummary": "具身模型实现200+任务零样本泛化，效率较GPT-Ada提升89倍。",
     "summaryStatus": "ai"
   },
   {
-    "title": "When AI agents call, South Korea says it's OK to hang up",
-    "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up",
-    "published": "2026-12-30T16:38:56.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:when ai agents call south korea says it s ok to hang up",
-    "category": "智能体",
+    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+    "link": "https://www.qbitai.com/2026/12/520260.html",
+    "summary": "让前沿模型真正服务于生产",
+    "published": "2026-12-31T03:16:53.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:威云创达day 0支持sand ai新一代模型magi 2本地部署 加速ai视频创作技术落地",
+    "category": "应用落地",
     "tags": [
-      "Agent"
+      "落地"
     ],
-    "aiSummary": "韩国允许政府雇员挂断AI电话，相关应用用户激增50倍。",
-    "summaryStatus": "ai"
+    "summaryStatus": "ai",
+    "summaryError": "fetch failed",
+    "aiSummary": "威云创达Day 0支持Sand.ai MAGI-2本地部署，加速AI视频创作落地"
+  },
+  {
+    "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+    "link": "https://sspai.com/post/121983",
+    "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
+    "published": "2026-12-31T00:41:56.000Z",
+    "source": "少数派",
+    "sourceId": "sspai",
+    "lang": "zh",
+    "id": "sspai:派早报 阿里巴巴推出 qwen 系列新款模型等",
+    "category": "大模型",
+    "tags": [
+      "Qwen"
+    ],
+    "summaryStatus": "fallback",
+    "summaryError": "fetch failed"
+  },
+  {
+    "title": "How LLMs work, an intuitive and visual guide",
+    "link": "https://www.jonathanlhuang.com/llms/",
+    "published": "2026-12-30T16:38:29Z",
+    "points": 907,
+    "comments": 192,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51120884",
+    "category": "大模型",
+    "tags": [
+      "LLM"
+    ],
+    "summaryStatus": "ai",
+    "summaryError": "fetch failed",
+    "aiSummary": "大语言模型工作原理的直观可视化指南发布。"
   },
   {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -63,22 +80,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ]
-  },
-  {
-    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-    "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even he",
-    "published": "2026-12-30T14:46:24.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:bytedance launches seedworld a programmable world model for creating interactive",
-    "aiSummary": "字节跳动发布SeedWorld可编程世界模型，生成带物理与声音的4D交互世界。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "语音"
     ]
   },
   {
@@ -111,23 +112,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-    "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-",
-    "published": "2026-12-30T13:26:54.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:alibaba says qwen image 3 5 can preserve image details through hundreds of edits",
-    "aiSummary": "阿里巴巴发布Qwen-Image-3.5，支持数百次编辑保留细节、融合10张参考",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像",
-      "Qwen"
     ]
   },
   {
@@ -196,24 +180,6 @@
     ]
   },
   {
-    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-    "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero D",
-    "published": "2026-12-30T11:21:33.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic limits zero data retention for businesses using claude opus 5 6",
-    "aiSummary": "Anthropic将Claude Opus 5.6数据默认保留30天，即使有零保",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "商业"
-    ]
-  },
-  {
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
@@ -246,23 +212,6 @@
     ]
   },
   {
-    "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-    "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies f",
-    "published": "2026-12-30T10:08:23.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:alphabet calls the gemini code theft material but won t say whether model weight",
-    "aiSummary": "Alphabet称Gemini代码失窃重大，但未确认模型权重是否也被盗。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Gemini",
-      "开源权重"
-    ]
-  },
-  {
     "title": "Job titles of the future: Neural implant trainer",
     "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
     "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
@@ -272,22 +221,6 @@
     "lang": "en",
     "id": "techreview:job titles of the future neural implant trainer",
     "aiSummary": "神经植入训练师助渐冻症患者恢复语言，成未来职业。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-    "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-    "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate ",
-    "published": "2026-12-30T09:41:34.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:meta ai chief alexandr wang says his remarks about humans being so stupid that a",
-    "aiSummary": "Meta AI负责人称人类愚蠢将被AI取代，但澄清这只是思想实验。",
     "category": "行业动态",
     "summaryStatus": "ai",
     "tags": [
@@ -362,8 +295,8 @@
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "published": "2026-12-30T04:39:27Z",
-    "points": 1340,
-    "comments": 563,
+    "points": 1388,
+    "comments": 588,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -509,28 +442,11 @@
     ]
   },
   {
-    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-    "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-    "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified ",
-    "published": "2026-12-29T19:06:07.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:someone may have proved part of the grand unified theory of mathematics with ai",
-    "aiSummary": "匿名者用AI辅助证明朗兰兹纲领部分，代码达1800万行，疑为Anthropic数",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "GitHub"
-    ]
-  },
-  {
     "title": "Why Anthropic is a bad company",
     "link": "https://osano.ai/words/anthropic-is-evil",
     "published": "2026-12-29T18:35:08Z",
-    "points": 772,
-    "comments": 361,
+    "points": 780,
+    "comments": 364,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -564,8 +480,8 @@
     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
     "link": "https://github.com/simeronAI/marlin",
     "published": "2026-12-29T15:45:09Z",
-    "points": 593,
-    "comments": 154,
+    "points": 597,
+    "comments": 161,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -629,8 +545,8 @@
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "published": "2026-12-29T14:26:54Z",
-    "points": 1014,
-    "comments": 442,
+    "points": 1028,
+    "comments": 450,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -646,8 +562,8 @@
     "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "published": "2026-12-29T14:16:35Z",
-    "points": 1751,
-    "comments": 862,
+    "points": 1765,
+    "comments": 874,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -657,23 +573,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-    "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-    "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter intern",
-    "published": "2026-12-29T14:02:07.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:anthropic apologizes for secretly collecting claude users device data and says i",
-    "aiSummary": "Anthropic就秘密收集Claude用户设备数据道歉并承诺删除。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude"
     ]
   },
   {
@@ -728,7 +627,7 @@
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "published": "2026-12-29T11:37:46Z",
-    "points": 720,
+    "points": 722,
     "comments": 423,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -745,7 +644,7 @@
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "published": "2026-12-29T11:12:53Z",
-    "points": 661,
+    "points": 662,
     "comments": 265,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -776,24 +675,6 @@
     ]
   },
   {
-    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-    "link": "https://www.qbitai.com/2026/12/520049.html",
-    "summary": "连夜换上DeepSeek",
-    "published": "2026-12-29T09:20:50.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:a社无底线 白嫖完开源工具转头就封作者 alphafold2作者还质疑claude会泄密",
-    "aiSummary": "A社白嫖开源工具后封作者，AlphaFold2作者质疑Claude泄密，连夜换D",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude",
-      "开源",
-      "DeepSeek"
-    ]
-  },
-  {
     "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
     "link": "https://sspai.com/post/121846",
     "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
@@ -810,29 +691,11 @@
     ]
   },
   {
-    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-    "link": "https://www.qbitai.com/2026/12/520043.html",
-    "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-    "published": "2026-12-29T07:58:20.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:openai 初代机器人负责人 倒戈 端到端学习十年 不如让大模型替人写代码",
-    "aiSummary": "OpenAI初代机器人负责人倒戈，称端到端学习十年不如让大模型替人写代码。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "OpenAI",
-      "大模型",
-      "机器人"
-    ]
-  },
-  {
     "title": "Removing a fraud prevention test from Claude",
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "published": "2026-12-29T01:18:53Z",
-    "points": 1119,
-    "comments": 780,
+    "points": 1126,
+    "comments": 785,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -881,24 +744,24 @@
     "link": "https://edison-land.github.io/fraude/?lang=en",
     "published": "2026-12-28T20:39:57Z",
     "points": 535,
-    "comments": 117,
+    "comments": 119,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51093899",
+    "aiSummary": "Anthropic设立耻辱墙，曝光AI领域欺诈行为。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic"
-    ],
-    "aiSummary": "Anthropic设立耻辱墙，曝光AI领域欺诈行为。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "link": "https://github.com/LayoutXML/Umber-Finch-check",
     "published": "2026-12-28T20:36:56Z",
-    "points": 1149,
-    "comments": 394,
+    "points": 1151,
+    "comments": 395,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -914,8 +777,8 @@
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "published": "2026-12-28T20:36:07Z",
-    "points": 2065,
-    "comments": 524,
+    "points": 2069,
+    "comments": 526,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -948,8 +811,8 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 899,
-    "comments": 429,
+    "points": 904,
+    "comments": 430,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1047,7 +910,7 @@
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
     "points": 1156,
-    "comments": 2403,
+    "comments": 2410,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1063,7 +926,7 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2123,
+    "points": 2124,
     "comments": 885,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1080,8 +943,8 @@
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3084,
-    "comments": 812,
+    "points": 3087,
+    "comments": 813,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1104,19 +967,19 @@
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51080048",
+    "aiSummary": "苹果M4 Max芯片在Linux系统下电池续航提升达2.8倍。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "苹果M4 Max芯片在Linux系统下电池续航提升达2.8倍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "published": "2026-12-27T23:05:55Z",
     "points": 632,
-    "comments": 449,
+    "comments": 450,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1333,8 +1196,8 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1906,
-    "comments": 1380,
+    "points": 1910,
+    "comments": 1383,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1385,7 +1248,7 @@
     "link": "https://news.ycombinator.com/item?id=51053147",
     "published": "2026-12-25T19:53:20Z",
     "points": 655,
-    "comments": 959,
+    "comments": 960,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1511,12 +1374,12 @@
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51039008",
+    "aiSummary": "ARM黑苹果实现AMD RDNA3显卡Metal驱动支持。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "GPU"
-    ],
-    "aiSummary": "ARM黑苹果实现AMD RDNA3显卡Metal驱动支持。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -1583,23 +1446,6 @@
     "summaryStatus": "ai",
     "tags": [
       "数据集"
-    ]
-  },
-  {
-    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "link": "https://devin.ai/blog/neon-vs-opus",
-    "published": "2026-12-23T23:51:07Z",
-    "points": 574,
-    "comments": 213,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51030851",
-    "aiSummary": "Neon与Opus对比评测，揭示基准测试无法反映的真实差异。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "基准"
     ]
   },
   {
@@ -1999,5 +1845,155 @@
       "Agentic",
       "Agent"
     ]
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "published": "2026-12-21T16:00:00.000Z",
+    "source": "Google AI Blog",
+    "sourceId": "google-ai",
+    "lang": "en",
+    "id": "google-ai:70 of our most helpful tips and prompts of 2026",
+    "category": "大模型",
+    "tags": [
+      "Gemini"
+    ],
+    "aiSummary": "谷歌分享2026年70条Gemini等AI产品实用提示与指令",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "published": "2026-12-21T14:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:introducing openai voyager",
+    "category": "研究论文",
+    "tags": [
+      "OpenAI",
+      "研究"
+    ],
+    "aiSummary": "OpenAI推Voyager，助企业与研究者获AI新能力，攻克难题。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "published": "2026-12-21T12:00:51.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:the answer is no what comes next after americans voted against data centers",
+    "category": "芯片算力",
+    "tags": [
+      "数据中心"
+    ],
+    "aiSummary": "美国人投票反对数据中心，2027年AI发展面临重大变数。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "published": "2026-12-21T06:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:gpt ada helps physicists make progress on decades old problems",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "aiSummary": "物理学家借助GPT-Ada建模加速宇宙，并更接近实时模拟标准模型。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "published": "2026-12-21T05:44:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:the next generation of game development",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "aiSummary": "OpenAI用GPT-Ada两周开发两款游戏，展示下一代游戏开发。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Fetching and streaming user-provided URLs with safehttpx",
+    "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they ",
+    "published": "2026-12-21T04:55:00.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:fetching and streaming user provided urls with safehttpx",
+    "category": "研究论文",
+    "tags": [
+      "研究"
+    ],
+    "aiSummary": "safehttpx 安全获取用户 URL，防止服务端请求伪造攻击",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "published": "2026-12-21T00:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:hebbia gets the right answer in 40 fewer steps with gpt 6 3",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "aiSummary": "Hebbia借助GPT-6.3 Astra，帮交易团队减少40%步骤，更专注分析",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "published": "2026-12-21T00:00:00.000Z",
+    "source": "OpenAI News",
+    "sourceId": "openai",
+    "lang": "en",
+    "id": "openai:introducing gpt 6 2 cyber and cyber critical models in daybreak",
+    "category": "大模型",
+    "tags": [
+      "GPT",
+      "研究",
+      "安全",
+      "OpenAI"
+    ],
+    "aiSummary": "OpenAI发布GPT-6.2 Cyber网络安全模型，用于漏洞研究与二进制逆向",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "The Web Component (Datasette Advent Day 20)",
+    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and ",
+    "published": "2026-12-20T22:50:17.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:the web component datasette advent day 20",
+    "category": "研究论文",
+    "tags": [
+      "数据集",
+      "视频"
+    ],
+    "aiSummary": "Datasette Lite 推出 Web 组件，可在浏览器中运行 Datase",
+    "summaryStatus": "ai"
   }
 ]
