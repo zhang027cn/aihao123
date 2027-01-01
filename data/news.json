@@ -1,5 +1,71 @@
 [
   {
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+    "published": "2027-01-01T12:00:59.000Z",
+    "source": "Ars Technica AI",
+    "sourceId": "ars-ai",
+    "lang": "en",
+    "id": "ars-ai:physical ai s big year came with warning signs of a possible slowdown",
+    "category": "行业动态",
+    "tags": [
+      "机器人"
+    ],
+    "aiSummary": "物理AI今年迎来大年，但已现放缓迹象，正重塑工作、战争与机器人供应链。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after ",
+    "published": "2027-01-01T09:01:47.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:openai s desktop app kept sending local code to its servers despite privacy opt ",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "aiSummary": "OpenAI 桌面版应用即使用户关闭分析功能，仍将本地代码明文上传至服务器。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+    "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Cl",
+    "published": "2027-01-01T08:01:11.000Z",
+    "source": "The Decoder",
+    "sourceId": "the-decoder",
+    "lang": "en",
+    "id": "the-decoder:anthropic discloses a second claude data leak involving fraud detection vendor s",
+    "category": "大模型",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "aiSummary": "Anthropic 披露 Claude 第二次数据泄露，涉反欺诈商 Sift，或",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Quoting Ben Collins",
+    "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.",
+    "published": "2027-01-01T01:39:12.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:quoting ben collins",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Ben Collins分享其新年决心：凡被某作品打动，就主动联系创作者致谢。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "unkernel",
     "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
     "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that projec",
@@ -8,12 +74,12 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:unkernel",
+    "aiSummary": "Pooya Parsa 推出 unkernel，把真实 Linux 内核编译成",
     "category": "开源",
+    "summaryStatus": "ai",
     "tags": [
       "开源"
-    ],
-    "aiSummary": "Pooya Parsa 推出 unkernel，把真实 Linux 内核编译成",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Grok 5 and River-1-Base",
@@ -24,11 +90,28 @@
     "sourceId": "simonwillison",
     "lang": "en",
     "id": "simonwillison:grok 5 and river 1 base",
+    "aiSummary": "2026年末两家实验室同日发布新模型，SpaceX超级智能推出Grok 5。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "Grok"
+    ]
+  },
+  {
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+    "link": "https://news.ycombinator.com/item?id=51139671",
+    "published": "2026-12-31T22:33:02Z",
+    "points": 707,
+    "comments": 517,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51139671",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "2026年末两家实验室同日发布新模型，SpaceX超级智能推出Grok 5。",
+    "aiSummary": "HN 用户称 Opus 5.5 正激进地核查许可证。",
     "summaryStatus": "ai"
   },
   {
@@ -40,11 +123,28 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:ai is coming up with math that even experts find strange",
+    "aiSummary": "AI 正提出连专家都感到陌生的新型数学，显示其已能自主产生新想法。",
+    "category": "行业动态",
+    "summaryStatus": "ai",
+    "tags": [
+      "行业动态"
+    ]
+  },
+  {
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "link": "https://river.ai/river-1-base",
+    "published": "2026-12-31T18:35:42Z",
+    "points": 908,
+    "comments": 227,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51136885",
     "category": "行业动态",
     "tags": [
       "行业动态"
     ],
-    "aiSummary": "AI 正提出连专家都感到陌生的新型数学，显示其已能自主产生新想法。",
+    "aiSummary": "River-1-Base 发布，为 2.66 万亿参数的开源权重模型。",
     "summaryStatus": "ai"
   },
   {
@@ -56,46 +156,46 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:the ai graveyard a running list of projects and startups that didn t make it",
+    "aiSummary": "苹果Siri AI多次延迟，OpenAI超级应用发布混乱，AI失败项目清单公布。",
     "category": "行业动态",
+    "summaryStatus": "lazy",
     "tags": [
       "OpenAI"
-    ],
-    "aiSummary": "苹果Siri AI多次延迟，OpenAI超级应用发布混乱，AI失败项目清单公布。",
-    "summaryStatus": "lazy"
+    ]
   },
   {
     "title": "Claude Sift Beacon Evidence",
     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "published": "2026-12-31T16:22:24Z",
-    "points": 638,
-    "comments": 533,
+    "points": 917,
+    "comments": 613,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51134890",
+    "aiSummary": "该资讯仅有标题“Claude Sift Beacon Evidence”，无摘要",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "该资讯仅有标题“Claude Sift Beacon Evidence”，无摘要",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "ChatGPT Desktop uploads local code with training and analytics off",
     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "published": "2026-12-31T15:01:25Z",
-    "points": 1302,
-    "comments": 463,
+    "points": 1422,
+    "comments": 490,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51133672",
+    "aiSummary": "ChatGPT 桌面版可上传本地代码，训练与分析功能已关闭。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "GPT"
-    ],
-    "aiSummary": "ChatGPT 桌面版可上传本地代码，训练与分析功能已关闭。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
@@ -208,12 +308,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:这年头具身大模型的就业面 属实有点广了啊",
+    "aiSummary": "具身大模型能力正被拓展到更多行业作业场景，就业面显著拓宽。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型"
-    ],
-    "aiSummary": "具身大模型能力正被拓展到更多行业作业场景，就业面显著拓宽。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
@@ -224,12 +324,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:亚历山大王因 反人类 热搜了 痛批人类太弱智 ai创业都会被巨头创飞",
+    "aiSummary": "亚历山大王因痛批人类“弱智”登上热搜，并称AI创业会被巨头创飞。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "亚历山大王因痛批人类“弱智”登上热搜，并称AI创业会被巨头创飞。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
@@ -240,12 +340,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:马未都谈ai短剧 中国人的审美 三千年来一直在由雅到俗",
+    "aiSummary": "马未都称中国人审美三千年来由雅到俗，唐诗宋词元曲明清小说直至AI短剧。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "马未都称中国人审美三千年来由雅到俗，唐诗宋词元曲明清小说直至AI短剧。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "清华三兄弟：Skydive还需要更本质的创新",
@@ -256,12 +356,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:清华三兄弟 skydive还需要更本质的创新",
+    "aiSummary": "清华三兄弟推出时空稀疏视觉大模型XeeAGI，并指出Skydive仍需更本质创新",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "大模型"
-    ],
-    "aiSummary": "清华三兄弟推出时空稀疏视觉大模型XeeAGI，并指出Skydive仍需更本质创新",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
@@ -272,12 +372,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:全球ai最野考场竟藏在b站 还炸出了顶尖模型厂商",
+    "aiSummary": "B站成全球AI最野考场，连10后都进了命题组，炸出顶尖模型厂商。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "B站成全球AI最野考场，连10后都进了命题组，炸出顶尖模型厂商。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
@@ -288,12 +388,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:manifold ai流形空间获超 3 亿元a1轮融资 构建国产 具身 astra",
+    "aiSummary": "Manifold AI流形空间完成超3亿元A1轮融资，推进国产具身智能。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Manifold AI流形空间完成超3亿元A1轮融资，推进国产具身智能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
@@ -304,12 +404,12 @@
     "sourceId": "qbitai",
     "lang": "zh",
     "id": "qbitai:国际双榜 sota 百曜科技发布 rsi 生命科学研发智能体 halo",
+    "aiSummary": "百曜科技发布生命科学研发智能体 Halo，内测版 CellAura 开放邀请制内",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "智能体"
-    ],
-    "aiSummary": "百曜科技发布生命科学研发智能体 Halo，内测版 CellAura 开放邀请制内",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -413,8 +513,8 @@
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "published": "2026-12-30T16:38:29Z",
-    "points": 1126,
-    "comments": 238,
+    "points": 1138,
+    "comments": 244,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -430,8 +530,8 @@
     "title": "Shrooms.md – recreational drugs for your agent",
     "link": "https://github.com/xraymemory/shrooms.md",
     "published": "2026-12-30T16:34:35Z",
-    "points": 699,
-    "comments": 187,
+    "points": 706,
+    "comments": 191,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -457,22 +557,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ]
-  },
-  {
-    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-    "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even he",
-    "published": "2026-12-30T14:46:24.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:bytedance launches seedworld a programmable world model for creating interactive",
-    "aiSummary": "字节跳动发布SeedWorld可编程世界模型，生成带物理与声音的4D交互世界。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "语音"
     ]
   },
   {
@@ -505,23 +589,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-    "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-",
-    "published": "2026-12-30T13:26:54.000Z",
-    "source": "The Decoder",
-    "sourceId": "the-decoder",
-    "lang": "en",
-    "id": "the-decoder:alibaba says qwen image 3 5 can preserve image details through hundreds of edits",
-    "aiSummary": "阿里巴巴发布Qwen-Image-3.5，支持数百次编辑保留细节、融合10张参考",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "图像",
-      "Qwen"
     ]
   },
   {
@@ -609,8 +676,8 @@
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "published": "2026-12-30T04:39:27Z",
-    "points": 1426,
-    "comments": 606,
+    "points": 1429,
+    "comments": 607,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -681,14 +748,14 @@
     "sourceId": "hf-blog",
     "lang": "en",
     "id": "hf-blog:agentic resource discovery 1 0 and banyan connecting agents to the world s open ",
+    "aiSummary": "发布 Agentic Resource Discovery 1.0 与 Bany",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agentic",
       "Agent",
       "禁令"
-    ],
-    "aiSummary": "发布 Agentic Resource Discovery 1.0 与 Bany",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -777,8 +844,8 @@
     "title": "Why Anthropic is a bad company",
     "link": "https://osano.ai/words/anthropic-is-evil",
     "published": "2026-12-29T18:35:08Z",
-    "points": 792,
-    "comments": 370,
+    "points": 795,
+    "comments": 371,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -860,8 +927,8 @@
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "published": "2026-12-29T14:26:54Z",
-    "points": 1041,
-    "comments": 452,
+    "points": 1044,
+    "comments": 455,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -877,8 +944,8 @@
     "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "published": "2026-12-29T14:16:35Z",
-    "points": 1778,
-    "comments": 881,
+    "points": 1780,
+    "comments": 883,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -942,7 +1009,7 @@
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "published": "2026-12-29T11:37:46Z",
-    "points": 726,
+    "points": 727,
     "comments": 423,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -959,7 +1026,7 @@
     "title": "Anthropic removes Claude feature that silently scanned your devices",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "published": "2026-12-29T11:12:53Z",
-    "points": 665,
+    "points": 666,
     "comments": 265,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -971,22 +1038,6 @@
     "tags": [
       "Anthropic",
       "Claude"
-    ]
-  },
-  {
-    "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-    "link": "https://sspai.com/post/121846",
-    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-    "published": "2026-12-29T09:03:00.000Z",
-    "source": "少数派",
-    "sourceId": "sspai",
-    "lang": "zh",
-    "id": "sspai:社区速递 172 徕卡 q2 monochrom 国行 apple 智能与派友 ai 账单",
-    "aiSummary": "少数派重启Matrix周报，汇总徕卡Q2、国行Apple智能等社区内容。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -1042,7 +1093,7 @@
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "link": "https://github.com/LayoutXML/Umber-Finch-check",
     "published": "2026-12-28T20:36:56Z",
-    "points": 1156,
+    "points": 1159,
     "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1059,18 +1110,18 @@
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "published": "2026-12-28T20:36:07Z",
-    "points": 2076,
+    "points": 2078,
     "comments": 528,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51093837",
+    "aiSummary": "一篇题为《Time to DeClaude》的文章发布，但未附摘要，具体内容未知",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "一篇题为《Time to DeClaude》的文章发布，但未附摘要，具体内容未知",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -1093,7 +1144,7 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 912,
+    "points": 913,
     "comments": 431,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1176,7 +1227,7 @@
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
     "points": 1158,
-    "comments": 2426,
+    "comments": 2432,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1192,24 +1243,24 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2130,
+    "points": 2134,
     "comments": 890,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51083345",
+    "aiSummary": "该资讯仅有标题“Im Exhausted”，无摘要，缺乏实质内容，无法总结。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "该资讯仅有标题“Im Exhausted”，无摘要，缺乏实质内容，无法总结。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3096,
+    "points": 3101,
     "comments": 814,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1227,8 +1278,8 @@
     "title": "M4 Max on Linux: up to 2.8× the battery life",
     "link": "https://axxzywastaken.github.io/aurora-feed/",
     "published": "2026-12-28T00:56:44Z",
-    "points": 767,
-    "comments": 378,
+    "points": 768,
+    "comments": 377,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1293,7 +1344,7 @@
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "link": "http://chunkofcoal.com/posts/gpu-json/",
     "published": "2026-12-27T16:51:00Z",
-    "points": 673,
+    "points": 674,
     "comments": 116,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1394,7 +1445,7 @@
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
     "points": 1208,
-    "comments": 478,
+    "comments": 479,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1407,28 +1458,11 @@
     ]
   },
   {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "published": "2026-12-26T15:33:02Z",
-    "points": 636,
-    "comments": 336,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51062162",
-    "aiSummary": "使用Opus 5.6时，建议用其他提供商检查项目和技能。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1918,
-    "comments": 1384,
+    "points": 1920,
+    "comments": 1388,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1593,23 +1627,6 @@
     "tags": [
       "Claude",
       "GPT"
-    ]
-  },
-  {
-    "title": "AI is giving people an extreme case of future shock",
-    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-    "published": "2026-12-24T10:00:00.000Z",
-    "source": "MIT Tech Review",
-    "sourceId": "techreview",
-    "lang": "en",
-    "id": "techreview:ai is giving people an extreme case of future shock",
-    "aiSummary": "AI在人们休闲时默默工作，让人产生未来冲击感。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude"
     ]
   },
   {
@@ -1973,23 +1990,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "summary": "",
-    "published": "2026-12-21T17:08:49.000Z",
-    "source": "Hugging Face Blog",
-    "sourceId": "hf-blog",
-    "lang": "en",
-    "id": "hf-blog:from prompt to action agentic control of microduck in isaac sim and jetson orin ",
-    "aiSummary": "研究者在Isaac Sim和Jetson Orin Nano上实现Microdu",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Agentic",
-      "Agent"
     ]
   }
 ]
