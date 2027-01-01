@@ -1,5 +1,103 @@
 [
   {
+    "title": "unkernel",
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that projec",
+    "published": "2026-12-31T23:47:39.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:unkernel",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "Pooya Parsa 推出 unkernel，把真实 Linux 内核编译成",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Grok 5 and River-1-Base",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmark",
+    "published": "2026-12-31T23:33:36.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:grok 5 and river 1 base",
+    "category": "芯片算力",
+    "tags": [
+      "Grok"
+    ],
+    "aiSummary": "2026年末两家实验室同日发布新模型，SpaceX超级智能推出Grok 5。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "published": "2026-12-31T19:27:58.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:ai is coming up with math that even experts find strange",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "AI 正提出连专家都感到陌生的新型数学，显示其已能自主产生新想法。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "published": "2026-12-31T18:30:00.000Z",
+    "source": "TechCrunch AI",
+    "sourceId": "techcrunch-ai",
+    "lang": "en",
+    "id": "techcrunch-ai:the ai graveyard a running list of projects and startups that didn t make it",
+    "category": "行业动态",
+    "tags": [
+      "OpenAI"
+    ],
+    "aiSummary": "苹果Siri AI多次延迟，OpenAI超级应用发布混乱，AI失败项目清单公布。",
+    "summaryStatus": "lazy"
+  },
+  {
+    "title": "Claude Sift Beacon Evidence",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "published": "2026-12-31T16:22:24Z",
+    "points": 638,
+    "comments": 533,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51134890",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "该资讯仅有标题“Claude Sift Beacon Evidence”，无摘要",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "published": "2026-12-31T15:01:25Z",
+    "points": 1302,
+    "comments": 463,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51133672",
+    "category": "大模型",
+    "tags": [
+      "GPT"
+    ],
+    "aiSummary": "ChatGPT 桌面版可上传本地代码，训练与分析功能已关闭。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
     "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
     "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of p",
@@ -8,14 +106,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:frontier radar 6 thinking in the age of its technological reproducibility",
+    "aiSummary": "Anthropic数学家Levent Alpöge用Claude证明黎曼猜想，称",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "summaryStatus": "ai",
-    "summaryError": "空响应（第 6 次）",
-    "aiSummary": "Anthropic数学家Levent Alpöge用Claude证明黎曼猜想，称"
+    ]
   },
   {
     "title": "Claude made a biology problem more complicated than it needed to be, critics say",
@@ -26,14 +123,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:claude made a biology problem more complicated than it needed to be critics say",
+    "aiSummary": "AI Claude被批把生物学问题复杂化，忽略约束，用可疑类比。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude",
       "研究",
       "融资"
-    ],
-    "aiSummary": "AI Claude被批把生物学问题复杂化，忽略约束，用可疑类比。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
@@ -44,12 +141,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:changing one word flips ai detector pangram s verdict from 100 percent ai to ful",
+    "aiSummary": "替换一词让AI检测器Pangram判定从全AI变全人类，CEO称改进中但系统仍不",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Claude"
-    ],
-    "aiSummary": "替换一词让AI检测器Pangram判定从全AI变全人类，CEO称改进中但系统仍不",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "2026’s biggest power play",
@@ -60,12 +157,12 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:2026 s biggest power play",
+    "aiSummary": "Meta新AI数据中心年耗电量为新奥尔良三倍，当地拟建三座燃气电厂应对。",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "数据中心"
-    ],
-    "aiSummary": "Meta新AI数据中心年耗电量为新奥尔良三倍，当地拟建三座燃气电厂应对。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
@@ -76,15 +173,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:anthropic fends off hackers as ceo dario amodei pledges to make security its top",
+    "aiSummary": "Anthropic CEO承诺安全为最高优先，调派优秀开发者加强防御。",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "安全",
       "端侧",
       "开发者"
-    ],
-    "aiSummary": "Anthropic CEO承诺安全为最高优先，调派优秀开发者加强防御。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Washington's latest encryption warning names the algorithms companies should replace first",
@@ -95,28 +192,123 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:washington s latest encryption warning names the algorithms companies should rep",
+    "aiSummary": "美国五机构点名优先替换的脆弱加密算法，推动后量子密码迁移。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "量子"
+    ]
+  },
+  {
+    "title": "这年头具身大模型的就业面，属实有点广了啊…",
+    "link": "https://www.qbitai.com/2026/12/520408.html",
+    "summary": "模型能力用于新的行业作业任务",
+    "published": "2026-12-31T08:16:03.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:这年头具身大模型的就业面 属实有点广了啊",
+    "category": "大模型",
+    "tags": [
+      "大模型"
     ],
-    "aiSummary": "美国五机构点名优先替换的脆弱加密算法，推动后量子密码迁移。",
+    "aiSummary": "具身大模型能力正被拓展到更多行业作业场景，就业面显著拓宽。",
     "summaryStatus": "ai"
   },
   {
-    "title": "Claude Sift Beacon Evidence",
-    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "published": "2026-12-31T08:50:46Z",
-    "points": 1006,
-    "comments": 376,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51130170",
+    "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+    "link": "https://www.qbitai.com/2026/12/520409.html",
+    "summary": "「我们真是一群弱智。」",
+    "published": "2026-12-31T08:08:17.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:亚历山大王因 反人类 热搜了 痛批人类太弱智 ai创业都会被巨头创飞",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "亚历山大王因痛批人类“弱智”登上热搜，并称AI创业会被巨头创飞。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+    "link": "https://www.qbitai.com/2026/12/520392.html",
+    "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+    "published": "2026-12-31T07:51:19.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:马未都谈ai短剧 中国人的审美 三千年来一直在由雅到俗",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "马未都称中国人审美三千年来由雅到俗，唐诗宋词元曲明清小说直至AI短剧。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "清华三兄弟：Skydive还需要更本质的创新",
+    "link": "https://www.qbitai.com/2026/12/520348.html",
+    "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+    "published": "2026-12-31T07:40:32.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:清华三兄弟 skydive还需要更本质的创新",
     "category": "大模型",
     "tags": [
-      "Claude"
+      "大模型"
     ],
-    "aiSummary": "Claude筛选信标证据，相关技术细节未披露。",
+    "aiSummary": "清华三兄弟推出时空稀疏视觉大模型XeeAGI，并指出Skydive仍需更本质创新",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+    "link": "https://www.qbitai.com/2026/12/520322.html",
+    "summary": "连10后都进命题组了",
+    "published": "2026-12-31T06:30:02.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:全球ai最野考场竟藏在b站 还炸出了顶尖模型厂商",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "B站成全球AI最野考场，连10后都进了命题组，炸出顶尖模型厂商。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+    "link": "https://www.qbitai.com/2026/12/520317.html",
+    "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+    "published": "2026-12-31T05:28:39.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:manifold ai流形空间获超 3 亿元a1轮融资 构建国产 具身 astra",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "Manifold AI流形空间完成超3亿元A1轮融资，推进国产具身智能。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "link": "https://www.qbitai.com/2026/12/520306.html",
+    "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+    "published": "2026-12-31T05:21:39.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:国际双榜 sota 百曜科技发布 rsi 生命科学研发智能体 halo",
+    "category": "智能体",
+    "tags": [
+      "智能体"
+    ],
+    "aiSummary": "百曜科技发布生命科学研发智能体 Halo，内测版 CellAura 开放邀请制内",
     "summaryStatus": "ai"
   },
   {
@@ -160,12 +352,12 @@
     "sourceId": "sspai",
     "lang": "zh",
     "id": "sspai:派早报 阿里巴巴推出 qwen 系列新款模型等",
+    "aiSummary": "阿里巴巴推出Qwen系列新款模型，deepin 27正式版发布，Pixel将移除",
     "category": "大模型",
+    "summaryStatus": "lazy",
     "tags": [
       "Qwen"
-    ],
-    "aiSummary": "阿里巴巴推出Qwen系列新款模型，deepin 27正式版发布，Pixel将移除",
-    "summaryStatus": "lazy"
+    ]
   },
   {
     "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
@@ -176,12 +368,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:medical journal nejm ai makes ai checks a standard part of peer review",
+    "aiSummary": "NEJM AI 2027年起将AI辅助编辑检查纳入同行评审，以应对审稿人短缺。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "医疗"
-    ],
-    "aiSummary": "NEJM AI 2027年起将AI辅助编辑检查纳入同行评审，以应对审稿人短缺。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
@@ -192,14 +384,14 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:elon musk s spacexsi reportedly trained grok on claude s answers",
+    "aiSummary": "SpaceX被曝秘密用Anthropic的Claude训练Grok，遭断供后仍用",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Grok",
       "Claude",
       "Anthropic"
-    ],
-    "aiSummary": "SpaceX被曝秘密用Anthropic的Claude训练Grok，遭断供后仍用",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "When AI agents call, South Korea says it's OK to hang up",
@@ -210,19 +402,19 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:when ai agents call south korea says it s ok to hang up",
+    "aiSummary": "韩国允许政府雇员挂断AI电话，相关应用用户激增50倍。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "韩国允许政府雇员挂断AI电话，相关应用用户激增50倍。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "published": "2026-12-30T16:38:29Z",
-    "points": 1100,
-    "comments": 233,
+    "points": 1126,
+    "comments": 238,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -238,18 +430,18 @@
     "title": "Shrooms.md – recreational drugs for your agent",
     "link": "https://github.com/xraymemory/shrooms.md",
     "published": "2026-12-30T16:34:35Z",
-    "points": 664,
-    "comments": 184,
+    "points": 699,
+    "comments": 187,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51120843",
+    "aiSummary": "Shrooms.md为AI代理提供娱乐性“药物”功能。",
     "category": "智能体",
+    "summaryStatus": "ai",
     "tags": [
       "Agent"
-    ],
-    "aiSummary": "Shrooms.md为AI代理提供娱乐性“药物”功能。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -276,12 +468,12 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:bytedance launches seedworld a programmable world model for creating interactive",
+    "aiSummary": "字节跳动发布SeedWorld可编程世界模型，生成带物理与声音的4D交互世界。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "语音"
-    ],
-    "aiSummary": "字节跳动发布SeedWorld可编程世界模型，生成带物理与声音的4D交互世界。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -324,13 +516,13 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:alibaba says qwen image 3 5 can preserve image details through hundreds of edits",
+    "aiSummary": "阿里巴巴发布Qwen-Image-3.5，支持数百次编辑保留细节、融合10张参考",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "图像",
       "Qwen"
-    ],
-    "aiSummary": "阿里巴巴发布Qwen-Image-3.5，支持数百次编辑保留细节、融合10张参考",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -382,22 +574,6 @@
     ]
   },
   {
-    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-    "link": "https://www.qbitai.com/2026/12/520127.html",
-    "summary": "10余款新品齐发，开发者突破100万",
-    "published": "2026-12-30T11:51:56.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:国产gpu高光时刻 这片晶圆 纯国产的",
-    "aiSummary": "国产GPU高光时刻：10余款新品齐发，开发者突破100万。",
-    "category": "芯片算力",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPU"
-    ]
-  },
-  {
     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
@@ -411,22 +587,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-    "link": "https://www.qbitai.com/2026/12/520116.html",
-    "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-    "published": "2026-12-30T10:13:28.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:元点机器人达成全球首个5000台消费级人形机器人量产交付 全球首度开放消费级人形机器人量产工厂",
-    "aiSummary": "元点机器人完成全球首个5000台消费级人形机器人量产交付。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
     ]
   },
   {
@@ -446,75 +606,11 @@
     ]
   },
   {
-    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-    "link": "https://www.qbitai.com/2026/12/520106.html",
-    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-    "published": "2026-12-30T08:09:17.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:高德发布具身仿真平台abot sim 0 打通具身仿真训练全链路 真机补拣货成功率超90",
-    "aiSummary": "高德发布具身仿真平台ABot-Sim 0，打通训练全链路，真机补拣货成功率超90",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-    "link": "https://www.qbitai.com/2026/12/520099.html",
-    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-    "published": "2026-12-30T07:52:09.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:小米发布xiaomi robotics 2 走向真实世界的通用机器人基座模型",
-    "aiSummary": "小米发布国内首个真实场景开箱即用的通用机器人基座模型。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
-    ]
-  },
-  {
-    "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-    "link": "https://www.qbitai.com/2026/12/520088.html",
-    "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-    "published": "2026-12-30T06:13:28.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:b站 ai无限竞技场 年度测评趋势 00后创作者占比超五成 生活兴趣测评更受青睐",
-    "aiSummary": "B站发布AI测评趋势：00后创作者占比超五成，生活兴趣类测评更受欢迎。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-    "link": "https://www.qbitai.com/2026/12/520085.html",
-    "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-    "published": "2026-12-30T06:06:28.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:阿里发布新一代语音模型qwen audio 4 语音合成登顶全球第一",
-    "aiSummary": "阿里发布Qwen-Audio-4语音模型，语音合成能力登顶全球第一。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Qwen"
-    ]
-  },
-  {
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "published": "2026-12-30T04:39:27Z",
-    "points": 1412,
-    "comments": 604,
+    "points": 1426,
+    "comments": 606,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -575,6 +671,24 @@
     "tags": [
       "行业动态"
     ]
+  },
+  {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "summary": "",
+    "published": "2026-12-30T00:00:00.000Z",
+    "source": "Hugging Face Blog",
+    "sourceId": "hf-blog",
+    "lang": "en",
+    "id": "hf-blog:agentic resource discovery 1 0 and banyan connecting agents to the world s open ",
+    "category": "智能体",
+    "tags": [
+      "Agentic",
+      "Agent",
+      "禁令"
+    ],
+    "aiSummary": "发布 Agentic Resource Discovery 1.0 与 Bany",
+    "summaryStatus": "ai"
   },
   {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -663,8 +777,8 @@
     "title": "Why Anthropic is a bad company",
     "link": "https://osano.ai/words/anthropic-is-evil",
     "published": "2026-12-29T18:35:08Z",
-    "points": 788,
-    "comments": 368,
+    "points": 792,
+    "comments": 370,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -692,23 +806,6 @@
       "英伟达",
       "机器人",
       "半导体"
-    ]
-  },
-  {
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "link": "https://github.com/simeronAI/marlin",
-    "published": "2026-12-29T15:45:09Z",
-    "points": 599,
-    "comments": 165,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51105330",
-    "aiSummary": "Marlin-4B仅2.6GB，以115T/s速度超越Mistral 24B和G",
-    "category": "开源",
-    "summaryStatus": "ai",
-    "tags": [
-      "Mistral"
     ]
   },
   {
@@ -763,7 +860,7 @@
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
     "published": "2026-12-29T14:26:54Z",
-    "points": 1040,
+    "points": 1041,
     "comments": 452,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -780,8 +877,8 @@
     "title": "Unauthorized exfiltration from a testing environment",
     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "published": "2026-12-29T14:16:35Z",
-    "points": 1776,
-    "comments": 879,
+    "points": 1778,
+    "comments": 881,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -845,7 +942,7 @@
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "published": "2026-12-29T11:37:46Z",
-    "points": 725,
+    "points": 726,
     "comments": 423,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -877,22 +974,6 @@
     ]
   },
   {
-    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-    "link": "https://www.qbitai.com/2026/12/520070.html",
-    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-    "published": "2026-12-29T09:43:52.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:周鸿祎 智能体将成未来网络攻防主体 360推出ai全自动防御体系",
-    "aiSummary": "周鸿祎称智能体将成网络攻防主体，360推出AI全自动防御体系。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "智能体"
-    ]
-  },
-  {
     "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
     "link": "https://sspai.com/post/121846",
     "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
@@ -912,8 +993,8 @@
     "title": "Removing a fraud prevention test from Claude",
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "published": "2026-12-29T01:18:53Z",
-    "points": 1128,
-    "comments": 790,
+    "points": 1131,
+    "comments": 799,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -962,7 +1043,7 @@
     "link": "https://github.com/LayoutXML/Umber-Finch-check",
     "published": "2026-12-28T20:36:56Z",
     "points": 1156,
-    "comments": 395,
+    "comments": 396,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -978,8 +1059,8 @@
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "published": "2026-12-28T20:36:07Z",
-    "points": 2074,
-    "comments": 526,
+    "points": 2076,
+    "comments": 528,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -988,8 +1069,8 @@
     "tags": [
       "Claude"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "一篇题为《Time to DeClaude》的文章发布，但未附摘要，具体内容未知",
+    "summaryStatus": "ai"
   },
   {
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -1012,7 +1093,7 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 908,
+    "points": 912,
     "comments": 431,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1029,8 +1110,8 @@
     "title": "Claymation with Three.js",
     "link": "https://github.com/fournarin/claymation",
     "published": "2026-12-28T16:52:49Z",
-    "points": 963,
-    "comments": 159,
+    "points": 964,
+    "comments": 161,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1094,8 +1175,8 @@
     "title": "US launches airstrikes on Cuba",
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
-    "points": 1157,
-    "comments": 2425,
+    "points": 1158,
+    "comments": 2426,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1111,8 +1192,8 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2129,
-    "comments": 887,
+    "points": 2130,
+    "comments": 890,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1121,15 +1202,15 @@
     "tags": [
       "行业动态"
     ],
-    "summaryStatus": "fallback",
-    "summaryError": "空响应（第 6 次）"
+    "aiSummary": "该资讯仅有标题“Im Exhausted”，无摘要，缺乏实质内容，无法总结。",
+    "summaryStatus": "ai"
   },
   {
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3091,
-    "comments": 813,
+    "points": 3096,
+    "comments": 814,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1157,24 +1238,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "published": "2026-12-27T23:05:55Z",
-    "points": 634,
-    "comments": 450,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51079241",
-    "aiSummary": "Anthropic工程师称Claude在特定情况下应被允许杀人。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Claude"
     ]
   },
   {
@@ -1294,23 +1357,6 @@
     ]
   },
   {
-    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "link": "https://www.nippon.com/en/articles/-/58275",
-    "published": "2026-12-27T09:16:39Z",
-    "points": 580,
-    "comments": 282,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51072023",
-    "aiSummary": "日本年度词汇“gyurareru”指因AI失业。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -1348,7 +1394,7 @@
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "published": "2026-12-26T16:19:19Z",
     "points": 1208,
-    "comments": 476,
+    "comments": 478,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1381,7 +1427,7 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1914,
+    "points": 1918,
     "comments": 1384,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1426,23 +1472,6 @@
       "监管",
       "研究",
       "安全对齐"
-    ]
-  },
-  {
-    "title": "Ask HN: What fiction books have you been reading in 2026?",
-    "link": "https://news.ycombinator.com/item?id=51053147",
-    "published": "2026-12-25T19:53:20Z",
-    "points": 656,
-    "comments": 960,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51053147",
-    "aiSummary": "Hacker News 网友热议 2026 年读过的虚构小说。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -1597,40 +1626,6 @@
     "summaryStatus": "ai",
     "tags": [
       "数据集"
-    ]
-  },
-  {
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "published": "2026-12-23T22:19:38.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:sam altman proposes a new federal agency says ai safety requires the attention o",
-    "aiSummary": "奥特曼提议设立新联邦机构，称AI安全需政府介入。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "安全对齐"
-    ]
-  },
-  {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "published": "2026-12-23T18:51:10.000Z",
-    "source": "TechCrunch AI",
-    "sourceId": "techcrunch-ai",
-    "lang": "en",
-    "id": "techcrunch-ai:inside anthropic ai agents run the show and humans try to catch up",
-    "aiSummary": "Anthropic由数万AI智能体运营，人类努力追赶。",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "Anthropic",
-      "Agent",
-      "研究"
     ]
   },
   {
