@@ -1,5 +1,40 @@
 [
   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI",
+    "published": "2027-01-01T23:58:18.000Z",
+    "source": "Simon Willison",
+    "sourceId": "simonwillison",
+    "lang": "en",
+    "id": "simonwillison:2026 in llms the year of tools in a loop",
+    "category": "大模型",
+    "tags": [
+      "LLM",
+      "Anthropic",
+      "商业",
+      "Agent"
+    ],
+    "aiSummary": "2026年LLM进入工具循环时代，智能体成实用软件，软件开发方式被彻底改变。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+    "published": "2027-01-01T21:08:31.000Z",
+    "source": "The Verge AI",
+    "sourceId": "verge-ai",
+    "lang": "en",
+    "id": "verge-ai:plaud says a hacker may have accessed your private recordings and conversations",
+    "category": "行业动态",
+    "tags": [
+      "语音"
+    ],
+    "aiSummary": "Plaud 宣布数据泄露，黑客可能已访问用户的私人录音与对话记录。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "How to regain control of your feed if you’re sticking with social media",
     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
@@ -8,12 +43,12 @@
     "sourceId": "techcrunch-ai",
     "lang": "en",
     "id": "techcrunch-ai:how to regain control of your feed if you re sticking with social media",
+    "aiSummary": "若暂时不放弃社交媒体，可通过调整设置重新掌控信息流。",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "若暂时不放弃社交媒体，可通过调整设置重新掌控信息流。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
@@ -24,12 +59,29 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:hackers had a busy holiday season as ai made cyberattacks cheaper and easier to ",
+    "aiSummary": "微软研究指出AI让网络攻击更廉价、更易自动化，假期期间多起攻击迫使法国关停公共服",
     "category": "应用落地",
+    "summaryStatus": "ai",
     "tags": [
       "商业",
       "研究"
+    ]
+  },
+  {
+    "title": "TRELLIS.3",
+    "link": "https://microsoft.github.io/TRELLIS.3/",
+    "published": "2027-01-01T17:06:58Z",
+    "points": 755,
+    "comments": 243,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51148915",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
     ],
-    "aiSummary": "微软研究指出AI让网络攻击更廉价、更易自动化，假期期间多起攻击迫使法国关停公共服",
+    "aiSummary": "该资讯仅有标题 TRELLIS.3，无摘要，暂无法总结具体内容。",
     "summaryStatus": "ai"
   },
   {
@@ -41,13 +93,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:anthropic says it unintentionally sent chat and location data to a third party",
+    "aiSummary": "Anthropic 承认两年多来无意中将 Claude 聊天标题与位置数据发给第",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "aiSummary": "Anthropic 承认两年多来无意中将 Claude 聊天标题与位置数据发给第",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
@@ -58,15 +110,15 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:spacexsi launches grok 5 in beta narrowing the gap with openai and anthropic",
+    "aiSummary": "Grok 5 测试版上线，性能大幅提升，但仍落后于 OpenAI 与 Anthr",
     "category": "芯片算力",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "OpenAI",
       "Grok",
       "编程"
-    ],
-    "aiSummary": "Grok 5 测试版上线，性能大幅提升，但仍落后于 OpenAI 与 Anthr",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
@@ -77,11 +129,27 @@
     "sourceId": "the-decoder",
     "lang": "en",
     "id": "the-decoder:four people a few weeks and under 8 million in hardware river 1 marks river ai s",
+    "aiSummary": "River AI 四人团队以不到 800 万美元硬件训练出 2.66 万亿参数模",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
+    ]
+  },
+  {
+    "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+    "link": "https://www.qbitai.com/2027/01/520632.html",
+    "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+    "published": "2027-01-01T14:33:22.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:爱思科技发布agnes 3 1系列大模型 全面提升3d建模 许愿式编程与长程编程能力",
+    "category": "大模型",
+    "tags": [
+      "大模型"
     ],
-    "aiSummary": "River AI 四人团队以不到 800 万美元硬件训练出 2.66 万亿参数模",
+    "aiSummary": "爱思科技发布Agnes 3.1系列大模型，提升3D建模、许愿式与长程编程能力。",
     "summaryStatus": "ai"
   },
   {
@@ -93,13 +161,13 @@
     "sourceId": "verge-ai",
     "lang": "en",
     "id": "verge-ai:meet the new tech laws of 2027",
+    "aiSummary": "2027年起多州新法生效，限制儿童算法推荐、AI深度伪造及能源成本。",
     "category": "政策监管",
+    "summaryStatus": "ai",
     "tags": [
       "医疗",
       "禁令"
-    ],
-    "aiSummary": "2027年起多州新法生效，限制儿童算法推荐、AI深度伪造及能源成本。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -135,6 +203,38 @@
     ]
   },
   {
+    "title": "把AI训疯的研究，顶会ICLR给全满分",
+    "link": "https://www.qbitai.com/2027/01/520618.html",
+    "summary": "岁月静好的数据也能训出“降临派”AI。",
+    "published": "2027-01-01T08:24:00.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:把ai训疯的研究 顶会iclr给全满分",
+    "category": "研究论文",
+    "tags": [
+      "研究论文"
+    ],
+    "aiSummary": "ICLR 给一项用平静数据训出“降临派”AI 的研究打出满分。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+    "link": "https://www.qbitai.com/2027/01/520603.html",
+    "summary": "16张卡单月抠出10万利润",
+    "published": "2027-01-01T08:22:55.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:一家一直盈利的ai infra企业 竟然把自家推理引擎代码全开源了",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "一家持续盈利的AI Infra企业开源了自家推理引擎全部代码，16卡单月可省10",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
     "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
     "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Cl",
@@ -152,21 +252,86 @@
     ]
   },
   {
+    "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+    "link": "https://www.qbitai.com/2027/01/520542.html",
+    "summary": "刚道歉又翻车了……",
+    "published": "2027-01-01T07:36:24.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:越扒越有 停用claude后隐私聊天外泄 哈佛教授揪出隐藏追踪器",
+    "category": "大模型",
+    "tags": [
+      "Claude"
+    ],
+    "aiSummary": "停用Claude后隐私聊天仍外泄，哈佛教授揪出隐藏追踪器。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "OpenAI也在偷偷回传用户隐私数据……",
+    "link": "https://www.qbitai.com/2027/01/520518.html",
+    "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+    "published": "2027-01-01T07:35:00.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:openai也在偷偷回传用户隐私数据",
+    "category": "大模型",
+    "tags": [
+      "OpenAI",
+      "GPT"
+    ],
+    "aiSummary": "ChatGPT桌面端被曝回传用户隐私，敲句问候即可能泄露代码密码。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+    "link": "https://www.qbitai.com/2027/01/520502.html",
+    "summary": "每天摄入的热量少了，身体里的什么变了？",
+    "published": "2027-01-01T07:33:15.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:中科院 返老还童 新研究 少吃三成 多个器官衰老指标改善",
+    "category": "研究论文",
+    "tags": [
+      "研究论文"
+    ],
+    "aiSummary": "中科院研究发现减少三成热量摄入可改善多个器官衰老指标。",
+    "summaryStatus": "ai"
+  },
+  {
+    "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "link": "https://www.qbitai.com/2027/01/520456.html",
+    "summary": "Siri这下怕是真要提前退休了。",
+    "published": "2027-01-01T07:31:09.000Z",
+    "source": "量子位",
+    "sourceId": "qbitai",
+    "lang": "zh",
+    "id": "qbitai:开源第一 蚂蚁llada3 0 live把语音ai卷进全双工 扩散自回归双轨并行",
+    "category": "开源",
+    "tags": [
+      "开源"
+    ],
+    "aiSummary": "蚂蚁开源LLaDA3.0-Live，以扩散自回归双轨并行实现全双工语音AI。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
     "link": "https://github.com/openai/codex/issues/71902",
     "published": "2027-01-01T07:21:10Z",
-    "points": 968,
+    "points": 972,
     "comments": 2,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51143884",
+    "aiSummary": "Codex Desktop 关闭分析功能后仍向分析服务发送原始 Git diff",
     "category": "行业动态",
+    "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ],
-    "aiSummary": "Codex Desktop 关闭分析功能后仍向分析服务发送原始 Git diff",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Quoting Ben Collins",
@@ -220,8 +385,8 @@
     "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
     "link": "https://news.ycombinator.com/item?id=51139671",
     "published": "2026-12-31T22:33:02Z",
-    "points": 884,
-    "comments": 634,
+    "points": 893,
+    "comments": 650,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -253,8 +418,8 @@
     "title": "River-1-Base: 2.66T-parameter open-weight model",
     "link": "https://river.ai/river-1-base",
     "published": "2026-12-31T18:35:42Z",
-    "points": 1064,
-    "comments": 263,
+    "points": 1095,
+    "comments": 266,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -286,8 +451,8 @@
     "title": "Claude Sift Beacon Evidence",
     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "published": "2026-12-31T16:22:24Z",
-    "points": 958,
-    "comments": 618,
+    "points": 966,
+    "comments": 622,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -303,8 +468,8 @@
     "title": "ChatGPT Desktop uploads local code with training and analytics off",
     "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "published": "2026-12-31T15:01:25Z",
-    "points": 1470,
-    "comments": 737,
+    "points": 1487,
+    "comments": 740,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -467,102 +632,6 @@
     ]
   },
   {
-    "title": "清华三兄弟：Skydive还需要更本质的创新",
-    "link": "https://www.qbitai.com/2026/12/520348.html",
-    "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-    "published": "2026-12-31T07:40:32.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:清华三兄弟 skydive还需要更本质的创新",
-    "aiSummary": "清华三兄弟推出时空稀疏视觉大模型XeeAGI，并指出Skydive仍需更本质创新",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "大模型"
-    ]
-  },
-  {
-    "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-    "link": "https://www.qbitai.com/2026/12/520322.html",
-    "summary": "连10后都进命题组了",
-    "published": "2026-12-31T06:30:02.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:全球ai最野考场竟藏在b站 还炸出了顶尖模型厂商",
-    "aiSummary": "B站成全球AI最野考场，连10后都进了命题组，炸出顶尖模型厂商。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-    "link": "https://www.qbitai.com/2026/12/520317.html",
-    "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-    "published": "2026-12-31T05:28:39.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:manifold ai流形空间获超 3 亿元a1轮融资 构建国产 具身 astra",
-    "aiSummary": "Manifold AI流形空间完成超3亿元A1轮融资，推进国产具身智能。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
-    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-    "link": "https://www.qbitai.com/2026/12/520306.html",
-    "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
-    "published": "2026-12-31T05:21:39.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:国际双榜 sota 百曜科技发布 rsi 生命科学研发智能体 halo",
-    "aiSummary": "百曜科技发布生命科学研发智能体 Halo，内测版 CellAura 开放邀请制内",
-    "category": "智能体",
-    "summaryStatus": "ai",
-    "tags": [
-      "智能体"
-    ]
-  },
-  {
-    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-    "link": "https://www.qbitai.com/2026/12/520277.html",
-    "summary": "",
-    "published": "2026-12-31T03:41:23.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:200 任务零样本泛化 89倍效率硬刚gpt ada 具身模型 支楞 起来了",
-    "aiSummary": "具身模型实现200+任务零样本泛化，效率较GPT-Ada提升89倍。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "GPT"
-    ]
-  },
-  {
-    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-    "link": "https://www.qbitai.com/2026/12/520260.html",
-    "summary": "让前沿模型真正服务于生产",
-    "published": "2026-12-31T03:16:53.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:威云创达day 0支持sand ai新一代模型magi 2本地部署 加速ai视频创作技术落地",
-    "aiSummary": "威云创达Day 0支持Sand.ai MAGI-2本地部署，加速AI视频创作落地",
-    "category": "应用落地",
-    "summaryStatus": "ai",
-    "tags": [
-      "落地"
-    ]
-  },
-  {
     "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
     "link": "https://sspai.com/post/121983",
     "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
@@ -600,8 +669,8 @@
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "published": "2026-12-30T16:38:29Z",
-    "points": 1146,
-    "comments": 246,
+    "points": 1150,
+    "comments": 248,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -617,8 +686,8 @@
     "title": "Shrooms.md – recreational drugs for your agent",
     "link": "https://github.com/xraymemory/shrooms.md",
     "published": "2026-12-30T16:34:35Z",
-    "points": 710,
-    "comments": 190,
+    "points": 713,
+    "comments": 191,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -660,22 +729,6 @@
     "summaryStatus": "ai",
     "tags": [
       "Gemini"
-    ]
-  },
-  {
-    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-    "link": "https://www.qbitai.com/2026/12/520243.html",
-    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
-    "published": "2026-12-30T13:32:06.000Z",
-    "source": "量子位",
-    "sourceId": "qbitai",
-    "lang": "zh",
-    "id": "qbitai:这款空间相机抢先打入硅谷供应链 数据荒有解了",
-    "aiSummary": "一款鸡蛋大小空间相机以5毫米精度、30米测距不衰减，打入硅谷供应链，缓解数据荒。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
     ]
   },
   {
@@ -763,8 +816,8 @@
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
     "published": "2026-12-30T04:39:27Z",
-    "points": 1430,
-    "comments": 607,
+    "points": 1431,
+    "comments": 609,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -993,23 +1046,6 @@
     ]
   },
   {
-    "title": "Unauthorized exfiltration from a testing environment",
-    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "published": "2026-12-29T14:16:35Z",
-    "points": 1780,
-    "comments": 883,
-    "source": "Hacker News",
-    "sourceId": "hn",
-    "lang": "en",
-    "id": "hn:51104011",
-    "aiSummary": "测试环境发生未授权数据外泄事件。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "行业动态"
-    ]
-  },
-  {
     "title": "PlayStation has been training AI on your personal data for months",
     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
@@ -1023,22 +1059,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Claude’s office suite is a logical step toward workplace slopification",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
-    "published": "2026-12-29T13:00:00.000Z",
-    "source": "The Verge AI",
-    "sourceId": "verge-ai",
-    "lang": "en",
-    "id": "verge-ai:claude s office suite is a logical step toward workplace slopification",
-    "aiSummary": "Claude推出办公套件，或加剧职场低质内容泛滥。",
-    "category": "大模型",
-    "summaryStatus": "ai",
-    "tags": [
-      "Claude"
     ]
   },
   {
@@ -1081,7 +1101,7 @@
     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "published": "2026-12-29T01:18:53Z",
     "points": 1132,
-    "comments": 801,
+    "comments": 803,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1180,7 +1200,7 @@
     "title": "The Mind of a DeepSeek Engineer",
     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
     "published": "2026-12-28T19:51:59Z",
-    "points": 913,
+    "points": 914,
     "comments": 431,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1197,7 +1217,7 @@
     "title": "Claymation with Three.js",
     "link": "https://github.com/fournarin/claymation",
     "published": "2026-12-28T16:52:49Z",
-    "points": 964,
+    "points": 966,
     "comments": 161,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1262,8 +1282,8 @@
     "title": "US launches airstrikes on Cuba",
     "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
     "published": "2026-12-28T07:39:31Z",
-    "points": 1159,
-    "comments": 2435,
+    "points": 1160,
+    "comments": 2436,
     "source": "Hacker News",
     "sourceId": "hn",
     "lang": "en",
@@ -1279,7 +1299,7 @@
     "title": "I'm Exhausted",
     "link": "https://news.ycombinator.com/item?id=51083345",
     "published": "2026-12-28T07:38:47Z",
-    "points": 2137,
+    "points": 2139,
     "comments": 891,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1296,7 +1316,7 @@
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
     "published": "2026-12-28T02:32:15Z",
-    "points": 3102,
+    "points": 3103,
     "comments": 814,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1311,6 +1331,23 @@
     ]
   },
   {
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "link": "https://axxzywastaken.github.io/aurora-feed/",
+    "published": "2026-12-28T00:56:44Z",
+    "points": 768,
+    "comments": 377,
+    "source": "Hacker News",
+    "sourceId": "hn",
+    "lang": "en",
+    "id": "hn:51080048",
+    "category": "行业动态",
+    "tags": [
+      "行业动态"
+    ],
+    "aiSummary": "苹果M4 Max芯片在Linux系统下电池续航提升达2.8倍。",
+    "summaryStatus": "ai"
+  },
+  {
     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
     "published": "2026-12-27T23:05:55Z",
@@ -1320,13 +1357,13 @@
     "sourceId": "hn",
     "lang": "en",
     "id": "hn:51079241",
+    "aiSummary": "Anthropic工程师称Claude在特定情况下应被允许杀人。",
     "category": "大模型",
+    "summaryStatus": "ai",
     "tags": [
       "Anthropic",
       "Claude"
-    ],
-    "aiSummary": "Anthropic工程师称Claude在特定情况下应被允许杀人。",
-    "summaryStatus": "ai"
+    ]
   },
   {
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1498,7 +1535,7 @@
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "published": "2026-12-26T15:10:46Z",
-    "points": 1922,
+    "points": 1923,
     "comments": 1388,
     "source": "Hacker News",
     "sourceId": "hn",
@@ -1962,38 +1999,6 @@
     "summaryStatus": "ai",
     "tags": [
       "行业动态"
-    ]
-  },
-  {
-    "title": "Robots build solar farms as US solar power growth faces labor shortage",
-    "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-    "published": "2026-12-21T20:29:59.000Z",
-    "source": "Ars Technica AI",
-    "sourceId": "ars-ai",
-    "lang": "en",
-    "id": "ars-ai:robots build solar farms as us solar power growth faces labor shortage",
-    "aiSummary": "美国太阳能业面临用工荒，机器人协作日装600块光伏板。",
-    "category": "行业动态",
-    "summaryStatus": "ai",
-    "tags": [
-      "机器人"
-    ]
-  },
-  {
-    "title": "Datasette Files (Datasette Advent Day 21)",
-    "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-    "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populat",
-    "published": "2026-12-21T20:27:51.000Z",
-    "source": "Simon Willison",
-    "sourceId": "simonwillison",
-    "lang": "en",
-    "id": "simonwillison:datasette files datasette advent day 21",
-    "aiSummary": "Datasette发布文件存储插件，支持数据库、文件系统及对象存储。",
-    "category": "研究论文",
-    "summaryStatus": "ai",
-    "tags": [
-      "数据集"
     ]
   }
 ]
